@@ -1,0 +1,216 @@
+# KeyPinyin (啟拼) v1.0.0 Conformance Test Vectors
+# Columns: id	mode	input	expected	max_rank	expect_hint	notes
+id	mode	input	expected	max_rank	expect_hint	notes
+# --- 1. Canonical B1 Hong Kong Daily & Classroom Phrases (Quiet Coach silent: NONE) ---
+HK01	decode	fantizhongwen	繁體中文	1	NONE	Traditional Chinese
+HK02	decode	shurufa	輸入法	1	NONE	Input method
+HK03	decode	chacanting	茶餐廳	1	NONE	HK cha chaan teng
+HK04	decode	wucun	屋邨	1	NONE	HK public housing estate
+HK05	decode	gongke	功課	1	NONE	HK homework
+HK06	decode	moshu	默書	1	NONE	HK dictation
+HK07	decode	xiaoxi	小息	3	NONE	HK recess (shares reading with 消息)
+HK08	decode	siyin	私隱	1	NONE	HK privacy
+HK09	decode	xuegui	雪櫃	1	NONE	HK refrigerator
+HK10	decode	dishi	的士	1	NONE	HK taxi
+HK11	decode	bashi	巴士	1	NONE	HK bus
+HK12	decode	ruanjian	軟件	1	NONE	HK software
+HK13	decode	rengongzhineng	人工智能	1	NONE	AI term
+HK14	decode	tishici	提示詞	1	NONE	AI prompt term
+HK15	decode	zixunkeji	資訊科技	1	NONE	IT subject
+HK16	decode	chaomian	炒麪	1	NONE	HK fried noodles (HK standard)
+HK17	decode	chaomian	炒麵	2	NONE	HK fried noodles (co-standard parity)
+HK18	decode	yuntunmian	雲吞麪	1	NONE	HK wonton noodles (HK standard)
+HK19	decode	yuntunmian	雲吞麵	2	NONE	HK wonton noodles (co-standard parity)
+HK20	decode	xianggang	香港	1	NONE	Hong Kong
+HK21	decode	qipin	啟拼	1	NONE	Brand name
+HK22	decode	hanyupinyin	漢語拼音	1	NONE	Hanyu Pinyin
+HK23	decode	putonghua	普通話	1	NONE	Putonghua
+HK24	decode	guangdonghua	廣東話	1	NONE	Cantonese
+HK25	decode	fantizhongwen	繁體中文	1	NONE	Traditional Chinese
+HK26	decode	shenshuibu	深水埗	1	NONE	Sham Shui Po
+HK27	decode	zhonghuan	中環	1	NONE	Central HK
+HK28	decode	wangjiao	旺角	1	NONE	Mong Kok
+HK29	decode	ditie	地鐵	1	NONE	HK MTR / subway (地=di)
+HK30	decode	daditie	搭地鐵	1	NONE	Take MTR (地=di, never de)
+HK31	decode	fadadiqu	發達地區	1	NONE	Developed region (地=di, never de)
+HK32	decode	dadishi	搭的士	1	NONE	Take taxi (的士=di shi)
+HK33	decode	dapuxu	大埔墟	1	NONE	Tai Po Market (埔=pu)
+HK34	decode	di	地	3	NONE	地 ranks top-3 on di (ahead of 提)
+# --- 2. HK Traditional Orthography & Core Single-Char Hygiene ---
+ORTH01	decode	hui	回	1	NONE	Anchor: 回 #1 on hui
+ORTH02	decode	xing	幸	9	NONE	Anchor: 幸 on xing Page 1
+ORTH03	decode	me	麼	6	NONE	Anchor: 麼 <= #6 on me
+ORTH04	decode	mo	麼	6	NONE	Anchor: 麼 <= #6 on mo
+ORTH05	decode	limian	裏面	1	NONE	HK Traditional 裏 > 裡 in phrase
+ORTH06	decode	zheli	這裏	1	NONE	HK Traditional 裏 > 裡 in 這裏
+ORTH07	decode	weisheng	衞生	1	NONE	HK Traditional 衞 > 衛 in 衞生
+ORTH08	decode	weixing	衞星	1	NONE	HK Traditional 衞 > 衛 in 衞星
+ORTH09	decode	kanzhe	看着	1	NONE	HK Traditional 着 > 著 on zhe
+ORTH10	decode	zhuming	著名	1	NONE	著 unpenalized on zhu
+ORTH11	decode	zhuzuo	著作	1	NONE	著 unpenalized on zhu
+ORTH12	not_top1	guo	国	1		Simplified-only 国 never #1
+ORTH13	not_top1	xue	学	1		Simplified-only 学 never #1
+ORTH14	not_top1	zhe	这	1		Simplified-only 这 never #1
+ORTH15	not_top1	wei	为	1		Simplified-only 为 never #1
+ORTH16	decode	guo	國	3	NONE	Traditional 國 on Page 1 top-3 (behind 過/果, ahead of 国)
+ORTH17	decode	xue	學	1	NONE	Traditional 學 #1 on xue
+ORTH18	not_top1	kuo	會	1		Archaic unihan_rare 會 MUST NOT pollute kuo #1
+ORTH19	decode	kuo	括	1	NONE	Modern 括 #1 on kuo
+ORTH20	not_top1	ti	体	1		Simplified 体 demoted to Tier 2, never #1
+# --- 3. 1-to-Many Simplified->Traditional Contextual Disambiguation ---
+DIS01	decode	chufa	出發	1	NONE	fa -> 發
+DIS02	decode	faxian	發現	1	NONE	fa -> 發
+DIS03	decode	toufa	頭髮	1	NONE	fa -> 髮
+DIS04	decode	lifa	理髮	1	NONE	fa -> 髮
+DIS05	decode	zhihou	之後	1	NONE	hou -> 後
+DIS06	decode	houmian	後面	1	NONE	hou -> 後
+DIS07	decode	huanghou	皇后	1	NONE	hou -> 后
+DIS08	decode	taihou	太后	1	NONE	hou -> 后
+DIS09	decode	gongli	公里	1	NONE	li -> 里
+DIS10	decode	mianbao	麪包	1	NONE	mian -> 麪/麵
+DIS11	decode	biaomian	表面	1	NONE	mian -> 面
+DIS12	decode	ganjing	乾淨	1	NONE	gan -> 乾
+DIS13	decode	binggan	餅乾	1	NONE	gan -> 乾
+DIS14	decode	shugan	樹幹	1	NONE	gan -> 幹
+DIS15	decode	ganrao	干擾	1	NONE	gan -> 干
+DIS16	decode	shutai	書檯	1	NONE	tai -> 檯
+DIS17	decode	wutai	舞台	1	NONE	tai -> 台
+DIS18	decode	zhiyou	只有	1	NONE	zhi -> 只
+DIS19	decode	zhunbei	準備	1	NONE	zhun -> 準
+DIS20	decode	zhunxu	准許	1	NONE	zhun -> 准
+# --- 4. Dual-Standard B1 (Primary) + B2 (Secondary Variant) Readings & Unmarked ü ---
+CS01	decode	zhujue	主角	1	NONE	Primary B1 zhujue
+CS02	decode	zhujiao	主角	1	NONE	Secondary B2 zhujiao
+CS03	decode	fajiao	發酵	1	NONE	Primary B1 fajiao
+CS04	decode	faxiao	發酵	1	NONE	Secondary B2 faxiao
+CS05	decode	juese	角色	1	NONE	Primary B1 juese
+CS06	decode	jiaose	角色	1	NONE	Secondary B2 jiaose
+CS07	decode	xueye	血液	1	NONE	Primary B1 xueye
+CS08	decode	xueyi	血液	1	NONE	Secondary B2 xueyi
+CS09	decode	baoguang	曝光	1	NONE	Primary B1 baoguang
+CS10	decode	puguang	曝光	1	NONE	Secondary B2 puguang
+CS11	decode	xiedai	攜帶	1	NONE	Primary B1 xiedai
+CS12	decode	xidai	攜帶	1	NONE	Secondary B2 xidai
+CS13	decode	woniu	蝸牛	1	NONE	Primary B1 woniu
+CS14	decode	guaniu	蝸牛	1	NONE	Secondary B2 guaniu
+CS15	decode	buzhou	步驟	1	NONE	Primary B1 buzhou
+CS16	decode	buzou	步驟	1	NONE	Secondary B2 buzou
+CS17	decode	zanshi	暫時	1	NONE	Primary B1 zanshi
+CS18	decode	zhanshi	暫時	2	NONE	Secondary B2 zhanshi (competes with 展示)
+CS19	decode	tuise	褪色	1	NONE	Primary B1 tuise
+CS20	decode	tunse	褪色	1	NONE	Secondary B2 tunse
+CS21	decode	nvren	女人	1	NONE	Canonical QWERTY v=ü (no nag hint)
+CS22	decode	nuren	女人	1	nv ren	B2 unmarked nu->nv rescues 女人 with Quiet Coach hint
+CS23	decode	lvxing	旅行	1	NONE	Canonical QWERTY v=ü (no nag hint)
+CS24	decode	luxing	旅行	1	lv xing	B2 unmarked lu->lv rescues 旅行 with Quiet Coach hint
+CS25	decode	lvse	綠色	1	NONE	Canonical lvse
+CS26	decode	luse	綠色	1	lv se	B2 unmarked lu->lv rescues 綠色
+# --- 5. Class I B3 Un-Contracted 1958 Finals & v/yu Variants ---
+B3_01	decode	duei	對	3	dui	Un-contracted -uei -> -ui
+B3_02	decode	liou	流	5	liu	Un-contracted -iou -> -iu
+B3_03	decode	luen	論	5	lun	Un-contracted -uen -> -un
+B3_04	decode	hulue	忽略	1	hu lve	B3 lue -> lve in continuous phrase
+B3_05	decode	lyuxing	旅行	1	lv xing	Passport lyu -> lv in continuous phrase
+B3_06	decode	nyuren	女人	1	nv ren	Passport nyu -> nv in continuous phrase
+B3_07	decode	jv	舉	9	ju	Learner jv -> ju
+B3_08	decode	qv	去	3	qu	Learner qv -> qu
+B3_09	decode	xv	需	6	xu	Learner xv -> xu
+B3_10	decode	yv	於	6	yu	Learner yv -> yu
+# --- 6. Class I B4 Empty Phonological Slots & Tongyong/Wade-Giles ---
+B4_01	decode	siao	小	3	xiao	Empty s+iao -> xiao
+B4_02	decode	shuigo	水果	1	shui guo	B1 shui + B4 empty go->guo
+B4_03	decode	shohua	說話	1	shuo hua	B4 empty sho->shuo in phrase
+B4_04	decode	jiego	結果	1	jie guo	B4 empty go->guo in phrase
+B4_05	decode	do	多	2	duo	B4 empty do->duo
+B4_06	decode	jhong	中	2	zhong	Tongyong jh* -> zh*
+B4_07	decode	hsin	新	3	xin	Wade-Giles hsin -> xin
+B4_08	decode	tsai	才	5	cai	Wade-Giles tsai -> cai
+B4_09	decode	xuanya	懸崖	1	NONE	Primary B1 xuanya
+B4_10	decode	xuanyai	懸崖	1	xuan ya	Secondary B4 yai->ya rescues 懸崖
+B4_11	decode	yai	崖	15	ya	B4 yai -> ya single char (Tier 0 inside ya)
+# --- 7. Class I B5 Dead-End Motor Slips ---
+B5_01	decode	tign	聽	5	ting	Transposition -ign -> -ing
+B5_02	decode	fagn	方	5	fang	Transposition -agn -> -ang
+B5_03	decode	zhogn	中	2	zhong	Transposition -ogn -> -ong
+B5_04	decode	mainbao	麪包	1	mian bao	Transposition main->mian in phrase
+B5_05	decode	xaio	小	3	xiao	Transposition -aio -> -iao
+# --- 8. Class I B6 Cantonese Single-Token-Only Escape Hatches & Isolation ---
+B6_01	decode	lip	𨋢	1	li	HK lift rescue -> 𨋢 (hint: li)
+B6_02	decode	sik	食	3	shi	Canto sik -> 食 (hint: shi)
+B6_03	decode	sik	識	3	shi	Canto sik -> 識 (hint: shi)
+B6_04	decode	keoi	佢	1	qu	Canto keoi -> 佢 (hint: qu)
+B6_05	decode	m	唔	1	wu	Canto m -> 唔 (hint: wu)
+B6_06	decode	mh	唔	1	wu	Yale mh -> 唔 (hint: wu)
+B6_07	decode	ng	唔	5	wu	Canto ng -> 唔 (hint: wu)
+B6_08	decode	jat	一	3	yi	Canto jat -> 一
+B6_09	decode	yat	一	3	yi	Yale yat -> 一
+B6_10	decode	gwaan	關	3	guan	Canto gwaan -> 關 (hint: guan)
+B6_11	decode	sikao	思考	1	NONE	CRITICAL: B6 sik MUST NOT split sikao!
+B6_12	not_top1	sikao	食傲	1		CRITICAL: sik+ao split forbidden
+B6_13	decode	shian	食安	1	NONE	CRITICAL: B4 shian MUST NOT override canonical shi+an 食安
+B6_14	decode	sikao	思考	1	NONE	CRITICAL: B6 sik MUST NOT split canonical si+kao 思考
+B6_15	decode	dimian	地面	1	NONE	CRITICAL: B6 dim MUST NOT split canonical di+mian 地面
+B6_16	decode	fangan	方案	1	NONE	CRITICAL: canonical fang+an 方案 ranks #1
+B6_17	decode	goqu	過去	1	guo qu	B4 empty go->guo initial syllable in phrase
+# --- 9. Class II Layer A Continuous Mergers, Apostrophe Cuts & Onset Abbr ---
+LA01	decode	zongwen	中文	1	zhong wen	z->zh continuous merger + Quiet Coach
+LA02	decode	laosi	老師	1	lao shi	s->sh continuous merger + Quiet Coach
+LA03	decode	dianyin	電影	1	dian ying	yin->ying (dropped g) continuous merger
+LA03B	decode	mintian	明天	1	ming tian	min->ming continuous merger
+LA04	decode	fangan	方案	1	NONE	Canonical fang+an beats fan+gan
+LA05	decode	fang'an	方案	1	NONE	Explicit apostrophe cut fang'an
+LA06	decode	xi'an	西安	1	NONE	Explicit apostrophe cut xi'an
+LA07	not_top1	xian	西安	1		Without apostrophe, xian is single syllable
+LA08	decode	yiben	一本	1	NONE	Exact Tier 0 一本 #1 beats fuzzy 日本
+LA08C	decode	yiben	日本	2	ri ben	r<->y Cantonese accent merger (yi->ri) subordinate at #2
+LA08B	decode	yongyi	容易	1	rong yi	r<->y Cantonese accent merger (yong->rong)
+LA09	decode	yuhe	如何	1	ru he	r<->y merger yu->ru
+LA10	decode	fanying	歡迎	3	huan ying	f<->hu merger
+LA11	decode	hypy	漢語拼音	1	han yu pin yin	Subordinate onset abbreviation
+LA12	decode	ftzw	繁體中文	1	fan ti zhong wen	Subordinate onset abbreviation
+LA13	decode	srf	輸入法	1	shu ru fa	Subordinate 3-char IME onset abbreviation
+# --- 10. Modeless Interactive UX Primitives ---
+UX01	edge_left	思考	思	1		以詞定字 '[' extracts first char
+UX02	edge_right	思考	考	1		以詞定字 ']' extracts last char
+UX03	edge_left	輸入法	輸	1		以詞定字 '[' on 3-char phrase
+UX04	edge_right	輸入法	法	1		以詞定字 ']' on 3-char phrase
+UX05	stroke_filter	shi|szh	是	3		Tab 5-stroke filter hspnz on shi (是 = szhhhshpn)
+UX05B	stroke_filter	shi|hsz	事	3		Tab 5-stroke filter hspnz on shi (事 = hszhzhhz)
+UX06	stroke_filter	yi|h	一	1		Tab 5-stroke filter h -> 一
+UX07	punct_after	3|.	.	1		Post-digit decimal 3.14 stays half-width
+UX08	punct_after	2|:	:	1		Post-digit time 12:30 stays half-width
+UX09	punct_after	1|,	,	1		Post-digit 1,000 stays half-width
+UX10	punct_after	好|.	。	1		Prose period becomes full-width 。
+UX11	punct_after	好|,	，	1		Prose comma becomes full-width ，
+UX12	punct_after	好|:	：	1		Prose colon becomes full-width ：
+UX13	punct_after	好|?	？	1		Prose question mark becomes full-width ？
+UX14	punct_after	好|!	！	1		Prose exclamation becomes full-width ！
+# --- 11. Peer-Review Hardening: Whitespace, zhao HK Orthography, Exact-First & Full Sentences ---
+WS01	decode	fan ti zhong wen	繁體中文	1	NONE	Space-delimited Traditional Chinese phrase
+WS02	decode	xi an	西安	1	NONE	Space-delimited explicit boundary
+WS03	decode	fang an	方案	1	NONE	Space-delimited fang an
+ZHAO01	decode	zhaoji	着急	1	NONE	HK Traditional zhao orthography 着急
+ZHAO02	decode	shuizhao	睡着	1	NONE	HK Traditional zhao orthography 睡着
+ZHAO03	decode	zhaohuo	着火	1	NONE	HK Traditional zhao orthography 着火
+ZHAO04	decode	zhaoxiang	着想	1	NONE	HK Traditional zhao orthography 着想
+ZHAO05	decode	zhaomi	着迷	1	NONE	HK Traditional zhao orthography 着迷
+ZHAO06	decode	zhuoluo	着落	1	NONE	HK Traditional zhuo orthography 着落
+ZHAO07	decode	zhuoshou	着手	1	NONE	HK Traditional zhuo orthography 着手
+ZHAO08	decode	mobuzhaotounao	摸不着頭腦	1	NONE	HK Traditional 5-char zhao idiom
+ZHAO09	decode	buzhuobianji	不着邊際	1	NONE	HK Traditional 4-char zhuo idiom
+ZHAO10	decode	xianzhu	顯著	1	NONE	zhu keeps 著 intact
+EX01	decode	dazi	打字	1	NONE	Exact 打字 beats fuzzy 打擊
+EX02	decode	fanying	反應	1	NONE	Exact 反應 #1 beats fuzzy 歡迎
+EX03	decode	fanying	歡迎	3	huan ying	Fuzzy 歡迎 subordinate at #3 with Quiet Coach hint
+SENT01	decode	womenyiqixuezhongwen	我們一起學中文	1	NONE	Conservation boundary full sentence
+SENT02	decode	rengongzineng	人工智能	1	ren gong zhi neng	LayerA zi->zhi rescue in 4-char phrase
+SENT03	decode	wozaixianggangshangxue	我在香港上學	1	NONE	Full HK student sentence
+SENT04	decode	xiaoxueshengxuehanyupinyin	小學生學漢語拼音	1	NONE	3+1+4 beats 2+2+4 bogus split
+SENT05	decode	jintianlaoshijiaowomendazi	今天老師教我們打字	1	NONE	Classroom sentence with exact 打字
+SENT06	decode	fangxuehouquchacanting	放學後去茶餐廳	1	NONE	After-school HK daily sentence
+SENT07	decode	wozaixianggangdaditie	我在香港搭地鐵	1	NONE	HK transit sentence with 地=di
+SENT08	decode	zhelishishenshuibu	這裏是深水埗	1	NONE	HK Traditional 裏 + HKSCS 埗 sentence
+SENT09	decode	qingwenweishengjianzainali	請問衞生間在哪裏	1	NONE	HK Traditional 衞 + 裏 full sentence
+SENT10	decode	xiexienidebangmang	謝謝你的幫忙	1	NONE	Polite everyday Mandarin sentence
+SENT11	decode	woxiangqulvxing	我想去旅行	1	NONE	Full sentence with QWERTY v=ü
+SENT12	decode	zongwenlaosi	中文老師	1	zhong wen lao shi	Multi-merger LayerA+B1+B1+LayerA rescue

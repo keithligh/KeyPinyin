@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="24" viewBox="0 0 216 24" role="img" aria-label="Clean-Room: MIT · CC0 · Unicode">
+  <title>Clean-Room: MIT · CC0 · Unicode</title>
+  <defs>
+    <linearGradient id="flat-fw-en" x2="0" y2="100%"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip-fw-en"><rect width="216" height="24" rx="6" fill="#fff"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-fw-en)"><rect width="78" height="24" fill="#0F172A"/><rect x="78" width="138" height="24" fill="#92400E"/><rect width="216" height="24" fill="url(#flat-fw-en)"/></g>
+  <rect x="0.5" y="0.5" width="215" height="23" rx="5.5" fill="none" stroke="#475569" stroke-opacity="0.72"/>
+  <g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="11" font-weight="600"><text x="39" y="16" fill="#E2E8F0">Clean-Room</text><text x="147" y="16" fill="#FFFFFF">MIT · CC0 · Unicode</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="24" viewBox="0 0 186 24" role="img" aria-label="Orthography: HK Traditional">
+  <title>Orthography: HK Traditional</title>
+  <defs>
+    <linearGradient id="flat-ortho-en" x2="0" y2="100%"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip-ortho-en"><rect width="186" height="24" rx="6" fill="#fff"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-ortho-en)"><rect width="82" height="24" fill="#0F172A"/><rect x="82" width="104" height="24" fill="#92400E"/><rect width="186" height="24" fill="url(#flat-ortho-en)"/></g>
+  <rect x="0.5" y="0.5" width="185" height="23" rx="5.5" fill="none" stroke="#475569" stroke-opacity="0.72"/>
+  <g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="11" font-weight="600"><text x="41" y="16" fill="#E2E8F0">Orthography</text><text x="134" y="16" fill="#FFFFFF">HK Traditional</text></g>
+</svg>

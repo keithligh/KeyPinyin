@@ -1,0 +1,436 @@
+# KeyPinyin (啟拼) v1.0.0 Traditional Chinese Bigrams (OpenFormosa CC0-1.0)
+prev_pinyin	prev_word	curr_pinyin	curr_word	log10_prob	source
+ai	愛	jie kou	街口	-2.240000	openformosa_cc0
+an	安	da qiao	大橋	-2.240000	openformosa_cc0
+ba ge	把個	zi	資	-2.240000	openformosa_cc0
+ba li	八里	xin dian	新店	-2.240000	openformosa_cc0
+ba shi	八十	wei	位	-2.240000	openformosa_cc0
+ban	班	jia ke	加課	-2.240000	openformosa_cc0
+ban qiao	板橋	xian	線	-1.880000	openformosa_cc0
+bao	寶	cao tun	草屯	-2.060000	openformosa_cc0
+bei men	北門	yu jing	玉井	-2.240000	openformosa_cc0
+bei nan	卑南	yu	語	-2.240000	openformosa_cc0
+bei zhun	北屯	xian	線	-2.060000	openformosa_cc0
+bi	埤	shi di	濕地	-2.240000	openformosa_cc0
+bi ji	筆記	shu	術	-2.240000	openformosa_cc0
+bian ji	編輯	wu	物	-2.060000	openformosa_cc0
+bing bu shi	並不是	zhi	指	-2.240000	openformosa_cc0
+bu dao	步道	xi tong	系統	-2.240000	openformosa_cc0
+bu fen	部分	da an	答案	-2.240000	openformosa_cc0
+bu li	不利	deng	鄧	-2.060000	openformosa_cc0
+bu xin	埔心	li	里	-2.240000	openformosa_cc0
+bu yong	不用	chu zhan	出站	-2.240000	openformosa_cc0
+bu zai	不在	gao	高	-2.060000	openformosa_cc0
+bu zai	不在	shen	深	-2.060000	openformosa_cc0
+bu zhi	不只	ke yi	可以	-2.240000	openformosa_cc0
+can yu	參與	shi	式	-2.240000	openformosa_cc0
+cao tun	草屯	xian	線	-2.060000	openformosa_cc0
+ce	冊	zhui zong	追蹤	-2.240000	openformosa_cc0
+cha xun	查詢	ma	碼	-1.700000	openformosa_cc0
+chang	廠	zhi xian	支線	-1.880000	openformosa_cc0
+chang pian	唱片	xing	行	-2.240000	openformosa_cc0
+cheng	誠	lu kou	路口	-2.240000	openformosa_cc0
+cheng	撐	xiang gang	香港	-2.240000	openformosa_cc0
+cheng li	成立	she	社	-2.240000	openformosa_cc0
+chong chong	重重	yi ji	一擊	-2.240000	openformosa_cc0
+chong zhi	重製	wu	物	-2.240000	openformosa_cc0
+chu sheng yu	出生於	tai bei	台北	-2.060000	openformosa_cc0
+chu xi	出席	ren yuan	人員	-2.240000	openformosa_cc0
+chu zhan	出站	jiu bu	就不	-2.240000	openformosa_cc0
+cui	翠	da qiao	大橋	-2.240000	openformosa_cc0
+cun	存	zai ju	載具	-2.060000	openformosa_cc0
+cun ru	存入	zai ju	載具	-1.880000	openformosa_cc0
+da	大	gong lu	公路	-2.240000	openformosa_cc0
+da feng	大豐	lu	路	-2.240000	openformosa_cc0
+da pai	大排	liang ce	兩側	-2.240000	openformosa_cc0
+da peng	大鵬	wan	灣	-2.240000	openformosa_cc0
+da ren	大仁	lu	路	-2.240000	openformosa_cc0
+da xi	大溪	jiao liu dao	交流道	-2.240000	openformosa_cc0
+da ya	大雅	lu	路	-1.700000	openformosa_cc0
+da zhi	大智	lu	路	-2.240000	openformosa_cc0
+dai	帶	ta dao	她到	-2.240000	openformosa_cc0
+dan	淡	hai xian	海線	-2.060000	openformosa_cc0
+dan zi	單字	da quan	大全	-2.240000	openformosa_cc0
+dao	道	ba hao	八號	-2.240000	openformosa_cc0
+dao	道	jiao liu dao	交流道	-2.240000	openformosa_cc0
+dao	道	shi hao	十號	-2.240000	openformosa_cc0
+dao	道	si hao	四號	-2.240000	openformosa_cc0
+dao	到	zai ju	載具	-2.240000	openformosa_cc0
+dao shi	導師	zhi wu	職務	-2.240000	openformosa_cc0
+deng	鄧	ji shi	即是	-2.240000	openformosa_cc0
+di yu	地獄	geng	梗	-2.240000	openformosa_cc0
+ding	碇	gong lu	公路	-2.240000	openformosa_cc0
+dong	東	da lu	大路	-2.240000	openformosa_cc0
+dong	東	gong lu	公路	-2.240000	openformosa_cc0
+dong gong	動工	lou	嘍	-2.240000	openformosa_cc0
+dong xi xiang	東西向	shi xian	市縣	-2.240000	openformosa_cc0
+dui hua	對話	ji lu	記錄	-2.240000	openformosa_cc0
+e	鵝	gong lu	公路	-2.240000	openformosa_cc0
+er ceng	二層	xing	行	-2.240000	openformosa_cc0
+er ling	二零	yi	一	-1.200000	openformosa_cc0
+er shi	二十	kuai	塊	-2.240000	openformosa_cc0
+fa gui	法規	sha he	沙盒	-2.240000	openformosa_cc0
+fa piao	發票	zai ju	載具	-2.060000	openformosa_cc0
+fan	范	lv shi	律師	-2.240000	openformosa_cc0
+fan yi	翻譯	wu	物	-2.240000	openformosa_cc0
+fang	房	bu guo	不過	-2.240000	openformosa_cc0
+fei hua	廢話	da quan	大全	-2.240000	openformosa_cc0
+fei ji chang	飛機場	xian	線	-2.240000	openformosa_cc0
+feng	豐	da qiao	大橋	-2.240000	openformosa_cc0
+feng	豐	gong lu	公路	-2.060000	openformosa_cc0
+feng	豐	jiao liu dao	交流道	-2.240000	openformosa_cc0
+fu	浮	xian zai	現在	-2.240000	openformosa_cc0
+fu shui	賦稅	shu	署	-2.060000	openformosa_cc0
+gang	港	gong lu	公路	-2.240000	openformosa_cc0
+gang cai	剛才	fan	范	-2.240000	openformosa_cc0
+gao jia	高架	dao	道	-2.240000	openformosa_cc0
+gao jia	高架	hua	化	-1.700000	openformosa_cc0
+gao tie	高鐵	lian	聯	-1.880000	openformosa_cc0
+gao xiong shi	高雄市	jian gong	建工	-2.240000	openformosa_cc0
+gao yuan	高苑	ke ji	科技	-2.240000	openformosa_cc0
+gong hui	工會	yong yuan	永遠	-2.240000	openformosa_cc0
+gong ke	功課	dou	都	-2.240000	openformosa_cc0
+gong lu	公路	jia yi	嘉義	-2.240000	openformosa_cc0
+gong lu	公路	qiao liang	橋梁	-2.240000	openformosa_cc0
+gong lu	公路	wu gu	五股	-2.240000	openformosa_cc0
+gong tong	共同	yan yi	研議	-2.240000	openformosa_cc0
+gong tong xing	共通性	zai ju	載具	-1.880000	openformosa_cc0
+gong yi	工藝	bo wu guan	博物館	-2.240000	openformosa_cc0
+gu shan	鼓山	san lu	三路	-2.240000	openformosa_cc0
+guan	館	bei ce	北側	-2.060000	openformosa_cc0
+guan	館	nan ce	南側	-1.880000	openformosa_cc0
+guan	館	xi ce	西側	-2.060000	openformosa_cc0
+guan du	關渡	da qiao	大橋	-2.240000	openformosa_cc0
+guan miao	關廟	xian	線	-2.240000	openformosa_cc0
+guan yin	觀音	da xi	大溪	-2.240000	openformosa_cc0
+guang ming	光明	jie	街	-2.240000	openformosa_cc0
+gui	歸	zheng zhi	政治	-2.220000	openformosa_cc0
+guo ji ji chang	國際機場	lian	聯	-2.240000	openformosa_cc0
+guo jia	國家	bu dao	步道	-2.060000	openformosa_cc0
+hai shi zai	還是在	tai bei	台北	-2.240000	openformosa_cc0
+hai you	還有	qi ta	其他	-1.880000	openformosa_cc0
+hang kong	航空	cheng	城	-2.240000	openformosa_cc0
+he yi	何以	ju	聚	-2.240000	openformosa_cc0
+hong dou	紅豆	zi	紫	-2.240000	openformosa_cc0
+hou long	後龍	wen	汶	-2.240000	openformosa_cc0
+hua	化	ji hua	計畫	-2.240000	openformosa_cc0
+hua shu	樺樹	xu	栩	-2.240000	openformosa_cc0
+hua xin	華新	jie	街	-2.240000	openformosa_cc0
+ji hua	計畫	nei	內	-2.240000	openformosa_cc0
+ji hua	計畫	shu nei	書內	-2.240000	openformosa_cc0
+ji hua	計畫	tou guo	透過	-2.240000	openformosa_cc0
+ji lv	機率	yu	與	-2.240000	openformosa_cc0
+ji shi	即是	deng	鄧	-2.240000	openformosa_cc0
+ji xing	即興	xi ju	喜劇	-2.240000	openformosa_cc0
+jia an	甲案	yi	乙	-2.240000	openformosa_cc0
+jia yi	嘉義	xian	線	-2.240000	openformosa_cc0
+jian	見	qing xin	傾心	-2.240000	openformosa_cc0
+jian du	監督	shi	式	-2.240000	openformosa_cc0
+jian xing	健行	lu	路	-2.240000	openformosa_cc0
+jian zhi	建置	yun suan	運算	-2.240000	openformosa_cc0
+jiao liu dao	交流道	lian luo	聯絡	-1.700000	openformosa_cc0
+jie	街	gong you	公有	-2.240000	openformosa_cc0
+jie	捷	lv xian	綠線	-2.240000	openformosa_cc0
+jie	街	shang quan	商圈	-2.220000	openformosa_cc0
+jie	借	zhu zai	住在	-2.240000	openformosa_cc0
+jie kou	街口	dong	東	-2.240000	openformosa_cc0
+jie kou	街口	xi	西	-2.240000	openformosa_cc0
+jie yun	捷運	dan	淡	-2.240000	openformosa_cc0
+jie yun	捷運	huang xian	黃線	-2.240000	openformosa_cc0
+jie yun	捷運	ju	橘	-1.700000	openformosa_cc0
+jie yun	捷運	lan xian	藍線	-1.860000	openformosa_cc0
+jie yun	捷運	lu zhou	蘆洲	-1.880000	openformosa_cc0
+jie yun	捷運	nan zi	楠梓	-2.240000	openformosa_cc0
+jie yun	捷運	song shan	松山	-1.700000	openformosa_cc0
+jie yun	捷運	xian	線	-2.240000	openformosa_cc0
+jie yun	捷運	xin	新	-2.240000	openformosa_cc0
+jie yun	捷運	xin zhuang	新莊	-1.880000	openformosa_cc0
+jie yun	捷運	zhong xiao	忠孝	-2.220000	openformosa_cc0
+jie yun	捷運	zi	紫	-2.240000	openformosa_cc0
+jie yun	捷運	zong	棕	-1.880000	openformosa_cc0
+jin	金	gong lu	公路	-2.240000	openformosa_cc0
+jin	金	ma lu	馬路	-2.240000	openformosa_cc0
+jin hua	金華	jie	街	-2.240000	openformosa_cc0
+jin ru	進入	bu shi	不適	-2.240000	openformosa_cc0
+jing guan	景觀	gong lu	公路	-2.240000	openformosa_cc0
+jiu	舊	tie qiao	鐵橋	-2.240000	openformosa_cc0
+jiu shang	就上	wang	網	-2.240000	openformosa_cc0
+ju	聚	ren xin	人心	-2.240000	openformosa_cc0
+jue de	覺得	xin li	心裏	-2.240000	openformosa_cc0
+jue de	覺得	xin li	心裡	-2.240000	openformosa_cc0
+jun	君	neng you	能有	-2.060000	openformosa_cc0
+ka fei	咖啡	gong lu	公路	-2.240000	openformosa_cc0
+kai fa	開發	biao	標	-2.240000	openformosa_cc0
+kai mai	開賣	nv ren	女人	-2.240000	openformosa_cc0
+kan dao	看到	wei	尾	-2.240000	openformosa_cc0
+ke bu	可怖	wu hu ai zai	嗚呼哀哉	-2.240000	openformosa_cc0
+ke ji	科技	she	社	-2.240000	openformosa_cc0
+ke xue	科學	ji hua	計畫	-2.240000	openformosa_cc0
+ke yi zai	可以在	zhe li	這裏	-2.240000	openformosa_cc0
+ke yi zai	可以在	zhe li	這裡	-2.240000	openformosa_cc0
+kong wu	空屋	shui	稅	-2.240000	openformosa_cc0
+la	拉	a lu	阿魯	-2.240000	openformosa_cc0
+lao jie	老街	xi	溪	-2.060000	openformosa_cc0
+leng	冷	bao le	爆了	-2.240000	openformosa_cc0
+li	里	huo dong	活動	-1.200000	openformosa_cc0
+li	立	ying ge	鶯歌	-2.240000	openformosa_cc0
+li	力	zha jiang mian	炸醬麵	-2.060000	openformosa_cc0
+li cai	理財	ke	課	-2.240000	openformosa_cc0
+li cai	理財	shu	術	-2.060000	openformosa_cc0
+li xing	力行	lu	路	-2.240000	openformosa_cc0
+lian jia	連假	qi jian	期間	-2.240000	openformosa_cc0
+lian luo	聯絡	dao	道	-1.200000	openformosa_cc0
+lian luo	連絡	dao	道	-2.240000	openformosa_cc0
+liao	寮	zhu dong	竹東	-2.240000	openformosa_cc0
+lin	林	li zhang	里長	-2.240000	openformosa_cc0
+lin gang	臨港	xian	線	-1.340000	openformosa_cc0
+lin hai	臨海	lu	路	-2.240000	openformosa_cc0
+ling	嶺	tie dao	鐵道	-2.240000	openformosa_cc0
+liu kuai	六塊	ji	肌	-2.240000	openformosa_cc0
+liu xie	留些	qian	錢	-2.240000	openformosa_cc0
+lu kou	路口	xi	西	-1.200000	openformosa_cc0
+lu zhou	蘆洲	xian	線	-1.700000	openformosa_cc0
+lu zhou	蘆洲	zhi xian	支線	-2.060000	openformosa_cc0
+lv	濾	gua shi	掛式	-2.060000	openformosa_cc0
+lv	綠	shan xian	山線	-2.240000	openformosa_cc0
+ma	麽	dou mei you	都沒有	-2.240000	openformosa_cc0
+mao lin	茂林	lu	魯	-2.240000	openformosa_cc0
+mei	美	bu dao	步道	-2.240000	openformosa_cc0
+mei yue	每月	mei ping	每坪	-2.240000	openformosa_cc0
+meng jia	艋舺	da dao	大道	-2.240000	openformosa_cc0
+mu	木	xin lu	新路	-2.240000	openformosa_cc0
+mu dan	牡丹	xia	蝦	-2.240000	openformosa_cc0
+mu qian	目前	quan tai	全臺	-2.240000	openformosa_cc0
+na	那	yi xiang	一項	-1.880000	openformosa_cc0
+na xie	拿些	qian	錢	-2.240000	openformosa_cc0
+nan	楠	gong lu	公路	-2.240000	openformosa_cc0
+nan gang	南港	xian	線	-2.040000	openformosa_cc0
+nan jing	南京	quan yuan	泉源	-2.240000	openformosa_cc0
+nan men	南門	xian	線	-2.060000	openformosa_cc0
+nian le	念了	san nian	三年	-2.240000	openformosa_cc0
+pai	牌	bi dian	筆電	-2.060000	openformosa_cc0
+ping	平	gong lu	公路	-2.240000	openformosa_cc0
+ping dong	屏東	xian	線	-2.240000	openformosa_cc0
+ping qi	平溪	xian	線	-2.240000	openformosa_cc0
+qi hua	汽化	kuo san	擴散	-2.240000	openformosa_cc0
+qi ta	其他	yi jian	意見	-1.880000	openformosa_cc0
+qiang le	嗆了	yi sheng	一聲	-2.240000	openformosa_cc0
+qing	請	chu shi	出示	-2.240000	openformosa_cc0
+qing gong	輕功	shui shang	水上	-2.240000	openformosa_cc0
+qing nian	青年	zhi ya	職涯	-2.240000	openformosa_cc0
+qing shan	青山	xia xian	下線	-2.240000	openformosa_cc0
+qing ta	請她	bang mang	幫忙	-2.240000	openformosa_cc0
+qing yang hua na	氫氧化鈉	rong yi	溶液	-2.060000	openformosa_cc0
+qiu	求	na me	那麼	-2.240000	openformosa_cc0
+quan tai	全臺	shui guan	水管	-2.240000	openformosa_cc0
+quan xian	全線	jun zai	均在	-2.240000	openformosa_cc0
+quan yuan	泉源	jie kou	街口	-2.240000	openformosa_cc0
+rui	瑞	gong lu	公路	-2.240000	openformosa_cc0
+sa	撒	qi lai	奇萊	-2.240000	openformosa_cc0
+sa	薩	ti er	提爾	-2.240000	openformosa_cc0
+san dian	三點	yi si	一四	-2.240000	openformosa_cc0
+san ying	三鶯	xian	線	-2.060000	openformosa_cc0
+sha	沙	da qiao	大橋	-2.240000	openformosa_cc0
+sha lun	沙崙	xian	線	-2.240000	openformosa_cc0
+shan	山	bu zai	不在	-2.060000	openformosa_cc0
+shan	山	gong lu	公路	-2.240000	openformosa_cc0
+shan yu	鱔魚	yi mian	意麵	-2.240000	openformosa_cc0
+she zi	社子	xian	線	-2.240000	openformosa_cc0
+sheng ji	生技	yuan qu	園區	-2.240000	openformosa_cc0
+shi	石	ban qiao	板橋	-2.240000	openformosa_cc0
+shi	是	jian zhi	建置	-2.240000	openformosa_cc0
+shi	是	ti sheng	提升	-2.240000	openformosa_cc0
+shi	是	wu bei	五倍	-2.060000	openformosa_cc0
+shi	式	xue xi	學習	-2.240000	openformosa_cc0
+shi dai	時代	da dao	大道	-2.240000	openformosa_cc0
+shi jian	時間	yi dao	一到	-2.240000	openformosa_cc0
+shi jiu	十九	ti	題	-2.240000	openformosa_cc0
+shi miao	十秒	wei dao	未到	-2.240000	openformosa_cc0
+shi xian	市縣	dao	道	-2.240000	openformosa_cc0
+shi ye	事業	ji hua	計畫	-2.240000	openformosa_cc0
+shi yong	使用	zai ju	載具	-2.240000	openformosa_cc0
+shi yun	世運	da dao	大道	-2.240000	openformosa_cc0
+shi zi	獅子	wan	丸	-2.240000	openformosa_cc0
+shu lin	樹林	xian	線	-1.200000	openformosa_cc0
+shuang	雙	gong lu	公路	-2.240000	openformosa_cc0
+shui	水	bu zai	不在	-2.060000	openformosa_cc0
+shui dao	水道	lai hui	來回	-2.240000	openformosa_cc0
+shui li	水里	yu shan	玉山	-2.060000	openformosa_cc0
+shui shang	水上	piao qu	漂去	-2.240000	openformosa_cc0
+shui yuan	水源	she	舍	-2.240000	openformosa_cc0
+si	寺	yi hu jiu	一壺酒	-2.240000	openformosa_cc0
+song shan	松山	xian	線	-1.700000	openformosa_cc0
+song shan	松山	xin dian	新店	-2.060000	openformosa_cc0
+sou ji	搜集	zi xun	資訊	-2.240000	openformosa_cc0
+su jiao	塑膠	tong	桶	-2.240000	openformosa_cc0
+suo you	所有	zheng jian	政見	-2.240000	openformosa_cc0
+ta	她	bu jia si suo	不假思索	-2.240000	openformosa_cc0
+ta	她	dong nu	動怒	-2.240000	openformosa_cc0
+ta	她	ji hu	幾乎	-2.240000	openformosa_cc0
+ta	她	mei tian	每天	-2.240000	openformosa_cc0
+ta	她	xin li	心裏	-2.060000	openformosa_cc0
+ta	她	xin li	心裡	-2.060000	openformosa_cc0
+ta	她	zou dao	走到	-2.240000	openformosa_cc0
+tai bei	台北	dong qu	東區	-2.240000	openformosa_cc0
+tai bei	台北	shu wei	數位	-2.240000	openformosa_cc0
+tai bei shi	台北市	da tong qu	大同區	-2.240000	openformosa_cc0
+tai bei shi	台北市	wen shan qu	文山區	-2.240000	openformosa_cc0
+tai da	臺大	gong tong	共同	-2.240000	openformosa_cc0
+tai da	臺大	she ke yuan	社科院	-2.240000	openformosa_cc0
+tai da	臺大	shui yuan	水源	-2.060000	openformosa_cc0
+tai dong	台東	xian	線	-2.240000	openformosa_cc0
+tai nan	臺南	du hui qu	都會區	-2.040000	openformosa_cc0
+tai nan	臺南	huo che zhan	火車站	-2.240000	openformosa_cc0
+tai nan shi	臺南市	bei bu	北部	-2.240000	openformosa_cc0
+tai nan shi	臺南市	zhong hua	中華	-2.060000	openformosa_cc0
+tai shi	泰式	an mo	按摩	-2.240000	openformosa_cc0
+tai wan	台灣	ge ge	各個	-2.240000	openformosa_cc0
+tai wan	台灣	mei you	沒有	-2.240000	openformosa_cc0
+tai wan	台灣	shou tiao	首條	-2.240000	openformosa_cc0
+tai wan	台灣	wei lai	未來	-2.240000	openformosa_cc0
+tai wan	台灣	xian dao	縣道	-2.240000	openformosa_cc0
+tai zhong	臺中	gong yuan	公園	-2.240000	openformosa_cc0
+tai zhong	臺中	jie yun	捷運	-1.880000	openformosa_cc0
+tai zhong	臺中	shi li	市立	-1.700000	openformosa_cc0
+tai zhong	臺中	xian	線	-2.060000	openformosa_cc0
+tai zhong shi	臺中市	kuai jie	快捷	-2.240000	openformosa_cc0
+tan	潭	gong lu	公路	-2.060000	openformosa_cc0
+tao dao	逃到	tai bei	台北	-2.240000	openformosa_cc0
+te bie	特別	ban	班	-2.240000	openformosa_cc0
+tian di	天地	wei jia	為家	-2.240000	openformosa_cc0
+tiao	條	di yi	第一	-2.240000	openformosa_cc0
+tiao ma	條碼	zai ju	載具	-2.060000	openformosa_cc0
+tie lu	鐵路	gao jia	高架	-1.700000	openformosa_cc0
+tie lu	鐵路	yi	已	-2.240000	openformosa_cc0
+tong xue	同學	ba ling	霸凌	-2.220000	openformosa_cc0
+tou	投	liang piao	兩票	-2.240000	openformosa_cc0
+tu cheng	土城	xian	線	-1.340000	openformosa_cc0
+tui huo	退貨	shi yi	事宜	-2.240000	openformosa_cc0
+wai	外	gong lu	公路	-1.880000	openformosa_cc0
+wan	萬	da xian	大線	-2.060000	openformosa_cc0
+wan shan	萬山	lu	魯	-2.240000	openformosa_cc0
+wei	胃	shi dao	食道	-2.240000	openformosa_cc0
+wei	位	shi fu	師傅	-2.240000	openformosa_cc0
+wen	汶	gong lu	公路	-2.240000	openformosa_cc0
+wen shan	文山	xian	線	-2.060000	openformosa_cc0
+wo zai	我在	er ling	二零	-2.240000	openformosa_cc0
+wu	五	gao jia	高架	-2.060000	openformosa_cc0
+wu	吳	jie jie	姐姐	-2.240000	openformosa_cc0
+wu gu	五股	gao jia dao lu	高架道路	-2.240000	openformosa_cc0
+wu gu	五股	tai shan	泰山	-2.240000	openformosa_cc0
+wu gu	五股	tu cheng	土城	-2.060000	openformosa_cc0
+wu gu	五股	yang mei	楊梅	-2.060000	openformosa_cc0
+xi guan	系館	nan ce	南側	-2.240000	openformosa_cc0
+xi zhi	汐止	wu gu	五股	-2.060000	openformosa_cc0
+xi zhi	汐止	xian	線	-2.240000	openformosa_cc0
+xia dao	嚇到	wo	我	-2.240000	openformosa_cc0
+xian	線	tie lu	鐵路	-2.060000	openformosa_cc0
+xian	線	xian dao	先導	-1.700000	openformosa_cc0
+xian shi	顯示	zai ju	載具	-2.060000	openformosa_cc0
+xiang	向	cun li	村裏	-2.240000	openformosa_cc0
+xiang	向	cun li	村裡	-2.240000	openformosa_cc0
+xiang	項	di er kuan	第二款	-2.240000	openformosa_cc0
+xiang	向	lin ju	鄰居	-2.240000	openformosa_cc0
+xiang	向	ma ma	媽媽	-2.240000	openformosa_cc0
+xiang	向	shang lu	上路	-2.240000	openformosa_cc0
+xiang	想	zhan you	佔有	-2.240000	openformosa_cc0
+xiao	小	lin cun	林村	-2.240000	openformosa_cc0
+xie jin	寫進	zheng jian	政見	-2.240000	openformosa_cc0
+xin	新	duo yi	多益	-2.060000	openformosa_cc0
+xin	新	ming lu	明路	-2.240000	openformosa_cc0
+xin	新	zhong heng	中橫	-1.700000	openformosa_cc0
+xin dian	新店	xian	線	-1.200000	openformosa_cc0
+xin li	心裏	fei chang	非常	-2.240000	openformosa_cc0
+xin li	心裡	fei chang	非常	-2.240000	openformosa_cc0
+xin li	心裏	shi fen nan guo	十分難過	-2.240000	openformosa_cc0
+xin li	心裡	shi fen nan guo	十分難過	-2.240000	openformosa_cc0
+xin li	心裏	yin yin	隱隱	-2.240000	openformosa_cc0
+xin li	心裡	yin yin	隱隱	-2.240000	openformosa_cc0
+xin xing	新興	yi ti	議題	-2.240000	openformosa_cc0
+xin yi	信義	xian	線	-1.520000	openformosa_cc0
+xin zhi	新制	duo yi	多益	-2.240000	openformosa_cc0
+xin zhuang	新莊	xian	線	-1.700000	openformosa_cc0
+xing dong	行動	jie mian	介面	-2.240000	openformosa_cc0
+xiong	胸	bu ping	不平	-2.240000	openformosa_cc0
+xu	須	quan bu	全部	-2.240000	openformosa_cc0
+xu ke	許可	han	函	-2.060000	openformosa_cc0
+xuan bu	宣布	kai mai	開賣	-2.240000	openformosa_cc0
+xue xi	學習	li	力	-2.240000	openformosa_cc0
+yan shen	延伸	xian	線	-1.880000	openformosa_cc0
+yang	楊	gao jia	高架	-2.240000	openformosa_cc0
+ye	野	er hao	二號	-2.240000	openformosa_cc0
+yi	依	xia lie	下列	-2.240000	openformosa_cc0
+yi bai	一百	wei	位	-2.240000	openformosa_cc0
+yi ban xing	一般性	zai ju	載具	-2.060000	openformosa_cc0
+yi dong	一棟	fang	房	-2.240000	openformosa_cc0
+yi hao	一號	xi	汐	-2.240000	openformosa_cc0
+yi jing	已經	shang xian	上線	-2.240000	openformosa_cc0
+yi ju	一句	hua shuo	話說	-2.240000	openformosa_cc0
+yi ren	薏仁	tang	湯	-2.240000	openformosa_cc0
+yi sheng	一生	shou yong	受用	-2.060000	openformosa_cc0
+yi si	一四	yi wu	一五	-2.240000	openformosa_cc0
+yi yuan	議員	shen bao	申報	-2.240000	openformosa_cc0
+yi zhong	一中	jie	街	-2.240000	openformosa_cc0
+ying	瑛	da qiao	大橋	-2.240000	openformosa_cc0
+you	由	he ren	何人	-2.240000	openformosa_cc0
+you	有	mo si	摩斯	-2.240000	openformosa_cc0
+you	由	wu jing	物鏡	-2.240000	openformosa_cc0
+you	有	xiao er ma bi	小兒麻痺	-2.240000	openformosa_cc0
+you an	右岸	zi xing che dao	自行車道	-2.240000	openformosa_cc0
+you ren	有人	da li	大力	-2.240000	openformosa_cc0
+yu	玉	he bao	荷包	-2.060000	openformosa_cc0
+yu	語	jiao xue	教學	-2.240000	openformosa_cc0
+yu	予	shen jie	申誡	-2.240000	openformosa_cc0
+yu guo	與國	dao	道	-1.200000	openformosa_cc0
+yu na guo	與那國	dao	島	-1.520000	openformosa_cc0
+yu ren	與人	ji	際	-2.240000	openformosa_cc0
+yu ren	漁人	ma tou	碼頭	-2.240000	openformosa_cc0
+yu rong	羽絨	yi	衣	-2.240000	openformosa_cc0
+yu shan	玉山	xian	線	-1.700000	openformosa_cc0
+yu yan	語言	fu	復	-2.060000	openformosa_cc0
+yu yin	語音	bian shi	辨識	-1.520000	openformosa_cc0
+yuan	願	wo men neng	我們能	-2.240000	openformosa_cc0
+yuan jing	願景	ji hua	計畫	-2.240000	openformosa_cc0
+yuan lin	員林	da pai	大排	-2.240000	openformosa_cc0
+yue wei	約為	mei ping	每坪	-2.240000	openformosa_cc0
+zai ju	載具	gen	跟	-2.240000	openformosa_cc0
+zai ju	載具	hou	後	-2.060000	openformosa_cc0
+zai ju	載具	tiao ma	條碼	-1.880000	openformosa_cc0
+zai xia	在下	shui dao	水道	-2.240000	openformosa_cc0
+zen mo	怎麼	chu zhan	出站	-2.240000	openformosa_cc0
+zhai	摘	yi ci	一次	-2.240000	openformosa_cc0
+zhe	這	cheng shi	程式	-2.060000	openformosa_cc0
+zhe fu	這幅	hua	畫	-2.240000	openformosa_cc0
+zhe ge	這個	ji hua	計畫	-2.240000	openformosa_cc0
+zhen zhen	陣陣	ju tong	劇痛	-2.240000	openformosa_cc0
+zheng jian	政見	dang zhong	當中	-2.240000	openformosa_cc0
+zheng zhi	政治	gui	歸	-2.220000	openformosa_cc0
+zhi	治	ma tong	馬桶	-2.240000	openformosa_cc0
+zhi hong	滯洪	chi	池	-2.240000	openformosa_cc0
+zhi li	直立	jia	架	-2.240000	openformosa_cc0
+zhi neng	只能	zhai	摘	-2.240000	openformosa_cc0
+zhi rang	只讓	gong hui	工會	-2.240000	openformosa_cc0
+zhi ya	職涯	fa zhan	發展	-2.240000	openformosa_cc0
+zhong	中	de li	德里	-2.240000	openformosa_cc0
+zhong	忠	ming lu	明路	-2.240000	openformosa_cc0
+zhong	中	yuan lu	園路	-2.240000	openformosa_cc0
+zhong he	中和	xian	線	-1.520000	openformosa_cc0
+zhong he	中和	xin	新	-2.060000	openformosa_cc0
+zhong heng	中橫	gong lu	公路	-1.340000	openformosa_cc0
+zhong ke yuan	中科院	shi	石	-2.060000	openformosa_cc0
+zhong li	中壢	qu	區	-1.880000	openformosa_cc0
+zhong li	中壢	zhuan jie	轉接	-2.240000	openformosa_cc0
+zhong tou	中投	gong lu	公路	-2.240000	openformosa_cc0
+zhu dong	竹東	xian	線	-2.240000	openformosa_cc0
+zhu nan	竹南	lian luo	聯絡	-2.240000	openformosa_cc0
+zhu wai	駐外	guan	館	-2.040000	openformosa_cc0
+zhu zai	住在	tai bei	台北	-2.240000	openformosa_cc0
+zhu zi	鑄字	xing	行	-2.240000	openformosa_cc0
+zhuan jie	轉接	dao	道	-1.880000	openformosa_cc0
+zi	資	mai diao	賣掉	-2.240000	openformosa_cc0
+zi	紫	mi tang	米湯	-2.240000	openformosa_cc0
+zi ji	自己	jia	架	-2.240000	openformosa_cc0
+zui hou	最後	shen	什	-2.240000	openformosa_cc0
+zuo shi	做事	yi ren	薏仁	-2.240000	openformosa_cc0
+zuo wei	做為	jie yu	結語	-2.240000	openformosa_cc0
+zuo xie shen ma	做些什麼	shi	事	-2.240000	openformosa_cc0

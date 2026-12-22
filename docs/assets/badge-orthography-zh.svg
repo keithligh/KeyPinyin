@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="24" viewBox="0 0 150 24" role="img" aria-label="字形標準: 香港繁體優先">
+  <title>字形標準: 香港繁體優先</title>
+  <defs>
+    <linearGradient id="flat-ortho-zh" x2="0" y2="100%"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip-ortho-zh"><rect width="150" height="24" rx="6" fill="#fff"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-ortho-zh)"><rect width="62" height="24" fill="#0F172A"/><rect x="62" width="88" height="24" fill="#92400E"/><rect width="150" height="24" fill="url(#flat-ortho-zh)"/></g>
+  <rect x="0.5" y="0.5" width="149" height="23" rx="5.5" fill="none" stroke="#475569" stroke-opacity="0.72"/>
+  <g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft JhengHei UI,Helvetica Neue,Arial,sans-serif" font-size="11" font-weight="600"><text x="31" y="16" fill="#E2E8F0">字形標準</text><text x="106" y="16" fill="#FFFFFF">香港繁體優先</text></g>
+</svg>

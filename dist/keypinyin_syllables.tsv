@@ -1,0 +1,1579 @@
+# KeyPinyin (啟拼) v1.0.0 Syllable Routing Table (MIT License)
+input_key	canonical_syllable	bucket	tier	penalty	dag_scope	rescue_hint
+a	a	B1	0	0.00	continuous	
+aa	aa	B6	0	-0.20	single_token_only	
+aai	aai	B6	0	-0.20	single_token_only	
+aak	aak	B6	0	-0.20	single_token_only	
+aan	aan	B6	0	-0.20	single_token_only	
+aang	aang	B6	0	-0.20	single_token_only	
+aap	aap	B6	0	-0.20	single_token_only	
+aat	aat	B6	0	-0.20	single_token_only	
+aau	aau	B6	0	-0.20	single_token_only	
+agn	ang	B5	0	-0.15	continuous	ang
+ai	ai	B1	0	0.00	continuous	
+ak	ak	B6	0	-0.20	single_token_only	
+am	am	B6	0	-0.20	single_token_only	
+an	an	B1	0	0.00	continuous	
+an	ang	LayerA_Coda	1	-0.24	continuous	ang
+ang	ang	B1	0	0.00	continuous	
+ang	an	LayerA_Coda	1	-0.24	continuous	an
+ao	ao	B1	0	0.00	continuous	
+ap	ap	B6	0	-0.20	single_token_only	
+at	at	B6	0	-0.20	single_token_only	
+au	au	B6	0	-0.20	single_token_only	
+ba	ba	B1	0	0.00	continuous	
+baa	baa	B6	0	-0.20	single_token_only	
+baai	baai	B6	0	-0.20	single_token_only	
+baak	baak	B6	0	-0.20	single_token_only	
+baan	baan	B6	0	-0.20	single_token_only	
+baang	baang	B6	0	-0.20	single_token_only	
+baat	baat	B6	0	-0.20	single_token_only	
+baau	baau	B6	0	-0.20	single_token_only	
+bagn	bang	B5	0	-0.15	continuous	bang
+bai	bai	B1	0	0.00	continuous	
+bain	bian	B5	0	-0.15	continuous	bian
+baio	biao	B5	0	-0.15	continuous	biao
+bak	bak	B6	0	-0.20	single_token_only	
+bam	bam	B6	0	-0.20	single_token_only	
+ban	ban	B1	0	0.00	continuous	
+ban	bang	LayerA_Coda	1	-0.24	continuous	bang
+bang	bang	B1	0	0.00	continuous	
+bang	ban	LayerA_Coda	1	-0.24	continuous	ban
+bao	bao	B1	0	0.00	continuous	
+bat	bat	B6	0	-0.20	single_token_only	
+bau	bau	B6	0	-0.20	single_token_only	
+begn	beng	B5	0	-0.15	continuous	beng
+bei	bei	B1	0	0.00	continuous	
+bek	bek	B6	0	-0.20	single_token_only	
+ben	ben	B1	0	0.00	continuous	
+ben	beng	LayerA_Coda	1	-0.24	continuous	beng
+beng	beng	B1	0	0.00	continuous	
+beng	ben	LayerA_Coda	1	-0.24	continuous	ben
+bi	bi	B1	0	0.00	continuous	
+bian	bian	B1	0	0.00	continuous	
+biao	biao	B1	0	0.00	continuous	
+bie	bie	B1	0	0.00	continuous	
+bien	bian	B4	0	-0.10	continuous	bian
+bign	bing	B5	0	-0.15	continuous	bing
+bik	bik	B6	0	-0.20	single_token_only	
+bin	bin	B1	0	0.00	continuous	
+bin	bing	LayerA_Coda	1	-0.24	continuous	bing
+bing	bing	B1	0	0.00	continuous	
+bing	bin	LayerA_Coda	1	-0.24	continuous	bin
+bit	bit	B6	0	-0.20	single_token_only	
+biu	biu	B6	0	-0.20	single_token_only	
+bo	bo	B1	0	0.00	continuous	
+bok	bok	B6	0	-0.20	single_token_only	
+bu	bu	B1	0	0.00	continuous	
+buk	buk	B6	0	-0.20	single_token_only	
+but	but	B6	0	-0.20	single_token_only	
+ca	ca	B1	0	0.00	continuous	
+ca	cha	LayerA_Init	1	-0.18	continuous	cha
+caa	caa	B6	0	-0.20	single_token_only	
+caai	caai	B6	0	-0.20	single_token_only	
+caak	caak	B6	0	-0.20	single_token_only	
+caam	caam	B6	0	-0.20	single_token_only	
+caan	caan	B6	0	-0.20	single_token_only	
+caang	caang	B6	0	-0.20	single_token_only	
+caap	caap	B6	0	-0.20	single_token_only	
+caat	caat	B6	0	-0.20	single_token_only	
+caau	caau	B6	0	-0.20	single_token_only	
+cagn	cang	B5	0	-0.15	continuous	cang
+cai	cai	B1	0	0.00	continuous	
+cai	chai	LayerA_Init	1	-0.18	continuous	chai
+cak	cak	B6	0	-0.20	single_token_only	
+cam	cam	B6	0	-0.20	single_token_only	
+can	can	B1	0	0.00	continuous	
+can	chan	LayerA_Init	1	-0.18	continuous	chan
+can	cang	LayerA_Coda	1	-0.24	continuous	cang
+can	cuan	LayerA_Coda	1	-0.24	continuous	cuan
+cang	cang	B1	0	0.00	continuous	
+cang	chang	LayerA_Init	1	-0.18	continuous	chang
+cang	can	LayerA_Coda	1	-0.24	continuous	can
+cao	cao	B1	0	0.00	continuous	
+cao	chao	LayerA_Init	1	-0.18	continuous	chao
+cap	cap	B6	0	-0.20	single_token_only	
+cat	cat	B6	0	-0.20	single_token_only	
+cau	cau	B6	0	-0.20	single_token_only	
+caun	cuan	B5	0	-0.15	continuous	cuan
+ce	ce	B1	0	0.00	continuous	
+ce	che	LayerA_Init	1	-0.18	continuous	che
+cegn	ceng	B5	0	-0.15	continuous	ceng
+cek	cek	B6	0	-0.20	single_token_only	
+cen	cen	B1	0	0.00	continuous	
+cen	chen	LayerA_Init	1	-0.18	continuous	chen
+cen	ceng	LayerA_Coda	1	-0.24	continuous	ceng
+ceng	ceng	B1	0	0.00	continuous	
+ceng	cheng	LayerA_Init	1	-0.18	continuous	cheng
+ceng	cen	LayerA_Coda	1	-0.24	continuous	cen
+ceoi	ceoi	B6	0	-0.20	single_token_only	
+ceon	ceon	B6	0	-0.20	single_token_only	
+ceot	ceot	B6	0	-0.20	single_token_only	
+cha	cha	B1	0	0.00	continuous	
+cha	ca	LayerA_Init	1	-0.18	continuous	ca
+chagn	chang	B5	0	-0.15	continuous	chang
+chai	chai	B1	0	0.00	continuous	
+chai	cai	LayerA_Init	1	-0.18	continuous	cai
+chan	chan	B1	0	0.00	continuous	
+chan	can	LayerA_Init	1	-0.18	continuous	can
+chan	chang	LayerA_Coda	1	-0.24	continuous	chang
+chan	chuan	LayerA_Coda	1	-0.24	continuous	chuan
+chang	chang	B1	0	0.00	continuous	
+chang	cang	LayerA_Init	1	-0.18	continuous	cang
+chang	chan	LayerA_Coda	1	-0.24	continuous	chan
+chao	chao	B1	0	0.00	continuous	
+chao	cao	LayerA_Init	1	-0.18	continuous	cao
+chaun	chuan	B5	0	-0.15	continuous	chuan
+che	che	B1	0	0.00	continuous	
+che	ce	LayerA_Init	1	-0.18	continuous	ce
+chegn	cheng	B5	0	-0.15	continuous	cheng
+chen	chen	B1	0	0.00	continuous	
+chen	cen	LayerA_Init	1	-0.18	continuous	cen
+chen	cheng	LayerA_Coda	1	-0.24	continuous	cheng
+cheng	cheng	B1	0	0.00	continuous	
+cheng	ceng	LayerA_Init	1	-0.18	continuous	ceng
+cheng	chen	LayerA_Coda	1	-0.24	continuous	chen
+chi	chi	B1	0	0.00	continuous	
+chi	ci	LayerA_Init	1	-0.18	continuous	ci
+chia	qia	B4	0	-0.10	continuous	qia
+chian	qian	B4	0	-0.10	continuous	qian
+chiang	qiang	B4	0	-0.10	continuous	qiang
+chiao	qiao	B4	0	-0.10	continuous	qiao
+chie	qie	B4	0	-0.10	continuous	qie
+chieh	jie	B4	0	-0.10	continuous	jie
+chih	chi	B4	0	-0.10	continuous	chi
+chin	qin	B4	0	-0.10	continuous	qin
+ching	qing	B4	0	-0.10	continuous	qing
+chiong	qiong	B4	0	-0.10	continuous	qiong
+chiu	qiu	B4	0	-0.10	continuous	qiu
+cho	chuo	B4	0	-0.10	continuous	chuo
+chogn	chong	B5	0	-0.15	continuous	chong
+chong	chong	B1	0	0.00	continuous	
+chong	cong	LayerA_Init	1	-0.18	continuous	cong
+chou	chou	B1	0	0.00	continuous	
+chou	cou	LayerA_Init	1	-0.18	continuous	cou
+chu	chu	B1	0	0.00	continuous	
+chu	cu	LayerA_Init	1	-0.18	continuous	cu
+chua	chua	B1	0	0.00	continuous	
+chuagn	chuang	B5	0	-0.15	continuous	chuang
+chuai	chuai	B1	0	0.00	continuous	
+chuan	chuan	B1	0	0.00	continuous	
+chuan	cuan	LayerA_Init	1	-0.18	continuous	cuan
+chuan	chuang	LayerA_Coda	1	-0.24	continuous	chuang
+chuang	chuang	B1	0	0.00	continuous	
+chuang	chuan	LayerA_Coda	1	-0.24	continuous	chuan
+chuei	chui	B3	0	0.00	continuous	chui
+chuen	chun	B3	0	0.00	continuous	chun
+chui	chui	B1	0	0.00	continuous	
+chui	cui	LayerA_Init	1	-0.18	continuous	cui
+chun	chun	B1	0	0.00	continuous	
+chun	cun	LayerA_Init	1	-0.18	continuous	cun
+chung	chong	B4	0	-0.10	continuous	chong
+chuo	chuo	B1	0	0.00	continuous	
+chuo	cuo	LayerA_Init	1	-0.18	continuous	cuo
+chyu	qu	B4	0	-0.10	continuous	qu
+chyuan	quan	B4	0	-0.10	continuous	quan
+chyue	que	B4	0	-0.10	continuous	que
+chyun	qun	B4	0	-0.10	continuous	qun
+ci	ci	B1	0	0.00	continuous	
+ci	chi	LayerA_Init	1	-0.18	continuous	chi
+ci	qi	LayerA_Init	1	-0.18	continuous	qi
+cia	qia	B4	0	-0.10	continuous	qia
+cian	qian	B4	0	-0.10	continuous	qian
+ciang	qiang	B4	0	-0.10	continuous	qiang
+ciao	qiao	B4	0	-0.10	continuous	qiao
+cie	qie	B4	0	-0.10	continuous	qie
+cih	ci	B4	0	-0.10	continuous	ci
+cik	cik	B6	0	-0.20	single_token_only	
+cim	cim	B6	0	-0.20	single_token_only	
+cin	qin	B4	0	-0.10	continuous	qin
+cing	qing	B4	0	-0.10	continuous	qing
+ciong	qiong	B4	0	-0.10	continuous	qiong
+cip	cip	B6	0	-0.20	single_token_only	
+cit	cit	B6	0	-0.20	single_token_only	
+ciu	qiu	B4	0	-0.10	continuous	qiu
+co	cuo	B4	0	-0.10	continuous	cuo
+coek	coek	B6	0	-0.20	single_token_only	
+coeng	coeng	B6	0	-0.20	single_token_only	
+cogn	cong	B5	0	-0.15	continuous	cong
+coi	coi	B6	0	-0.20	single_token_only	
+cok	cok	B6	0	-0.20	single_token_only	
+cong	cong	B1	0	0.00	continuous	
+cong	chong	LayerA_Init	1	-0.18	continuous	chong
+cou	cou	B1	0	0.00	continuous	
+cou	chou	LayerA_Init	1	-0.18	continuous	chou
+cu	cu	B1	0	0.00	continuous	
+cu	chu	LayerA_Init	1	-0.18	continuous	chu
+cuan	cuan	B1	0	0.00	continuous	
+cuan	chuan	LayerA_Init	1	-0.18	continuous	chuan
+cuei	cui	B3	0	0.00	continuous	cui
+cuen	cun	B3	0	0.00	continuous	cun
+cui	cui	B1	0	0.00	continuous	
+cui	chui	LayerA_Init	1	-0.18	continuous	chui
+cuk	cuk	B6	0	-0.20	single_token_only	
+cun	cun	B1	0	0.00	continuous	
+cun	chun	LayerA_Init	1	-0.18	continuous	chun
+cung	cong	B4	0	-0.10	continuous	cong
+cuo	cuo	B1	0	0.00	continuous	
+cuo	chuo	LayerA_Init	1	-0.18	continuous	chuo
+cyong	qiong	B4	0	-0.10	continuous	qiong
+cyu	qu	B4	0	-0.10	continuous	qu
+cyuan	quan	B4	0	-0.10	continuous	quan
+cyue	que	B4	0	-0.10	continuous	que
+cyun	qun	B4	0	-0.10	continuous	qun
+cyut	cyut	B6	0	-0.20	single_token_only	
+da	da	B1	0	0.00	continuous	
+daa	daa	B6	0	-0.20	single_token_only	
+daai	daai	B6	0	-0.20	single_token_only	
+daam	daam	B6	0	-0.20	single_token_only	
+daan	daan	B6	0	-0.20	single_token_only	
+daap	daap	B6	0	-0.20	single_token_only	
+daat	daat	B6	0	-0.20	single_token_only	
+dagn	dang	B5	0	-0.15	continuous	dang
+dai	dai	B1	0	0.00	continuous	
+dain	dian	B5	0	-0.15	continuous	dian
+daio	diao	B5	0	-0.15	continuous	diao
+dak	dak	B6	0	-0.20	single_token_only	
+dam	dam	B6	0	-0.20	single_token_only	
+dan	dan	B1	0	0.00	continuous	
+dan	dang	LayerA_Coda	1	-0.24	continuous	dang
+dan	duan	LayerA_Coda	1	-0.24	continuous	duan
+dang	dang	B1	0	0.00	continuous	
+dang	dan	LayerA_Coda	1	-0.24	continuous	dan
+dao	dao	B1	0	0.00	continuous	
+dap	dap	B6	0	-0.20	single_token_only	
+dat	dat	B6	0	-0.20	single_token_only	
+dau	dau	B6	0	-0.20	single_token_only	
+daun	duan	B5	0	-0.15	continuous	duan
+de	de	B1	0	0.00	continuous	
+degn	deng	B5	0	-0.15	continuous	deng
+dei	dei	B1	0	0.00	continuous	
+dek	dek	B6	0	-0.20	single_token_only	
+den	den	B1	0	0.00	continuous	
+den	deng	LayerA_Coda	1	-0.24	continuous	deng
+deng	deng	B1	0	0.00	continuous	
+deng	den	LayerA_Coda	1	-0.24	continuous	den
+deoi	deoi	B6	0	-0.20	single_token_only	
+deon	deon	B6	0	-0.20	single_token_only	
+deot	deot	B6	0	-0.20	single_token_only	
+dep	dep	B6	0	-0.20	single_token_only	
+di	di	B1	0	0.00	continuous	
+dia	dia	B1	0	0.00	continuous	
+dian	dian	B1	0	0.00	continuous	
+diao	diao	B1	0	0.00	continuous	
+die	die	B1	0	0.00	continuous	
+dign	ding	B5	0	-0.15	continuous	ding
+dik	dik	B6	0	-0.20	single_token_only	
+dim	dim	B6	0	-0.20	single_token_only	
+ding	ding	B1	0	0.00	continuous	
+diou	diu	B3	0	0.00	continuous	diu
+dip	dip	B6	0	-0.20	single_token_only	
+dit	dit	B6	0	-0.20	single_token_only	
+diu	diu	B1	0	0.00	continuous	
+do	duo	B4	0	-0.10	continuous	duo
+doe	doe	B6	0	-0.20	single_token_only	
+doek	doek	B6	0	-0.20	single_token_only	
+doeng	doeng	B6	0	-0.20	single_token_only	
+dogn	dong	B5	0	-0.15	continuous	dong
+doi	doi	B6	0	-0.20	single_token_only	
+dok	dok	B6	0	-0.20	single_token_only	
+dong	dong	B1	0	0.00	continuous	
+dou	dou	B1	0	0.00	continuous	
+du	du	B1	0	0.00	continuous	
+duan	duan	B1	0	0.00	continuous	
+duei	dui	B3	0	0.00	continuous	dui
+duen	dun	B3	0	0.00	continuous	dun
+dui	dui	B1	0	0.00	continuous	
+duk	duk	B6	0	-0.20	single_token_only	
+dun	dun	B1	0	0.00	continuous	
+dung	dong	B4	0	-0.10	continuous	dong
+duo	duo	B1	0	0.00	continuous	
+dyut	dyut	B6	0	-0.20	single_token_only	
+e	e	B1	0	0.00	continuous	
+egn	eng	B5	0	-0.15	continuous	eng
+ei	ei	B1	0	0.00	continuous	
+en	en	B1	0	0.00	continuous	
+en	eng	LayerA_Coda	1	-0.24	continuous	eng
+eng	eng	B1	0	0.00	continuous	
+eng	en	LayerA_Coda	1	-0.24	continuous	en
+er	er	B1	0	0.00	continuous	
+fa	fa	B1	0	0.00	continuous	
+fa	hua	LayerA_Init	1	-0.18	continuous	hua
+faa	faa	B6	0	-0.20	single_token_only	
+faai	faai	B6	0	-0.20	single_token_only	
+faan	faan	B6	0	-0.20	single_token_only	
+faat	faat	B6	0	-0.20	single_token_only	
+fagn	fang	B5	0	-0.15	continuous	fang
+faio	fiao	B5	0	-0.15	continuous	fiao
+fan	fan	B1	0	0.00	continuous	
+fan	huan	LayerA_Init	1	-0.18	continuous	huan
+fan	fang	LayerA_Coda	1	-0.24	continuous	fang
+fang	fang	B1	0	0.00	continuous	
+fang	huang	LayerA_Init	1	-0.18	continuous	huang
+fang	fan	LayerA_Coda	1	-0.24	continuous	fan
+fat	fat	B6	0	-0.20	single_token_only	
+fau	fau	B6	0	-0.20	single_token_only	
+fegn	feng	B5	0	-0.15	continuous	feng
+fei	fei	B1	0	0.00	continuous	
+fei	hui	LayerA_Init	1	-0.18	continuous	hui
+fen	fen	B1	0	0.00	continuous	
+fen	hun	LayerA_Init	1	-0.18	continuous	hun
+fen	feng	LayerA_Coda	1	-0.24	continuous	feng
+feng	feng	B1	0	0.00	continuous	
+feng	fen	LayerA_Coda	1	-0.24	continuous	fen
+fiao	fiao	B1	0	0.00	continuous	
+fit	fit	B6	0	-0.20	single_token_only	
+fiu	fiu	B6	0	-0.20	single_token_only	
+fo	fo	B1	0	0.00	continuous	
+fok	fok	B6	0	-0.20	single_token_only	
+fou	fou	B1	0	0.00	continuous	
+fu	fu	B1	0	0.00	continuous	
+fu	hu	LayerA_Init	1	-0.18	continuous	hu
+fuk	fuk	B6	0	-0.20	single_token_only	
+fut	fut	B6	0	-0.20	single_token_only	
+ga	ga	B1	0	0.00	continuous	
+gaa	gaa	B6	0	-0.20	single_token_only	
+gaai	gaai	B6	0	-0.20	single_token_only	
+gaak	gaak	B6	0	-0.20	single_token_only	
+gaam	gaam	B6	0	-0.20	single_token_only	
+gaan	gaan	B6	0	-0.20	single_token_only	
+gaang	gaang	B6	0	-0.20	single_token_only	
+gaap	gaap	B6	0	-0.20	single_token_only	
+gaat	gaat	B6	0	-0.20	single_token_only	
+gaau	gaau	B6	0	-0.20	single_token_only	
+gagn	gang	B5	0	-0.15	continuous	gang
+gai	gai	B1	0	0.00	continuous	
+gak	gak	B6	0	-0.20	single_token_only	
+gam	gam	B6	0	-0.20	single_token_only	
+gan	gan	B1	0	0.00	continuous	
+gan	gang	LayerA_Coda	1	-0.24	continuous	gang
+gan	guan	LayerA_Coda	1	-0.24	continuous	guan
+gang	gang	B1	0	0.00	continuous	
+gang	gan	LayerA_Coda	1	-0.24	continuous	gan
+gao	gao	B1	0	0.00	continuous	
+gap	gap	B6	0	-0.20	single_token_only	
+gat	gat	B6	0	-0.20	single_token_only	
+gau	gau	B6	0	-0.20	single_token_only	
+gaun	guan	B5	0	-0.15	continuous	guan
+ge	ge	B1	0	0.00	continuous	
+gegn	geng	B5	0	-0.15	continuous	geng
+gei	gei	B1	0	0.00	continuous	
+gen	gen	B1	0	0.00	continuous	
+gen	geng	LayerA_Coda	1	-0.24	continuous	geng
+geng	geng	B1	0	0.00	continuous	
+geng	gen	LayerA_Coda	1	-0.24	continuous	gen
+geoi	geoi	B6	0	-0.20	single_token_only	
+gep	gep	B6	0	-0.20	single_token_only	
+gik	gik	B6	0	-0.20	single_token_only	
+gim	gim	B6	0	-0.20	single_token_only	
+gip	gip	B6	0	-0.20	single_token_only	
+git	git	B6	0	-0.20	single_token_only	
+giu	giu	B6	0	-0.20	single_token_only	
+go	guo	B4	0	-0.10	continuous	guo
+goe	goe	B6	0	-0.20	single_token_only	
+goek	goek	B6	0	-0.20	single_token_only	
+goeng	goeng	B6	0	-0.20	single_token_only	
+gogn	gong	B5	0	-0.15	continuous	gong
+goi	goi	B6	0	-0.20	single_token_only	
+gok	gok	B6	0	-0.20	single_token_only	
+gong	gong	B1	0	0.00	continuous	
+got	got	B6	0	-0.20	single_token_only	
+gou	gou	B1	0	0.00	continuous	
+gu	gu	B1	0	0.00	continuous	
+gua	gua	B1	0	0.00	continuous	
+guagn	guang	B5	0	-0.15	continuous	guang
+guai	guai	B1	0	0.00	continuous	
+guan	guan	B1	0	0.00	continuous	
+guan	guang	LayerA_Coda	1	-0.24	continuous	guang
+guang	guang	B1	0	0.00	continuous	
+guang	guan	LayerA_Coda	1	-0.24	continuous	guan
+guei	gui	B3	0	0.00	continuous	gui
+guen	gun	B3	0	0.00	continuous	gun
+gui	gui	B1	0	0.00	continuous	
+guk	guk	B6	0	-0.20	single_token_only	
+gun	gun	B1	0	0.00	continuous	
+gung	gong	B4	0	-0.10	continuous	gong
+guo	guo	B1	0	0.00	continuous	
+gut	gut	B6	0	-0.20	single_token_only	
+gwaa	gwaa	B6	0	-0.20	single_token_only	
+gwaai	gwaai	B6	0	-0.20	single_token_only	
+gwaak	gwaak	B6	0	-0.20	single_token_only	
+gwaan	gwaan	B6	0	-0.20	single_token_only	
+gwaang	gwaang	B6	0	-0.20	single_token_only	
+gwaat	gwaat	B6	0	-0.20	single_token_only	
+gwai	gwai	B6	0	-0.20	single_token_only	
+gwan	gwan	B6	0	-0.20	single_token_only	
+gwang	gwang	B6	0	-0.20	single_token_only	
+gwat	gwat	B6	0	-0.20	single_token_only	
+gwik	gwik	B6	0	-0.20	single_token_only	
+gwing	gwing	B6	0	-0.20	single_token_only	
+gwo	gwo	B6	0	-0.20	single_token_only	
+gwok	gwok	B6	0	-0.20	single_token_only	
+gwong	gwong	B6	0	-0.20	single_token_only	
+gyut	gyut	B6	0	-0.20	single_token_only	
+ha	ha	B1	0	0.00	continuous	
+haa	haa	B6	0	-0.20	single_token_only	
+haai	haai	B6	0	-0.20	single_token_only	
+haak	haak	B6	0	-0.20	single_token_only	
+haam	haam	B6	0	-0.20	single_token_only	
+haan	haan	B6	0	-0.20	single_token_only	
+haang	haang	B6	0	-0.20	single_token_only	
+haap	haap	B6	0	-0.20	single_token_only	
+haau	haau	B6	0	-0.20	single_token_only	
+hagn	hang	B5	0	-0.15	continuous	hang
+hai	hai	B1	0	0.00	continuous	
+hak	hak	B6	0	-0.20	single_token_only	
+ham	ham	B6	0	-0.20	single_token_only	
+han	han	B1	0	0.00	continuous	
+han	hang	LayerA_Coda	1	-0.24	continuous	hang
+han	huan	LayerA_Coda	1	-0.24	continuous	huan
+hang	hang	B1	0	0.00	continuous	
+hang	han	LayerA_Coda	1	-0.24	continuous	han
+hao	hao	B1	0	0.00	continuous	
+hap	hap	B6	0	-0.20	single_token_only	
+hat	hat	B6	0	-0.20	single_token_only	
+hau	hau	B6	0	-0.20	single_token_only	
+haun	huan	B5	0	-0.15	continuous	huan
+he	he	B1	0	0.00	continuous	
+hegn	heng	B5	0	-0.15	continuous	heng
+hei	hei	B1	0	0.00	continuous	
+hek	hek	B6	0	-0.20	single_token_only	
+hen	hen	B1	0	0.00	continuous	
+hen	heng	LayerA_Coda	1	-0.24	continuous	heng
+heng	heng	B1	0	0.00	continuous	
+heng	hen	LayerA_Coda	1	-0.24	continuous	hen
+heoi	heoi	B6	0	-0.20	single_token_only	
+hik	hik	B6	0	-0.20	single_token_only	
+him	him	B6	0	-0.20	single_token_only	
+hip	hip	B6	0	-0.20	single_token_only	
+hit	hit	B6	0	-0.20	single_token_only	
+hiu	hiu	B6	0	-0.20	single_token_only	
+hm	hm	B6	0	-0.20	single_token_only	
+ho	huo	B4	0	-0.10	continuous	huo
+hoe	hoe	B6	0	-0.20	single_token_only	
+hoeng	hoeng	B6	0	-0.20	single_token_only	
+hogn	hong	B5	0	-0.15	continuous	hong
+hoi	hoi	B6	0	-0.20	single_token_only	
+hok	hok	B6	0	-0.20	single_token_only	
+hong	hong	B1	0	0.00	continuous	
+hot	hot	B6	0	-0.20	single_token_only	
+hou	hou	B1	0	0.00	continuous	
+hsi	xi	B4	0	-0.10	continuous	xi
+hsia	xia	B4	0	-0.10	continuous	xia
+hsian	xian	B4	0	-0.10	continuous	xian
+hsiang	xiang	B4	0	-0.10	continuous	xiang
+hsiao	xiao	B4	0	-0.10	continuous	xiao
+hsieh	xie	B4	0	-0.10	continuous	xie
+hsien	xian	B4	0	-0.10	continuous	xian
+hsin	xin	B4	0	-0.10	continuous	xin
+hsing	xing	B4	0	-0.10	continuous	xing
+hsiu	xiu	B4	0	-0.10	continuous	xiu
+hsiung	xiong	B4	0	-0.10	continuous	xiong
+hsu	xu	B4	0	-0.10	continuous	xu
+hsuan	xuan	B4	0	-0.10	continuous	xuan
+hsueh	xue	B4	0	-0.10	continuous	xue
+hsun	xun	B4	0	-0.10	continuous	xun
+hu	hu	B1	0	0.00	continuous	
+hu	fu	LayerA_Init	1	-0.18	continuous	fu
+hua	hua	B1	0	0.00	continuous	
+hua	fa	LayerA_Init	1	-0.18	continuous	fa
+huagn	huang	B5	0	-0.15	continuous	huang
+huai	huai	B1	0	0.00	continuous	
+huan	huan	B1	0	0.00	continuous	
+huan	fan	LayerA_Init	1	-0.18	continuous	fan
+huan	huang	LayerA_Coda	1	-0.24	continuous	huang
+huang	huang	B1	0	0.00	continuous	
+huang	fang	LayerA_Init	1	-0.18	continuous	fang
+huang	huan	LayerA_Coda	1	-0.24	continuous	huan
+huei	hui	B3	0	0.00	continuous	hui
+huen	hun	B3	0	0.00	continuous	hun
+hui	hui	B1	0	0.00	continuous	
+hui	fei	LayerA_Init	1	-0.18	continuous	fei
+huk	huk	B6	0	-0.20	single_token_only	
+hun	hun	B1	0	0.00	continuous	
+hun	fen	LayerA_Init	1	-0.18	continuous	fen
+hung	hong	B4	0	-0.10	continuous	hong
+huo	huo	B1	0	0.00	continuous	
+hyut	hyut	B6	0	-0.20	single_token_only	
+iang	yang	B3	0	0.00	continuous	yang
+iou	you	B3	0	0.00	continuous	you
+ja	zha	B4	0	-0.10	continuous	zha
+jaa	jaa	B6	0	-0.20	single_token_only	
+jaai	jaai	B6	0	-0.20	single_token_only	
+jaak	jaak	B6	0	-0.20	single_token_only	
+jaam	jaam	B6	0	-0.20	single_token_only	
+jaap	jaap	B6	0	-0.20	single_token_only	
+jaau	jaau	B6	0	-0.20	single_token_only	
+jai	zhai	B4	0	-0.10	continuous	zhai
+jain	jian	B5	0	-0.15	continuous	jian
+jaio	jiao	B5	0	-0.15	continuous	jiao
+jam	jam	B6	0	-0.20	single_token_only	
+jan	zhan	B4	0	-0.10	continuous	zhan
+jang	zhang	B4	0	-0.10	continuous	zhang
+jao	zhao	B4	0	-0.10	continuous	zhao
+jap	jap	B6	0	-0.20	single_token_only	
+jat	jat	B6	0	-0.20	single_token_only	
+jau	jau	B6	0	-0.20	single_token_only	
+jaun	juan	B5	0	-0.15	continuous	juan
+je	zhe	B4	0	-0.10	continuous	zhe
+jei	zhei	B4	0	-0.10	continuous	zhei
+jen	zhen	B4	0	-0.10	continuous	zhen
+jeng	zheng	B4	0	-0.10	continuous	zheng
+jeoi	jeoi	B6	0	-0.20	single_token_only	
+jeon	jeon	B6	0	-0.20	single_token_only	
+jha	zha	B4	0	-0.10	continuous	zha
+jhai	zhai	B4	0	-0.10	continuous	zhai
+jhan	zhan	B4	0	-0.10	continuous	zhan
+jhang	zhang	B4	0	-0.10	continuous	zhang
+jhao	zhao	B4	0	-0.10	continuous	zhao
+jhe	zhe	B4	0	-0.10	continuous	zhe
+jhei	zhei	B4	0	-0.10	continuous	zhei
+jhen	zhen	B4	0	-0.10	continuous	zhen
+jheng	zheng	B4	0	-0.10	continuous	zheng
+jhi	zhi	B4	0	-0.10	continuous	zhi
+jhih	zhi	B4	0	-0.10	continuous	zhi
+jhong	zhong	B4	0	-0.10	continuous	zhong
+jhou	zhou	B4	0	-0.10	continuous	zhou
+jhu	zhu	B4	0	-0.10	continuous	zhu
+jhua	zhua	B4	0	-0.10	continuous	zhua
+jhuai	zhuai	B4	0	-0.10	continuous	zhuai
+jhuan	zhuan	B4	0	-0.10	continuous	zhuan
+jhuang	zhuang	B4	0	-0.10	continuous	zhuang
+jhui	zhui	B4	0	-0.10	continuous	zhui
+jhun	zhun	B4	0	-0.10	continuous	zhun
+jhung	zhong	B4	0	-0.10	continuous	zhong
+jhuo	zhuo	B4	0	-0.10	continuous	zhuo
+ji	ji	B1	0	0.00	continuous	
+jia	jia	B1	0	0.00	continuous	
+jiagn	jiang	B5	0	-0.15	continuous	jiang
+jian	jian	B1	0	0.00	continuous	
+jian	jiang	LayerA_Coda	1	-0.24	continuous	jiang
+jian	juan	LayerA_Coda	1	-0.24	continuous	juan
+jiang	jiang	B1	0	0.00	continuous	
+jiang	jian	LayerA_Coda	1	-0.24	continuous	jian
+jiao	jiao	B1	0	0.00	continuous	
+jie	jie	B1	0	0.00	continuous	
+jien	jian	B4	0	-0.10	continuous	jian
+jign	jing	B5	0	-0.15	continuous	jing
+jik	jik	B6	0	-0.20	single_token_only	
+jim	jim	B6	0	-0.20	single_token_only	
+jin	jin	B1	0	0.00	continuous	
+jin	jing	LayerA_Coda	1	-0.24	continuous	jing
+jing	jing	B1	0	0.00	continuous	
+jing	jin	LayerA_Coda	1	-0.24	continuous	jin
+jiogn	jiong	B5	0	-0.15	continuous	jiong
+jiong	jiong	B1	0	0.00	continuous	
+jiou	jiu	B3	0	0.00	continuous	jiu
+jip	jip	B6	0	-0.20	single_token_only	
+jit	jit	B6	0	-0.20	single_token_only	
+jiu	jiu	B1	0	0.00	continuous	
+jiuan	juan	B5	0	-0.15	continuous	juan
+jiung	jiong	B4	0	-0.10	continuous	jiong
+joek	joek	B6	0	-0.20	single_token_only	
+joeng	joeng	B6	0	-0.20	single_token_only	
+jong	zhong	B4	0	-0.10	continuous	zhong
+jou	zhou	B4	0	-0.10	continuous	zhou
+ju	ju	B1	0	0.00	continuous	
+juan	juan	B1	0	0.00	continuous	
+jue	jue	B1	0	0.00	continuous	
+juk	juk	B6	0	-0.20	single_token_only	
+jun	jun	B1	0	0.00	continuous	
+jv	ju	B3	0	0.00	continuous	ju
+jvan	juan	B3	0	0.00	continuous	juan
+jve	jue	B3	0	0.00	continuous	jue
+jvn	jun	B3	0	0.00	continuous	jun
+jyong	jiong	B4	0	-0.10	continuous	jiong
+jyut	jyut	B6	0	-0.20	single_token_only	
+ka	ka	B1	0	0.00	continuous	
+kaa	kaa	B6	0	-0.20	single_token_only	
+kaai	kaai	B6	0	-0.20	single_token_only	
+kaak	kaak	B6	0	-0.20	single_token_only	
+kaat	kaat	B6	0	-0.20	single_token_only	
+kaau	kaau	B6	0	-0.20	single_token_only	
+kagn	kang	B5	0	-0.15	continuous	kang
+kai	kai	B1	0	0.00	continuous	
+kak	kak	B6	0	-0.20	single_token_only	
+kam	kam	B6	0	-0.20	single_token_only	
+kan	kan	B1	0	0.00	continuous	
+kan	kang	LayerA_Coda	1	-0.24	continuous	kang
+kan	kuan	LayerA_Coda	1	-0.24	continuous	kuan
+kang	kang	B1	0	0.00	continuous	
+kang	kan	LayerA_Coda	1	-0.24	continuous	kan
+kao	kao	B1	0	0.00	continuous	
+kap	kap	B6	0	-0.20	single_token_only	
+kat	kat	B6	0	-0.20	single_token_only	
+kau	kau	B6	0	-0.20	single_token_only	
+kaun	kuan	B5	0	-0.15	continuous	kuan
+ke	ke	B1	0	0.00	continuous	
+kegn	keng	B5	0	-0.15	continuous	keng
+kei	kei	B1	0	0.00	continuous	
+kek	kek	B6	0	-0.20	single_token_only	
+ken	ken	B1	0	0.00	continuous	
+ken	keng	LayerA_Coda	1	-0.24	continuous	keng
+keng	keng	B1	0	0.00	continuous	
+keng	ken	LayerA_Coda	1	-0.24	continuous	ken
+keoi	keoi	B6	0	-0.20	single_token_only	
+kik	kik	B6	0	-0.20	single_token_only	
+kim	kim	B6	0	-0.20	single_token_only	
+kit	kit	B6	0	-0.20	single_token_only	
+kiu	kiu	B6	0	-0.20	single_token_only	
+ko	kuo	B4	0	-0.10	continuous	kuo
+koek	koek	B6	0	-0.20	single_token_only	
+koeng	koeng	B6	0	-0.20	single_token_only	
+kogn	kong	B5	0	-0.15	continuous	kong
+koi	koi	B6	0	-0.20	single_token_only	
+kok	kok	B6	0	-0.20	single_token_only	
+kong	kong	B1	0	0.00	continuous	
+kou	kou	B1	0	0.00	continuous	
+ku	ku	B1	0	0.00	continuous	
+kua	kua	B1	0	0.00	continuous	
+kuagn	kuang	B5	0	-0.15	continuous	kuang
+kuai	kuai	B1	0	0.00	continuous	
+kuan	kuan	B1	0	0.00	continuous	
+kuan	kuang	LayerA_Coda	1	-0.24	continuous	kuang
+kuang	kuang	B1	0	0.00	continuous	
+kuang	kuan	LayerA_Coda	1	-0.24	continuous	kuan
+kuei	kui	B3	0	0.00	continuous	kui
+kuen	kun	B3	0	0.00	continuous	kun
+kui	kui	B1	0	0.00	continuous	
+kuk	kuk	B6	0	-0.20	single_token_only	
+kun	kun	B1	0	0.00	continuous	
+kung	kong	B4	0	-0.10	continuous	kong
+kuo	kuo	B1	0	0.00	continuous	
+kut	kut	B6	0	-0.20	single_token_only	
+kwaa	kwaa	B6	0	-0.20	single_token_only	
+kwaai	kwaai	B6	0	-0.20	single_token_only	
+kwaang	kwaang	B6	0	-0.20	single_token_only	
+kwai	kwai	B6	0	-0.20	single_token_only	
+kwan	kwan	B6	0	-0.20	single_token_only	
+kwang	kwang	B6	0	-0.20	single_token_only	
+kwik	kwik	B6	0	-0.20	single_token_only	
+kwok	kwok	B6	0	-0.20	single_token_only	
+kwong	kwong	B6	0	-0.20	single_token_only	
+kyut	kyut	B6	0	-0.20	single_token_only	
+la	la	B1	0	0.00	continuous	
+la	na	LayerA_Init	1	-0.18	continuous	na
+laa	laa	B6	0	-0.20	single_token_only	
+laai	laai	B6	0	-0.20	single_token_only	
+laak	laak	B6	0	-0.20	single_token_only	
+laam	laam	B6	0	-0.20	single_token_only	
+laan	laan	B6	0	-0.20	single_token_only	
+laang	laang	B6	0	-0.20	single_token_only	
+laap	laap	B6	0	-0.20	single_token_only	
+laat	laat	B6	0	-0.20	single_token_only	
+laau	laau	B6	0	-0.20	single_token_only	
+lagn	lang	B5	0	-0.15	continuous	lang
+lai	lai	B1	0	0.00	continuous	
+lai	nai	LayerA_Init	1	-0.18	continuous	nai
+lain	lian	B5	0	-0.15	continuous	lian
+laio	liao	B5	0	-0.15	continuous	liao
+lak	lak	B6	0	-0.20	single_token_only	
+lam	lam	B6	0	-0.20	single_token_only	
+lan	lan	B1	0	0.00	continuous	
+lan	nan	LayerA_Init	1	-0.18	continuous	nan
+lan	lang	LayerA_Coda	1	-0.24	continuous	lang
+lan	luan	LayerA_Coda	1	-0.24	continuous	luan
+lang	lang	B1	0	0.00	continuous	
+lang	nang	LayerA_Init	1	-0.18	continuous	nang
+lang	lan	LayerA_Coda	1	-0.24	continuous	lan
+lao	lao	B1	0	0.00	continuous	
+lao	nao	LayerA_Init	1	-0.18	continuous	nao
+lap	lap	B6	0	-0.20	single_token_only	
+lat	lat	B6	0	-0.20	single_token_only	
+lau	lau	B6	0	-0.20	single_token_only	
+laun	luan	B5	0	-0.15	continuous	luan
+le	le	B1	0	0.00	continuous	
+le	ne	LayerA_Init	1	-0.18	continuous	ne
+legn	leng	B5	0	-0.15	continuous	leng
+lei	lei	B1	0	0.00	continuous	
+lei	nei	LayerA_Init	1	-0.18	continuous	nei
+lek	lek	B6	0	-0.20	single_token_only	
+lem	lem	B6	0	-0.20	single_token_only	
+leng	leng	B1	0	0.00	continuous	
+leng	neng	LayerA_Init	1	-0.18	continuous	neng
+leoi	leoi	B6	0	-0.20	single_token_only	
+leon	leon	B6	0	-0.20	single_token_only	
+leot	leot	B6	0	-0.20	single_token_only	
+li	li	B1	0	0.00	continuous	
+li	ni	LayerA_Init	1	-0.18	continuous	ni
+lia	lia	B1	0	0.00	continuous	
+liagn	liang	B5	0	-0.15	continuous	liang
+lian	lian	B1	0	0.00	continuous	
+lian	nian	LayerA_Init	1	-0.18	continuous	nian
+lian	liang	LayerA_Coda	1	-0.24	continuous	liang
+liang	liang	B1	0	0.00	continuous	
+liang	niang	LayerA_Init	1	-0.18	continuous	niang
+liang	lian	LayerA_Coda	1	-0.24	continuous	lian
+liao	liao	B1	0	0.00	continuous	
+liao	niao	LayerA_Init	1	-0.18	continuous	niao
+lie	lie	B1	0	0.00	continuous	
+lie	nie	LayerA_Init	1	-0.18	continuous	nie
+lien	lian	B4	0	-0.10	continuous	lian
+lign	ling	B5	0	-0.15	continuous	ling
+lik	lik	B6	0	-0.20	single_token_only	
+lim	lim	B6	0	-0.20	single_token_only	
+lin	lin	B1	0	0.00	continuous	
+lin	nin	LayerA_Init	1	-0.18	continuous	nin
+lin	ling	LayerA_Coda	1	-0.24	continuous	ling
+ling	ling	B1	0	0.00	continuous	
+ling	ning	LayerA_Init	1	-0.18	continuous	ning
+ling	lin	LayerA_Coda	1	-0.24	continuous	lin
+liou	liu	B3	0	0.00	continuous	liu
+lip	lip	B6	0	-0.20	single_token_only	
+lit	lit	B6	0	-0.20	single_token_only	
+liu	liu	B1	0	0.00	continuous	
+liu	niu	LayerA_Init	1	-0.18	continuous	niu
+lo	lo	B1	0	0.00	continuous	
+loe	loe	B6	0	-0.20	single_token_only	
+loek	loek	B6	0	-0.20	single_token_only	
+loeng	loeng	B6	0	-0.20	single_token_only	
+logn	long	B5	0	-0.15	continuous	long
+loi	loi	B6	0	-0.20	single_token_only	
+lok	lok	B6	0	-0.20	single_token_only	
+long	long	B1	0	0.00	continuous	
+long	nong	LayerA_Init	1	-0.18	continuous	nong
+lou	lou	B1	0	0.00	continuous	
+lou	nou	LayerA_Init	1	-0.18	continuous	nou
+lu	lu	B1	0	0.00	continuous	
+lu	lv	B2	0	-0.30	continuous	lv
+lu	nu	LayerA_Init	1	-0.18	continuous	nu
+luan	luan	B1	0	0.00	continuous	
+luan	nuan	LayerA_Init	1	-0.18	continuous	nuan
+lue	lve	B3	0	0.00	continuous	lve
+luen	lun	B3	0	0.00	continuous	lun
+luk	luk	B6	0	-0.20	single_token_only	
+lun	lun	B1	0	0.00	continuous	
+lun	nun	LayerA_Init	1	-0.18	continuous	nun
+lung	long	B4	0	-0.10	continuous	long
+luo	luo	B1	0	0.00	continuous	
+luo	nuo	LayerA_Init	1	-0.18	continuous	nuo
+lv	lv	B1	0	0.00	continuous	
+lv	nv	LayerA_Init	1	-0.18	continuous	nv
+lve	lve	B1	0	0.00	continuous	
+lve	nve	LayerA_Init	1	-0.18	continuous	nve
+lyu	lv	B3	0	0.00	continuous	lv
+lyue	lve	B3	0	0.00	continuous	lve
+lyut	lyut	B6	0	-0.20	single_token_only	
+m	m	B6	0	-0.20	single_token_only	
+ma	ma	B1	0	0.00	continuous	
+maa	maa	B6	0	-0.20	single_token_only	
+maai	maai	B6	0	-0.20	single_token_only	
+maak	maak	B6	0	-0.20	single_token_only	
+maan	maan	B6	0	-0.20	single_token_only	
+maang	maang	B6	0	-0.20	single_token_only	
+maat	maat	B6	0	-0.20	single_token_only	
+maau	maau	B6	0	-0.20	single_token_only	
+magn	mang	B5	0	-0.15	continuous	mang
+mai	mai	B1	0	0.00	continuous	
+main	mian	B5	0	-0.15	continuous	mian
+maio	miao	B5	0	-0.15	continuous	miao
+mak	mak	B6	0	-0.20	single_token_only	
+man	man	B1	0	0.00	continuous	
+man	mang	LayerA_Coda	1	-0.24	continuous	mang
+mang	mang	B1	0	0.00	continuous	
+mang	man	LayerA_Coda	1	-0.24	continuous	man
+mao	mao	B1	0	0.00	continuous	
+mat	mat	B6	0	-0.20	single_token_only	
+mau	mau	B6	0	-0.20	single_token_only	
+me	me	B1	0	0.00	continuous	
+megn	meng	B5	0	-0.15	continuous	meng
+mei	mei	B1	0	0.00	continuous	
+men	men	B1	0	0.00	continuous	
+men	meng	LayerA_Coda	1	-0.24	continuous	meng
+meng	meng	B1	0	0.00	continuous	
+meng	men	LayerA_Coda	1	-0.24	continuous	men
+mh	mh	B6	0	-0.20	single_token_only	
+mi	mi	B1	0	0.00	continuous	
+mian	mian	B1	0	0.00	continuous	
+miao	miao	B1	0	0.00	continuous	
+mie	mie	B1	0	0.00	continuous	
+mien	mian	B4	0	-0.10	continuous	mian
+mign	ming	B5	0	-0.15	continuous	ming
+mik	mik	B6	0	-0.20	single_token_only	
+min	min	B1	0	0.00	continuous	
+min	ming	LayerA_Coda	1	-0.24	continuous	ming
+ming	ming	B1	0	0.00	continuous	
+ming	min	LayerA_Coda	1	-0.24	continuous	min
+miou	miu	B3	0	0.00	continuous	miu
+mit	mit	B6	0	-0.20	single_token_only	
+miu	miu	B1	0	0.00	continuous	
+mo	mo	B1	0	0.00	continuous	
+mok	mok	B6	0	-0.20	single_token_only	
+mou	mou	B1	0	0.00	continuous	
+mu	mu	B1	0	0.00	continuous	
+muk	muk	B6	0	-0.20	single_token_only	
+mut	mut	B6	0	-0.20	single_token_only	
+na	na	B1	0	0.00	continuous	
+na	la	LayerA_Init	1	-0.18	continuous	la
+naa	naa	B6	0	-0.20	single_token_only	
+naai	naai	B6	0	-0.20	single_token_only	
+naam	naam	B6	0	-0.20	single_token_only	
+naan	naan	B6	0	-0.20	single_token_only	
+naap	naap	B6	0	-0.20	single_token_only	
+naat	naat	B6	0	-0.20	single_token_only	
+naau	naau	B6	0	-0.20	single_token_only	
+nagn	nang	B5	0	-0.15	continuous	nang
+nai	nai	B1	0	0.00	continuous	
+nai	lai	LayerA_Init	1	-0.18	continuous	lai
+nain	nian	B5	0	-0.15	continuous	nian
+naio	niao	B5	0	-0.15	continuous	niao
+nam	nam	B6	0	-0.20	single_token_only	
+nan	nan	B1	0	0.00	continuous	
+nan	lan	LayerA_Init	1	-0.18	continuous	lan
+nan	nang	LayerA_Coda	1	-0.24	continuous	nang
+nan	nuan	LayerA_Coda	1	-0.24	continuous	nuan
+nang	nang	B1	0	0.00	continuous	
+nang	lang	LayerA_Init	1	-0.18	continuous	lang
+nang	nan	LayerA_Coda	1	-0.24	continuous	nan
+nao	nao	B1	0	0.00	continuous	
+nao	lao	LayerA_Init	1	-0.18	continuous	lao
+nap	nap	B6	0	-0.20	single_token_only	
+nat	nat	B6	0	-0.20	single_token_only	
+nau	nau	B6	0	-0.20	single_token_only	
+naun	nuan	B5	0	-0.15	continuous	nuan
+ne	ne	B1	0	0.00	continuous	
+ne	le	LayerA_Init	1	-0.18	continuous	le
+negn	neng	B5	0	-0.15	continuous	neng
+nei	nei	B1	0	0.00	continuous	
+nei	lei	LayerA_Init	1	-0.18	continuous	lei
+nen	nen	B1	0	0.00	continuous	
+nen	neng	LayerA_Coda	1	-0.24	continuous	neng
+neng	neng	B1	0	0.00	continuous	
+neng	leng	LayerA_Init	1	-0.18	continuous	leng
+neng	nen	LayerA_Coda	1	-0.24	continuous	nen
+neoi	neoi	B6	0	-0.20	single_token_only	
+neot	neot	B6	0	-0.20	single_token_only	
+ng	ng	B6	0	-0.20	single_token_only	
+ngaa	ngaa	B6	0	-0.20	single_token_only	
+ngaai	ngaai	B6	0	-0.20	single_token_only	
+ngaak	ngaak	B6	0	-0.20	single_token_only	
+ngaam	ngaam	B6	0	-0.20	single_token_only	
+ngaan	ngaan	B6	0	-0.20	single_token_only	
+ngaang	ngaang	B6	0	-0.20	single_token_only	
+ngaat	ngaat	B6	0	-0.20	single_token_only	
+ngaau	ngaau	B6	0	-0.20	single_token_only	
+ngai	ngai	B6	0	-0.20	single_token_only	
+ngak	ngak	B6	0	-0.20	single_token_only	
+ngam	ngam	B6	0	-0.20	single_token_only	
+ngan	ngan	B6	0	-0.20	single_token_only	
+ngap	ngap	B6	0	-0.20	single_token_only	
+ngat	ngat	B6	0	-0.20	single_token_only	
+ngau	ngau	B6	0	-0.20	single_token_only	
+ngit	ngit	B6	0	-0.20	single_token_only	
+ngo	ngo	B6	0	-0.20	single_token_only	
+ngoi	ngoi	B6	0	-0.20	single_token_only	
+ngok	ngok	B6	0	-0.20	single_token_only	
+ngon	ngon	B6	0	-0.20	single_token_only	
+ngong	ngong	B6	0	-0.20	single_token_only	
+ngou	ngou	B6	0	-0.20	single_token_only	
+ni	ni	B1	0	0.00	continuous	
+ni	li	LayerA_Init	1	-0.18	continuous	li
+niagn	niang	B5	0	-0.15	continuous	niang
+nian	nian	B1	0	0.00	continuous	
+nian	lian	LayerA_Init	1	-0.18	continuous	lian
+nian	niang	LayerA_Coda	1	-0.24	continuous	niang
+niang	niang	B1	0	0.00	continuous	
+niang	liang	LayerA_Init	1	-0.18	continuous	liang
+niang	nian	LayerA_Coda	1	-0.24	continuous	nian
+niao	niao	B1	0	0.00	continuous	
+niao	liao	LayerA_Init	1	-0.18	continuous	liao
+nie	nie	B1	0	0.00	continuous	
+nie	lie	LayerA_Init	1	-0.18	continuous	lie
+nien	nian	B4	0	-0.10	continuous	nian
+nign	ning	B5	0	-0.15	continuous	ning
+nik	nik	B6	0	-0.20	single_token_only	
+nim	nim	B6	0	-0.20	single_token_only	
+nin	nin	B1	0	0.00	continuous	
+nin	lin	LayerA_Init	1	-0.18	continuous	lin
+nin	ning	LayerA_Coda	1	-0.24	continuous	ning
+ning	ning	B1	0	0.00	continuous	
+ning	ling	LayerA_Init	1	-0.18	continuous	ling
+ning	nin	LayerA_Coda	1	-0.24	continuous	nin
+niou	niu	B3	0	0.00	continuous	niu
+nip	nip	B6	0	-0.20	single_token_only	
+nit	nit	B6	0	-0.20	single_token_only	
+niu	niu	B1	0	0.00	continuous	
+niu	liu	LayerA_Init	1	-0.18	continuous	liu
+no	nuo	B4	0	-0.10	continuous	nuo
+noek	noek	B6	0	-0.20	single_token_only	
+noeng	noeng	B6	0	-0.20	single_token_only	
+nogn	nong	B5	0	-0.15	continuous	nong
+noi	noi	B6	0	-0.20	single_token_only	
+nok	nok	B6	0	-0.20	single_token_only	
+nong	nong	B1	0	0.00	continuous	
+nong	long	LayerA_Init	1	-0.18	continuous	long
+nou	nou	B1	0	0.00	continuous	
+nou	lou	LayerA_Init	1	-0.18	continuous	lou
+nu	nu	B1	0	0.00	continuous	
+nu	nv	B2	0	-0.20	continuous	nv
+nu	lu	LayerA_Init	1	-0.18	continuous	lu
+nuan	nuan	B1	0	0.00	continuous	
+nuan	luan	LayerA_Init	1	-0.18	continuous	luan
+nue	nve	B3	0	0.00	continuous	nve
+nuen	nun	B3	0	0.00	continuous	nun
+nuk	nuk	B6	0	-0.20	single_token_only	
+nun	nun	B1	0	0.00	continuous	
+nun	lun	LayerA_Init	1	-0.18	continuous	lun
+nung	nong	B4	0	-0.10	continuous	nong
+nuo	nuo	B1	0	0.00	continuous	
+nuo	luo	LayerA_Init	1	-0.18	continuous	luo
+nv	nv	B1	0	0.00	continuous	
+nv	lv	LayerA_Init	1	-0.18	continuous	lv
+nve	nve	B1	0	0.00	continuous	
+nve	lve	LayerA_Init	1	-0.18	continuous	lve
+nyu	nv	B3	0	0.00	continuous	nv
+nyue	nve	B3	0	0.00	continuous	nve
+o	o	B1	0	0.00	continuous	
+oi	oi	B6	0	-0.20	single_token_only	
+ok	ok	B6	0	-0.20	single_token_only	
+ou	ou	B1	0	0.00	continuous	
+pa	pa	B1	0	0.00	continuous	
+paa	paa	B6	0	-0.20	single_token_only	
+paai	paai	B6	0	-0.20	single_token_only	
+paak	paak	B6	0	-0.20	single_token_only	
+paan	paan	B6	0	-0.20	single_token_only	
+paang	paang	B6	0	-0.20	single_token_only	
+paat	paat	B6	0	-0.20	single_token_only	
+paau	paau	B6	0	-0.20	single_token_only	
+pagn	pang	B5	0	-0.15	continuous	pang
+pai	pai	B1	0	0.00	continuous	
+pain	pian	B5	0	-0.15	continuous	pian
+paio	piao	B5	0	-0.15	continuous	piao
+pan	pan	B1	0	0.00	continuous	
+pan	pang	LayerA_Coda	1	-0.24	continuous	pang
+pang	pang	B1	0	0.00	continuous	
+pang	pan	LayerA_Coda	1	-0.24	continuous	pan
+pao	pao	B1	0	0.00	continuous	
+pat	pat	B6	0	-0.20	single_token_only	
+pau	pau	B6	0	-0.20	single_token_only	
+pegn	peng	B5	0	-0.15	continuous	peng
+pei	pei	B1	0	0.00	continuous	
+pek	pek	B6	0	-0.20	single_token_only	
+pen	pen	B1	0	0.00	continuous	
+pen	peng	LayerA_Coda	1	-0.24	continuous	peng
+peng	peng	B1	0	0.00	continuous	
+peng	pen	LayerA_Coda	1	-0.24	continuous	pen
+pet	pet	B6	0	-0.20	single_token_only	
+pi	pi	B1	0	0.00	continuous	
+pian	pian	B1	0	0.00	continuous	
+piao	piao	B1	0	0.00	continuous	
+pie	pie	B1	0	0.00	continuous	
+pien	pian	B4	0	-0.10	continuous	pian
+pign	ping	B5	0	-0.15	continuous	ping
+pik	pik	B6	0	-0.20	single_token_only	
+pin	pin	B1	0	0.00	continuous	
+pin	ping	LayerA_Coda	1	-0.24	continuous	ping
+ping	ping	B1	0	0.00	continuous	
+ping	pin	LayerA_Coda	1	-0.24	continuous	pin
+pit	pit	B6	0	-0.20	single_token_only	
+piu	piu	B6	0	-0.20	single_token_only	
+po	po	B1	0	0.00	continuous	
+pok	pok	B6	0	-0.20	single_token_only	
+pou	pou	B1	0	0.00	continuous	
+pu	pu	B1	0	0.00	continuous	
+puk	puk	B6	0	-0.20	single_token_only	
+put	put	B6	0	-0.20	single_token_only	
+qa	cha	B4	0	-0.10	continuous	cha
+qai	chai	B4	0	-0.10	continuous	chai
+qain	qian	B5	0	-0.15	continuous	qian
+qaio	qiao	B5	0	-0.15	continuous	qiao
+qan	chan	B4	0	-0.10	continuous	chan
+qang	chang	B4	0	-0.10	continuous	chang
+qao	chao	B4	0	-0.10	continuous	chao
+qaun	quan	B5	0	-0.15	continuous	quan
+qe	che	B4	0	-0.10	continuous	che
+qen	chen	B4	0	-0.10	continuous	chen
+qeng	cheng	B4	0	-0.10	continuous	cheng
+qi	qi	B1	0	0.00	continuous	
+qia	qia	B1	0	0.00	continuous	
+qiagn	qiang	B5	0	-0.15	continuous	qiang
+qian	qian	B1	0	0.00	continuous	
+qian	qiang	LayerA_Coda	1	-0.24	continuous	qiang
+qian	quan	LayerA_Coda	1	-0.24	continuous	quan
+qiang	qiang	B1	0	0.00	continuous	
+qiang	qian	LayerA_Coda	1	-0.24	continuous	qian
+qiao	qiao	B1	0	0.00	continuous	
+qie	qie	B1	0	0.00	continuous	
+qien	qian	B4	0	-0.10	continuous	qian
+qign	qing	B5	0	-0.15	continuous	qing
+qin	qin	B1	0	0.00	continuous	
+qin	qing	LayerA_Coda	1	-0.24	continuous	qing
+qing	qing	B1	0	0.00	continuous	
+qing	qin	LayerA_Coda	1	-0.24	continuous	qin
+qiogn	qiong	B5	0	-0.15	continuous	qiong
+qiong	qiong	B1	0	0.00	continuous	
+qiou	qiu	B3	0	0.00	continuous	qiu
+qiu	qiu	B1	0	0.00	continuous	
+qiuan	quan	B5	0	-0.15	continuous	quan
+qiung	qiong	B4	0	-0.10	continuous	qiong
+qong	chong	B4	0	-0.10	continuous	chong
+qou	chou	B4	0	-0.10	continuous	chou
+qu	qu	B1	0	0.00	continuous	
+quan	quan	B1	0	0.00	continuous	
+que	que	B1	0	0.00	continuous	
+qun	qun	B1	0	0.00	continuous	
+qv	qu	B3	0	0.00	continuous	qu
+qvan	quan	B3	0	0.00	continuous	quan
+qve	que	B3	0	0.00	continuous	que
+qvn	qun	B3	0	0.00	continuous	qun
+ragn	rang	B5	0	-0.15	continuous	rang
+ran	ran	B1	0	0.00	continuous	
+ran	yan	LayerA_Init	1	-0.18	continuous	yan
+ran	rang	LayerA_Coda	1	-0.24	continuous	rang
+ran	ruan	LayerA_Coda	1	-0.24	continuous	ruan
+rang	rang	B1	0	0.00	continuous	
+rang	yang	LayerA_Init	1	-0.18	continuous	yang
+rang	ran	LayerA_Coda	1	-0.24	continuous	ran
+rao	rao	B1	0	0.00	continuous	
+rao	yao	LayerA_Init	1	-0.18	continuous	yao
+raun	ruan	B5	0	-0.15	continuous	ruan
+re	re	B1	0	0.00	continuous	
+re	ye	LayerA_Init	1	-0.18	continuous	ye
+regn	reng	B5	0	-0.15	continuous	reng
+ren	ren	B1	0	0.00	continuous	
+ren	reng	LayerA_Coda	1	-0.24	continuous	reng
+reng	reng	B1	0	0.00	continuous	
+reng	ren	LayerA_Coda	1	-0.24	continuous	ren
+ri	ri	B1	0	0.00	continuous	
+ri	yi	LayerA_Init	1	-0.18	continuous	yi
+rih	ri	B4	0	-0.10	continuous	ri
+ro	ruo	B4	0	-0.10	continuous	ruo
+rogn	rong	B5	0	-0.15	continuous	rong
+rong	rong	B1	0	0.00	continuous	
+rong	yong	LayerA_Init	1	-0.18	continuous	yong
+rou	rou	B1	0	0.00	continuous	
+rou	you	LayerA_Init	1	-0.18	continuous	you
+ru	ru	B1	0	0.00	continuous	
+ru	yu	LayerA_Init	1	-0.18	continuous	yu
+ruan	ruan	B1	0	0.00	continuous	
+ruan	yuan	LayerA_Init	1	-0.18	continuous	yuan
+ruei	rui	B3	0	0.00	continuous	rui
+ruen	run	B3	0	0.00	continuous	run
+rui	rui	B1	0	0.00	continuous	
+run	run	B1	0	0.00	continuous	
+run	yun	LayerA_Init	1	-0.18	continuous	yun
+rung	rong	B4	0	-0.10	continuous	rong
+ruo	ruo	B1	0	0.00	continuous	
+sa	sa	B1	0	0.00	continuous	
+sa	sha	LayerA_Init	1	-0.18	continuous	sha
+saa	saa	B6	0	-0.20	single_token_only	
+saai	saai	B6	0	-0.20	single_token_only	
+saak	saak	B6	0	-0.20	single_token_only	
+saam	saam	B6	0	-0.20	single_token_only	
+saan	saan	B6	0	-0.20	single_token_only	
+saang	saang	B6	0	-0.20	single_token_only	
+saap	saap	B6	0	-0.20	single_token_only	
+saat	saat	B6	0	-0.20	single_token_only	
+saau	saau	B6	0	-0.20	single_token_only	
+sagn	sang	B5	0	-0.15	continuous	sang
+sai	sai	B1	0	0.00	continuous	
+sai	shai	LayerA_Init	1	-0.18	continuous	shai
+sak	sak	B6	0	-0.20	single_token_only	
+sam	sam	B6	0	-0.20	single_token_only	
+san	san	B1	0	0.00	continuous	
+san	shan	LayerA_Init	1	-0.18	continuous	shan
+san	sang	LayerA_Coda	1	-0.24	continuous	sang
+san	suan	LayerA_Coda	1	-0.24	continuous	suan
+sang	sang	B1	0	0.00	continuous	
+sang	shang	LayerA_Init	1	-0.18	continuous	shang
+sang	san	LayerA_Coda	1	-0.24	continuous	san
+sao	sao	B1	0	0.00	continuous	
+sao	shao	LayerA_Init	1	-0.18	continuous	shao
+sap	sap	B6	0	-0.20	single_token_only	
+sat	sat	B6	0	-0.20	single_token_only	
+sau	sau	B6	0	-0.20	single_token_only	
+saun	suan	B5	0	-0.15	continuous	suan
+se	se	B1	0	0.00	continuous	
+se	she	LayerA_Init	1	-0.18	continuous	she
+segn	seng	B5	0	-0.15	continuous	seng
+sei	sei	B1	0	0.00	continuous	
+sei	shei	LayerA_Init	1	-0.18	continuous	shei
+sek	sek	B6	0	-0.20	single_token_only	
+sen	sen	B1	0	0.00	continuous	
+sen	shen	LayerA_Init	1	-0.18	continuous	shen
+sen	seng	LayerA_Coda	1	-0.24	continuous	seng
+seng	seng	B1	0	0.00	continuous	
+seng	sheng	LayerA_Init	1	-0.18	continuous	sheng
+seng	sen	LayerA_Coda	1	-0.24	continuous	sen
+seoi	seoi	B6	0	-0.20	single_token_only	
+seon	seon	B6	0	-0.20	single_token_only	
+seot	seot	B6	0	-0.20	single_token_only	
+sha	sha	B1	0	0.00	continuous	
+sha	sa	LayerA_Init	1	-0.18	continuous	sa
+shagn	shang	B5	0	-0.15	continuous	shang
+shai	shai	B1	0	0.00	continuous	
+shai	sai	LayerA_Init	1	-0.18	continuous	sai
+shan	shan	B1	0	0.00	continuous	
+shan	san	LayerA_Init	1	-0.18	continuous	san
+shan	shang	LayerA_Coda	1	-0.24	continuous	shang
+shan	shuan	LayerA_Coda	1	-0.24	continuous	shuan
+shang	shang	B1	0	0.00	continuous	
+shang	sang	LayerA_Init	1	-0.18	continuous	sang
+shang	shan	LayerA_Coda	1	-0.24	continuous	shan
+shao	shao	B1	0	0.00	continuous	
+shao	sao	LayerA_Init	1	-0.18	continuous	sao
+shaun	shuan	B5	0	-0.15	continuous	shuan
+she	she	B1	0	0.00	continuous	
+she	se	LayerA_Init	1	-0.18	continuous	se
+shegn	sheng	B5	0	-0.15	continuous	sheng
+shei	shei	B1	0	0.00	continuous	
+shei	sei	LayerA_Init	1	-0.18	continuous	sei
+shen	shen	B1	0	0.00	continuous	
+shen	sen	LayerA_Init	1	-0.18	continuous	sen
+shen	sheng	LayerA_Coda	1	-0.24	continuous	sheng
+sheng	sheng	B1	0	0.00	continuous	
+sheng	seng	LayerA_Init	1	-0.18	continuous	seng
+sheng	shen	LayerA_Coda	1	-0.24	continuous	shen
+shi	shi	B1	0	0.00	continuous	
+shi	si	LayerA_Init	1	-0.18	continuous	si
+shia	xia	B4	0	-0.10	continuous	xia
+shian	xian	B4	0	-0.10	continuous	xian
+shiang	xiang	B4	0	-0.10	continuous	xiang
+shiao	xiao	B4	0	-0.10	continuous	xiao
+shie	xie	B4	0	-0.10	continuous	xie
+shieh	xie	B4	0	-0.10	continuous	xie
+shih	shi	B4	0	-0.10	continuous	shi
+shin	xin	B4	0	-0.10	continuous	xin
+shing	xing	B4	0	-0.10	continuous	xing
+shiong	xiong	B4	0	-0.10	continuous	xiong
+shiu	xiu	B4	0	-0.10	continuous	xiu
+sho	shuo	B4	0	-0.10	continuous	shuo
+shou	shou	B1	0	0.00	continuous	
+shou	sou	LayerA_Init	1	-0.18	continuous	sou
+shu	shu	B1	0	0.00	continuous	
+shu	su	LayerA_Init	1	-0.18	continuous	su
+shua	shua	B1	0	0.00	continuous	
+shuagn	shuang	B5	0	-0.15	continuous	shuang
+shuai	shuai	B1	0	0.00	continuous	
+shuan	shuan	B1	0	0.00	continuous	
+shuan	suan	LayerA_Init	1	-0.18	continuous	suan
+shuan	shuang	LayerA_Coda	1	-0.24	continuous	shuang
+shuang	shuang	B1	0	0.00	continuous	
+shuang	shuan	LayerA_Coda	1	-0.24	continuous	shuan
+shuei	shui	B3	0	0.00	continuous	shui
+shuen	shun	B3	0	0.00	continuous	shun
+shui	shui	B1	0	0.00	continuous	
+shui	sui	LayerA_Init	1	-0.18	continuous	sui
+shun	shun	B1	0	0.00	continuous	
+shun	sun	LayerA_Init	1	-0.18	continuous	sun
+shuo	shuo	B1	0	0.00	continuous	
+shuo	suo	LayerA_Init	1	-0.18	continuous	suo
+shyu	xu	B4	0	-0.10	continuous	xu
+shyuan	xuan	B4	0	-0.10	continuous	xuan
+shyue	xue	B4	0	-0.10	continuous	xue
+shyun	xun	B4	0	-0.10	continuous	xun
+si	si	B1	0	0.00	continuous	
+si	shi	LayerA_Init	1	-0.18	continuous	shi
+si	xi	LayerA_Init	1	-0.18	continuous	xi
+sia	xia	B4	0	-0.10	continuous	xia
+sian	xian	B4	0	-0.10	continuous	xian
+siang	xiang	B4	0	-0.10	continuous	xiang
+siao	xiao	B4	0	-0.10	continuous	xiao
+sie	xie	B4	0	-0.10	continuous	xie
+sih	si	B4	0	-0.10	continuous	si
+sik	sik	B6	0	-0.20	single_token_only	
+sim	sim	B6	0	-0.20	single_token_only	
+sin	xin	B4	0	-0.10	continuous	xin
+sing	xing	B4	0	-0.10	continuous	xing
+siong	xiong	B4	0	-0.10	continuous	xiong
+sip	sip	B6	0	-0.20	single_token_only	
+sit	sit	B6	0	-0.20	single_token_only	
+siu	xiu	B4	0	-0.10	continuous	xiu
+so	suo	B4	0	-0.10	continuous	suo
+soe	soe	B6	0	-0.20	single_token_only	
+soek	soek	B6	0	-0.20	single_token_only	
+soeng	soeng	B6	0	-0.20	single_token_only	
+sogn	song	B5	0	-0.15	continuous	song
+soi	soi	B6	0	-0.20	single_token_only	
+sok	sok	B6	0	-0.20	single_token_only	
+song	song	B1	0	0.00	continuous	
+sou	sou	B1	0	0.00	continuous	
+sou	shou	LayerA_Init	1	-0.18	continuous	shou
+su	su	B1	0	0.00	continuous	
+su	shu	LayerA_Init	1	-0.18	continuous	shu
+suan	suan	B1	0	0.00	continuous	
+suan	shuan	LayerA_Init	1	-0.18	continuous	shuan
+suei	sui	B3	0	0.00	continuous	sui
+suen	sun	B3	0	0.00	continuous	sun
+sui	sui	B1	0	0.00	continuous	
+sui	shui	LayerA_Init	1	-0.18	continuous	shui
+suk	suk	B6	0	-0.20	single_token_only	
+sun	sun	B1	0	0.00	continuous	
+sun	shun	LayerA_Init	1	-0.18	continuous	shun
+sung	song	B4	0	-0.10	continuous	song
+suo	suo	B1	0	0.00	continuous	
+suo	shuo	LayerA_Init	1	-0.18	continuous	shuo
+syong	xiong	B4	0	-0.10	continuous	xiong
+syu	xu	B4	0	-0.10	continuous	xu
+syuan	xuan	B4	0	-0.10	continuous	xuan
+syue	xue	B4	0	-0.10	continuous	xue
+syun	xun	B4	0	-0.10	continuous	xun
+syut	syut	B6	0	-0.20	single_token_only	
+ta	ta	B1	0	0.00	continuous	
+taa	taa	B6	0	-0.20	single_token_only	
+taai	taai	B6	0	-0.20	single_token_only	
+taam	taam	B6	0	-0.20	single_token_only	
+taan	taan	B6	0	-0.20	single_token_only	
+taap	taap	B6	0	-0.20	single_token_only	
+taat	taat	B6	0	-0.20	single_token_only	
+tagn	tang	B5	0	-0.15	continuous	tang
+tai	tai	B1	0	0.00	continuous	
+tain	tian	B5	0	-0.15	continuous	tian
+taio	tiao	B5	0	-0.15	continuous	tiao
+tam	tam	B6	0	-0.20	single_token_only	
+tan	tan	B1	0	0.00	continuous	
+tan	tang	LayerA_Coda	1	-0.24	continuous	tang
+tan	tuan	LayerA_Coda	1	-0.24	continuous	tuan
+tang	tang	B1	0	0.00	continuous	
+tang	tan	LayerA_Coda	1	-0.24	continuous	tan
+tao	tao	B1	0	0.00	continuous	
+tau	tau	B6	0	-0.20	single_token_only	
+taun	tuan	B5	0	-0.15	continuous	tuan
+te	te	B1	0	0.00	continuous	
+tegn	teng	B5	0	-0.15	continuous	teng
+tei	tei	B1	0	0.00	continuous	
+tek	tek	B6	0	-0.20	single_token_only	
+teng	teng	B1	0	0.00	continuous	
+teoi	teoi	B6	0	-0.20	single_token_only	
+teon	teon	B6	0	-0.20	single_token_only	
+teot	teot	B6	0	-0.20	single_token_only	
+ti	ti	B1	0	0.00	continuous	
+tian	tian	B1	0	0.00	continuous	
+tiao	tiao	B1	0	0.00	continuous	
+tie	tie	B1	0	0.00	continuous	
+tien	tian	B4	0	-0.10	continuous	tian
+tign	ting	B5	0	-0.15	continuous	ting
+tik	tik	B6	0	-0.20	single_token_only	
+tim	tim	B6	0	-0.20	single_token_only	
+ting	ting	B1	0	0.00	continuous	
+tip	tip	B6	0	-0.20	single_token_only	
+tit	tit	B6	0	-0.20	single_token_only	
+to	tuo	B4	0	-0.10	continuous	tuo
+toe	toe	B6	0	-0.20	single_token_only	
+togn	tong	B5	0	-0.15	continuous	tong
+toi	toi	B6	0	-0.20	single_token_only	
+tok	tok	B6	0	-0.20	single_token_only	
+tong	tong	B1	0	0.00	continuous	
+tou	tou	B1	0	0.00	continuous	
+tsai	cai	B4	0	-0.10	continuous	cai
+tsan	can	B4	0	-0.10	continuous	can
+tsang	cang	B4	0	-0.10	continuous	cang
+tsao	cao	B4	0	-0.10	continuous	cao
+tse	ce	B4	0	-0.10	continuous	ce
+tsen	cen	B4	0	-0.10	continuous	cen
+tseng	ceng	B4	0	-0.10	continuous	ceng
+tso	cuo	B4	0	-0.10	continuous	cuo
+tsou	cou	B4	0	-0.10	continuous	cou
+tsu	cu	B4	0	-0.10	continuous	cu
+tsuan	cuan	B4	0	-0.10	continuous	cuan
+tsui	cui	B4	0	-0.10	continuous	cui
+tsun	cun	B4	0	-0.10	continuous	cun
+tsung	cong	B4	0	-0.10	continuous	cong
+tu	tu	B1	0	0.00	continuous	
+tuan	tuan	B1	0	0.00	continuous	
+tuei	tui	B3	0	0.00	continuous	tui
+tuen	tun	B3	0	0.00	continuous	tun
+tui	tui	B1	0	0.00	continuous	
+tuk	tuk	B6	0	-0.20	single_token_only	
+tun	tun	B1	0	0.00	continuous	
+tung	tong	B4	0	-0.10	continuous	tong
+tuo	tuo	B1	0	0.00	continuous	
+tyut	tyut	B6	0	-0.20	single_token_only	
+tzai	zai	B4	0	-0.10	continuous	zai
+tzan	zan	B4	0	-0.10	continuous	zan
+tzang	zang	B4	0	-0.10	continuous	zang
+tzao	zao	B4	0	-0.10	continuous	zao
+tze	ze	B4	0	-0.10	continuous	ze
+tzen	zen	B4	0	-0.10	continuous	zen
+tzeng	zeng	B4	0	-0.10	continuous	zeng
+tzo	zuo	B4	0	-0.10	continuous	zuo
+tzou	zou	B4	0	-0.10	continuous	zou
+tzu	zi	B4	0	-0.10	continuous	zi
+tzuan	zuan	B4	0	-0.10	continuous	zuan
+tzui	zui	B4	0	-0.10	continuous	zui
+tzun	zun	B4	0	-0.10	continuous	zun
+tzung	zong	B4	0	-0.10	continuous	zong
+uang	wang	B3	0	0.00	continuous	wang
+uei	wei	B3	0	0.00	continuous	wei
+uen	wen	B3	0	0.00	continuous	wen
+ueng	weng	B3	0	0.00	continuous	weng
+uk	uk	B6	0	-0.20	single_token_only	
+wa	wa	B1	0	0.00	continuous	
+waa	waa	B6	0	-0.20	single_token_only	
+waai	waai	B6	0	-0.20	single_token_only	
+waak	waak	B6	0	-0.20	single_token_only	
+waan	waan	B6	0	-0.20	single_token_only	
+waang	waang	B6	0	-0.20	single_token_only	
+waat	waat	B6	0	-0.20	single_token_only	
+wagn	wang	B5	0	-0.15	continuous	wang
+wai	wai	B1	0	0.00	continuous	
+wan	wan	B1	0	0.00	continuous	
+wan	wang	LayerA_Coda	1	-0.24	continuous	wang
+wang	wang	B1	0	0.00	continuous	
+wang	wan	LayerA_Coda	1	-0.24	continuous	wan
+wat	wat	B6	0	-0.20	single_token_only	
+wegn	weng	B5	0	-0.15	continuous	weng
+wei	wei	B1	0	0.00	continuous	
+wen	wen	B1	0	0.00	continuous	
+wen	weng	LayerA_Coda	1	-0.24	continuous	weng
+weng	weng	B1	0	0.00	continuous	
+weng	wen	LayerA_Coda	1	-0.24	continuous	wen
+wik	wik	B6	0	-0.20	single_token_only	
+wo	wo	B1	0	0.00	continuous	
+wok	wok	B6	0	-0.20	single_token_only	
+wu	wu	B1	0	0.00	continuous	
+wut	wut	B6	0	-0.20	single_token_only	
+xa	sha	B4	0	-0.10	continuous	sha
+xai	shai	B4	0	-0.10	continuous	shai
+xain	xian	B5	0	-0.15	continuous	xian
+xaio	xiao	B5	0	-0.15	continuous	xiao
+xan	shan	B4	0	-0.10	continuous	shan
+xang	shang	B4	0	-0.10	continuous	shang
+xao	shao	B4	0	-0.10	continuous	shao
+xaun	xuan	B5	0	-0.15	continuous	xuan
+xe	she	B4	0	-0.10	continuous	she
+xei	shei	B4	0	-0.10	continuous	shei
+xen	shen	B4	0	-0.10	continuous	shen
+xeng	sheng	B4	0	-0.10	continuous	sheng
+xi	xi	B1	0	0.00	continuous	
+xia	xia	B1	0	0.00	continuous	
+xiagn	xiang	B5	0	-0.15	continuous	xiang
+xian	xian	B1	0	0.00	continuous	
+xian	xiang	LayerA_Coda	1	-0.24	continuous	xiang
+xian	xuan	LayerA_Coda	1	-0.24	continuous	xuan
+xiang	xiang	B1	0	0.00	continuous	
+xiang	xian	LayerA_Coda	1	-0.24	continuous	xian
+xiao	xiao	B1	0	0.00	continuous	
+xie	xie	B1	0	0.00	continuous	
+xien	xian	B4	0	-0.10	continuous	xian
+xign	xing	B5	0	-0.15	continuous	xing
+xin	xin	B1	0	0.00	continuous	
+xin	xing	LayerA_Coda	1	-0.24	continuous	xing
+xing	xing	B1	0	0.00	continuous	
+xing	xin	LayerA_Coda	1	-0.24	continuous	xin
+xiogn	xiong	B5	0	-0.15	continuous	xiong
+xiong	xiong	B1	0	0.00	continuous	
+xiou	xiu	B3	0	0.00	continuous	xiu
+xiu	xiu	B1	0	0.00	continuous	
+xiuan	xuan	B5	0	-0.15	continuous	xuan
+xiung	xiong	B4	0	-0.10	continuous	xiong
+xou	shou	B4	0	-0.10	continuous	shou
+xu	xu	B1	0	0.00	continuous	
+xuan	xuan	B1	0	0.00	continuous	
+xue	xue	B1	0	0.00	continuous	
+xun	xun	B1	0	0.00	continuous	
+xv	xu	B3	0	0.00	continuous	xu
+xvan	xuan	B3	0	0.00	continuous	xuan
+xve	xue	B3	0	0.00	continuous	xue
+xvn	xun	B3	0	0.00	continuous	xun
+ya	ya	B1	0	0.00	continuous	
+yagn	yang	B5	0	-0.15	continuous	yang
+yai	ya	B4	0	-0.10	continuous	ya
+yam	yam	B6	0	-0.20	single_token_only	
+yan	yan	B1	0	0.00	continuous	
+yan	ran	LayerA_Init	1	-0.18	continuous	ran
+yan	yang	LayerA_Coda	1	-0.24	continuous	yang
+yan	yuan	LayerA_Coda	1	-0.24	continuous	yuan
+yang	yang	B1	0	0.00	continuous	
+yang	rang	LayerA_Init	1	-0.18	continuous	rang
+yang	yan	LayerA_Coda	1	-0.24	continuous	yan
+yao	yao	B1	0	0.00	continuous	
+yao	rao	LayerA_Init	1	-0.18	continuous	rao
+yap	yap	B6	0	-0.20	single_token_only	
+yat	yat	B6	0	-0.20	single_token_only	
+yau	yau	B6	0	-0.20	single_token_only	
+yaun	yuan	B5	0	-0.15	continuous	yuan
+ye	ye	B1	0	0.00	continuous	
+ye	re	LayerA_Init	1	-0.18	continuous	re
+yen	yan	B4	0	-0.10	continuous	yan
+yeuk	yeuk	B6	0	-0.20	single_token_only	
+yi	yi	B1	0	0.00	continuous	
+yi	ri	LayerA_Init	1	-0.18	continuous	ri
+yign	ying	B5	0	-0.15	continuous	ying
+yik	yik	B6	0	-0.20	single_token_only	
+yim	yim	B6	0	-0.20	single_token_only	
+yin	yin	B1	0	0.00	continuous	
+yin	ying	LayerA_Coda	1	-0.24	continuous	ying
+ying	ying	B1	0	0.00	continuous	
+ying	yin	LayerA_Coda	1	-0.24	continuous	yin
+yip	yip	B6	0	-0.20	single_token_only	
+yit	yit	B6	0	-0.20	single_token_only	
+yiuan	yuan	B5	0	-0.15	continuous	yuan
+yo	yo	B1	0	0.00	continuous	
+yogn	yong	B5	0	-0.15	continuous	yong
+yong	yong	B1	0	0.00	continuous	
+yong	rong	LayerA_Init	1	-0.18	continuous	rong
+you	you	B1	0	0.00	continuous	
+you	rou	LayerA_Init	1	-0.18	continuous	rou
+yu	yu	B1	0	0.00	continuous	
+yu	ru	LayerA_Init	1	-0.18	continuous	ru
+yuan	yuan	B1	0	0.00	continuous	
+yuan	ruan	LayerA_Init	1	-0.18	continuous	ruan
+yue	yue	B1	0	0.00	continuous	
+yuk	yuk	B6	0	-0.20	single_token_only	
+yun	yun	B1	0	0.00	continuous	
+yun	run	LayerA_Init	1	-0.18	continuous	run
+yung	yong	B4	0	-0.10	continuous	yong
+yut	yut	B6	0	-0.20	single_token_only	
+yv	yu	B3	0	0.00	continuous	yu
+yvan	yuan	B3	0	0.00	continuous	yuan
+yve	yue	B3	0	0.00	continuous	yue
+yvn	yun	B3	0	0.00	continuous	yun
+za	za	B1	0	0.00	continuous	
+za	zha	LayerA_Init	1	-0.18	continuous	zha
+zaa	zaa	B6	0	-0.20	single_token_only	
+zaai	zaai	B6	0	-0.20	single_token_only	
+zaak	zaak	B6	0	-0.20	single_token_only	
+zaam	zaam	B6	0	-0.20	single_token_only	
+zaan	zaan	B6	0	-0.20	single_token_only	
+zaang	zaang	B6	0	-0.20	single_token_only	
+zaap	zaap	B6	0	-0.20	single_token_only	
+zaat	zaat	B6	0	-0.20	single_token_only	
+zaau	zaau	B6	0	-0.20	single_token_only	
+zagn	zang	B5	0	-0.15	continuous	zang
+zai	zai	B1	0	0.00	continuous	
+zai	zhai	LayerA_Init	1	-0.18	continuous	zhai
+zak	zak	B6	0	-0.20	single_token_only	
+zam	zam	B6	0	-0.20	single_token_only	
+zan	zan	B1	0	0.00	continuous	
+zan	zhan	LayerA_Init	1	-0.18	continuous	zhan
+zan	zang	LayerA_Coda	1	-0.24	continuous	zang
+zan	zuan	LayerA_Coda	1	-0.24	continuous	zuan
+zang	zang	B1	0	0.00	continuous	
+zang	zhang	LayerA_Init	1	-0.18	continuous	zhang
+zang	zan	LayerA_Coda	1	-0.24	continuous	zan
+zao	zao	B1	0	0.00	continuous	
+zao	zhao	LayerA_Init	1	-0.18	continuous	zhao
+zap	zap	B6	0	-0.20	single_token_only	
+zat	zat	B6	0	-0.20	single_token_only	
+zau	zau	B6	0	-0.20	single_token_only	
+zaun	zuan	B5	0	-0.15	continuous	zuan
+ze	ze	B1	0	0.00	continuous	
+ze	zhe	LayerA_Init	1	-0.18	continuous	zhe
+zegn	zeng	B5	0	-0.15	continuous	zeng
+zei	zei	B1	0	0.00	continuous	
+zei	zhei	LayerA_Init	1	-0.18	continuous	zhei
+zek	zek	B6	0	-0.20	single_token_only	
+zen	zen	B1	0	0.00	continuous	
+zen	zhen	LayerA_Init	1	-0.18	continuous	zhen
+zen	zeng	LayerA_Coda	1	-0.24	continuous	zeng
+zeng	zeng	B1	0	0.00	continuous	
+zeng	zheng	LayerA_Init	1	-0.18	continuous	zheng
+zeng	zen	LayerA_Coda	1	-0.24	continuous	zen
+zeoi	zeoi	B6	0	-0.20	single_token_only	
+zeon	zeon	B6	0	-0.20	single_token_only	
+zeot	zeot	B6	0	-0.20	single_token_only	
+zha	zha	B1	0	0.00	continuous	
+zha	za	LayerA_Init	1	-0.18	continuous	za
+zhagn	zhang	B5	0	-0.15	continuous	zhang
+zhai	zhai	B1	0	0.00	continuous	
+zhai	zai	LayerA_Init	1	-0.18	continuous	zai
+zhan	zhan	B1	0	0.00	continuous	
+zhan	zan	LayerA_Init	1	-0.18	continuous	zan
+zhan	zhang	LayerA_Coda	1	-0.24	continuous	zhang
+zhan	zhuan	LayerA_Coda	1	-0.24	continuous	zhuan
+zhang	zhang	B1	0	0.00	continuous	
+zhang	zang	LayerA_Init	1	-0.18	continuous	zang
+zhang	zhan	LayerA_Coda	1	-0.24	continuous	zhan
+zhao	zhao	B1	0	0.00	continuous	
+zhao	zao	LayerA_Init	1	-0.18	continuous	zao
+zhaun	zhuan	B5	0	-0.15	continuous	zhuan
+zhe	zhe	B1	0	0.00	continuous	
+zhe	ze	LayerA_Init	1	-0.18	continuous	ze
+zhegn	zheng	B5	0	-0.15	continuous	zheng
+zhei	zhei	B1	0	0.00	continuous	
+zhei	zei	LayerA_Init	1	-0.18	continuous	zei
+zhen	zhen	B1	0	0.00	continuous	
+zhen	zen	LayerA_Init	1	-0.18	continuous	zen
+zhen	zheng	LayerA_Coda	1	-0.24	continuous	zheng
+zheng	zheng	B1	0	0.00	continuous	
+zheng	zeng	LayerA_Init	1	-0.18	continuous	zeng
+zheng	zhen	LayerA_Coda	1	-0.24	continuous	zhen
+zhi	zhi	B1	0	0.00	continuous	
+zhi	zi	LayerA_Init	1	-0.18	continuous	zi
+zhia	jia	B4	0	-0.10	continuous	jia
+zhian	jian	B4	0	-0.10	continuous	jian
+zhiang	jiang	B4	0	-0.10	continuous	jiang
+zhiao	jiao	B4	0	-0.10	continuous	jiao
+zhie	jie	B4	0	-0.10	continuous	jie
+zhih	zhi	B4	0	-0.10	continuous	zhi
+zhin	jin	B4	0	-0.10	continuous	jin
+zhing	jing	B4	0	-0.10	continuous	jing
+zhiong	jiong	B4	0	-0.10	continuous	jiong
+zhiu	jiu	B4	0	-0.10	continuous	jiu
+zho	zhuo	B4	0	-0.10	continuous	zhuo
+zhogn	zhong	B5	0	-0.15	continuous	zhong
+zhong	zhong	B1	0	0.00	continuous	
+zhong	zong	LayerA_Init	1	-0.18	continuous	zong
+zhou	zhou	B1	0	0.00	continuous	
+zhou	zou	LayerA_Init	1	-0.18	continuous	zou
+zhu	zhu	B1	0	0.00	continuous	
+zhu	zu	LayerA_Init	1	-0.18	continuous	zu
+zhua	zhua	B1	0	0.00	continuous	
+zhuagn	zhuang	B5	0	-0.15	continuous	zhuang
+zhuai	zhuai	B1	0	0.00	continuous	
+zhuan	zhuan	B1	0	0.00	continuous	
+zhuan	zuan	LayerA_Init	1	-0.18	continuous	zuan
+zhuan	zhuang	LayerA_Coda	1	-0.24	continuous	zhuang
+zhuang	zhuang	B1	0	0.00	continuous	
+zhuang	zhuan	LayerA_Coda	1	-0.24	continuous	zhuan
+zhuei	zhui	B3	0	0.00	continuous	zhui
+zhuen	zhun	B3	0	0.00	continuous	zhun
+zhui	zhui	B1	0	0.00	continuous	
+zhui	zui	LayerA_Init	1	-0.18	continuous	zui
+zhun	zhun	B1	0	0.00	continuous	
+zhun	zun	LayerA_Init	1	-0.18	continuous	zun
+zhung	zhong	B4	0	-0.10	continuous	zhong
+zhuo	zhuo	B1	0	0.00	continuous	
+zhuo	zuo	LayerA_Init	1	-0.18	continuous	zuo
+zhyu	ju	B4	0	-0.10	continuous	ju
+zhyuan	juan	B4	0	-0.10	continuous	juan
+zhyue	jue	B4	0	-0.10	continuous	jue
+zhyun	jun	B4	0	-0.10	continuous	jun
+zi	zi	B1	0	0.00	continuous	
+zi	ji	LayerA_Init	1	-0.18	continuous	ji
+zi	zhi	LayerA_Init	1	-0.18	continuous	zhi
+zia	jia	B4	0	-0.10	continuous	jia
+zian	jian	B4	0	-0.10	continuous	jian
+ziang	jiang	B4	0	-0.10	continuous	jiang
+ziao	jiao	B4	0	-0.10	continuous	jiao
+zie	jie	B4	0	-0.10	continuous	jie
+zih	zi	B4	0	-0.10	continuous	zi
+zik	zik	B6	0	-0.20	single_token_only	
+zim	zim	B6	0	-0.20	single_token_only	
+zin	jin	B4	0	-0.10	continuous	jin
+zing	jing	B4	0	-0.10	continuous	jing
+ziong	jiong	B4	0	-0.10	continuous	jiong
+zip	zip	B6	0	-0.20	single_token_only	
+zit	zit	B6	0	-0.20	single_token_only	
+ziu	jiu	B4	0	-0.10	continuous	jiu
+zo	zuo	B4	0	-0.10	continuous	zuo
+zoe	zoe	B6	0	-0.20	single_token_only	
+zoek	zoek	B6	0	-0.20	single_token_only	
+zoeng	zoeng	B6	0	-0.20	single_token_only	
+zogn	zong	B5	0	-0.15	continuous	zong
+zoi	zoi	B6	0	-0.20	single_token_only	
+zok	zok	B6	0	-0.20	single_token_only	
+zong	zong	B1	0	0.00	continuous	
+zong	zhong	LayerA_Init	1	-0.18	continuous	zhong
+zou	zou	B1	0	0.00	continuous	
+zou	zhou	LayerA_Init	1	-0.18	continuous	zhou
+zu	zu	B1	0	0.00	continuous	
+zu	zhu	LayerA_Init	1	-0.18	continuous	zhu
+zuan	zuan	B1	0	0.00	continuous	
+zuan	zhuan	LayerA_Init	1	-0.18	continuous	zhuan
+zuei	zui	B3	0	0.00	continuous	zui
+zuen	zun	B3	0	0.00	continuous	zun
+zui	zui	B1	0	0.00	continuous	
+zui	zhui	LayerA_Init	1	-0.18	continuous	zhui
+zuk	zuk	B6	0	-0.20	single_token_only	
+zun	zun	B1	0	0.00	continuous	
+zun	zhun	LayerA_Init	1	-0.18	continuous	zhun
+zung	zong	B4	0	-0.10	continuous	zong
+zuo	zuo	B1	0	0.00	continuous	
+zuo	zhuo	LayerA_Init	1	-0.18	continuous	zhuo
+zyu	ju	B4	0	-0.10	continuous	ju
+zyuan	juan	B4	0	-0.10	continuous	juan
+zyue	jue	B4	0	-0.10	continuous	jue
+zyun	jun	B4	0	-0.10	continuous	jun
+zyut	zyut	B6	0	-0.20	single_token_only	
