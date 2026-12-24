@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-test_keypinyin.py — 16-Suite Automated Verification Harness for KeyPinyin (啟拼) v1.0.0
+test_keypinyin.py: 16-Suite Automated Verification Harness for KeyPinyin (啟拼) v1.0.1
 
 Verifies:
   1. Strict License Firewall (MIT + Unicode-3.0 + CC0-1.0 only, 64-hex SHA-256 pins)
@@ -338,6 +338,54 @@ class KeyPinyinTestSuite(unittest.TestCase):
             self.assertIn((syl, b), score_map)
             gap = abs(score_map[(syl, a)] - score_map[(syl, b)])
             self.assertLessEqual(gap, 0.0501, f"Parity gap exceeded for ({syl}, {a}/{b}): {gap}")
+
+        # Corpus-wide phrase-level co-standard 0.05 parity across all 6 HK_COSTANDARD_PARITY_PAIRS
+        phrase_scores = {
+            (pkey, pe.phrase): pe.score
+            for pkey, plist in self.engine.phrases_by_key.items()
+            for pe in plist
+        }
+        for primary_ch, secondary_ch in bk.HK_COSTANDARD_PARITY_PAIRS:
+            checked = 0
+            for (pkey, word), sc in phrase_scores.items():
+                if primary_ch in word:
+                    twin = word.replace(primary_ch, secondary_ch)
+                    if twin == word:
+                        continue
+                    checked += 1
+                    self.assertIn(
+                        (pkey, twin),
+                        phrase_scores,
+                        f"Missing co-standard phrase twin ({pkey!r}, {twin!r}) for {word!r}",
+                    )
+                    gap = sc - phrase_scores[(pkey, twin)]
+                    self.assertGreaterEqual(gap, 0.0, f"Primary {word} fell behind {twin} on {pkey}")
+                    self.assertLessEqual(gap, 0.0501, f"Phrase parity gap exceeded for {word}/{twin}: {gap}")
+                elif secondary_ch in word:
+                    pri = word.replace(secondary_ch, primary_ch)
+                    if pri != word:
+                        self.assertIn(
+                            (pkey, pri),
+                            phrase_scores,
+                            f"Missing co-standard primary phrase ({pkey!r}, {pri!r}) for {word!r}",
+                        )
+            self.assertGreater(checked, 0, f"Expected phrases for co-standard pair {primary_ch}/{secondary_ch}")
+
+        # Generic instant noodles resolve to HK co-standard 麪/麵 (never S2T fallback 方便面)
+        fbm = [c.text for c in self.engine.decode("fangbianmian", top_k=3)]
+        self.assertEqual(fbm[:2], ["方便麪", "方便麵"])
+
+        # All 33..48-stroke Tier 0 ideographs restored (only 6 Unicode 14.0 U+9FFx BMP tail chars absent upstream)
+        tier0_chars_all = {
+            e.char for entries in self.engine.chars_by_syl.values() for e in entries if e.tier == 0
+        }
+        missing_t0_strokes = sorted(ch for ch in tier0_chars_all if ch not in self.engine.strokes_by_char)
+        self.assertTrue(
+            all(0x9FF0 <= ord(ch) <= 0x9FFF for ch in missing_t0_strokes),
+            f"Unexpected Tier 0 chars missing from strokes table: {missing_t0_strokes[:10]}",
+        )
+        for complex_ch in ("龘", "齉", "鱻", "靐", "麤", "龗", "齾", "爩"):
+            self.assertIn(complex_ch, self.engine.strokes_by_char)
 
         # Soft HK primary preference: 群 > 羣 on qun
         self.assertLess(idx_in_cin("qun", "群"), idx_in_cin("qun", "羣"))
@@ -679,6 +727,24 @@ class KeyPinyinTestSuite(unittest.TestCase):
         self.assertEqual(fanying[0].text, "反應")
         self.assertIn("歡迎", [c.text for c in fanying[:3]])
 
+        # v1.0.1 calibrated mid-frequency exact-over-fuzzy anchors (-1.75 continuous Layer A)
+        for exact_q, exact_w in (
+            ("qinai", "親愛"),
+            ("mingzhu", "名著"),
+            ("yuanjian", "元件"),
+            ("huiji", "滙集"),
+            ("fanan", "犯案"),
+        ):
+            res = self.engine.decode(exact_q, top_k=5)
+            self.assertEqual(res[0].text, exact_w, f"{exact_q} expected exact #1 {exact_w}, got {res[:3]}")
+            self.assertEqual(res[0].rescue_hint, "")
+
+        # v1.0.1 B2 character rescue_hint propagation in multi-syllable Viterbi
+        haodiu_b2 = [c for c in self.engine.decode("haodiu", top_k=5) if "B2" in c.bucket]
+        self.assertTrue(haodiu_b2, "Expected B1+B2 candidates for haodiu")
+        for cand in haodiu_b2:
+            self.assertEqual(cand.rescue_hint, "hao diao", f"Corrupted B2 Viterbi hint on {cand}")
+
     # 15. Bilingual Flagship READMEs, SHA-256 Sync, Anchor Slugs & Attribution
     def test_15_bilingual_readmes_sha_sync_and_anchors(self) -> None:
         self.assertFalse((ASSETS_DIR / "architecture.svg").exists(), "Retired architecture.svg must be deleted")
@@ -835,6 +901,28 @@ class KeyPinyinTestSuite(unittest.TestCase):
             self.assertIn(scholar, research_text, f"Missing verified citation {scholar} in RESEARCH_METHODOLOGY.md")
             self.assertIn(scholar, readme_zh_text, f"Missing verified citation {scholar} in README.md")
             self.assertIn(scholar, readme_en_text, f"Missing verified citation {scholar} in README.en.md")
+
+        # Exact conformance vector count sync & GitHub-safe fenced ```math blocks
+        actual_vec_count = sum(
+            1
+            for line in self.vectors_path.read_text(encoding="utf-8").splitlines()
+            if line and not line.startswith("#") and not line.startswith("id\t")
+        )
+        for doc_label, doc_text in (
+            ("README.md", readme_zh_text),
+            ("README.en.md", readme_en_text),
+            ("RESEARCH_METHODOLOGY.md", research_text),
+            ("COMPLETE_REFERENCE.md", complete_text),
+        ):
+            self.assertIn(str(actual_vec_count), doc_text, f"Stale vector count in {doc_label} (expected {actual_vec_count})")
+        for math_label, math_text in (
+            ("RESEARCH_METHODOLOGY.md", research_text),
+            ("COMPLETE_REFERENCE.md", complete_text),
+        ):
+            self.assertGreaterEqual(math_text.count("```math"), 5, f"Missing fenced ```math blocks in {math_label}")
+            self.assertNotIn("\\min\\!", math_text, f"Unescaped \\min\\! breaks GitHub MathJax in {math_label}")
+        self.assertIn("Domains I through VII", research_text)
+        self.assertNotIn("Domains I through V ", research_text)
 
         # Public privacy guard (Unicode escapes so this file itself carries zero literal matches)
         forbidden_re = re.compile(

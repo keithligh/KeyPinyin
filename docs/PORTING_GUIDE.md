@@ -37,7 +37,7 @@ Rime can consume `dist/keypinyin_characters.tsv`, `dist/keypinyin_phrases.tsv`, 
 schema:
   schema_id: keypinyin
   name: 啟拼 KeyPinyin
-  version: "1.0.0"
+  version: "1.0.1"
 
 speller:
   alphabet: abcdefghijklmnopqrstuvwxyz
@@ -110,7 +110,7 @@ Use [`keypinyin_ref.py`](../keypinyin_ref.py) as the executable blueprint alongs
    - Split raw input on explicit `'` apostrophes **and whitespace** (`re.split(r"['\s]+", cleaned)`); never emit a syllable edge crossing an explicit boundary.
    - Enforce `if route.dag_scope == "single_token_only": require(start == 0 and end == total_len and not has_explicit_boundary)`.
 2. **Word-Lattice, Conservation-Law Boundary Scoring & Dual-Track Viterbi (see [`RESEARCH_METHODOLOGY.md`](RESEARCH_METHODOLOGY.md) §5 for mathematical proofs):**
-   - Apply continuous `LayerA_Init = -1.45` and `LayerA_Coda = -1.45` penalties (separate from `.cin` single-char table sorting penalties) with `MAX_CHAIN_PENALTY = -3.20` so multi-merger learner phrases are never prematurely pruned.
+   - Apply continuous `LayerA_Init = -1.75` and `LayerA_Coda = -1.75` penalties (separate from `.cin` single-char table sorting penalties) with `MAX_CHAIN_PENALTY = -3.60` so multi-merger learner phrases are never prematurely pruned.
    - Expand continuous syllable chains (`len 2..6`) against `dist/keypinyin_phrases.tsv`, adding a per-extra-syllable cohesion bonus `+0.35 * (depth - 1)`.
    - Add single-character edges from `dist/keypinyin_characters.tsv` without an extra split penalty; apply `SEGMENT_TRANSITION_PENALTY = -0.35` on every non-initial segment transition (so `3+1` and `2+2` partitions of the same length carry identical structural cost `0.35 * (N + 1 - 2K)` rather than ad-hoc length bias).
    - Maintain **dual-track beams** (`exact` `tier == 0` and `fuzzy` `tier > 0`, `BEAM_WIDTH = 12` each) so fuzzy paths never crowd out exact canonical sentences.
@@ -123,4 +123,4 @@ Use [`keypinyin_ref.py`](../keypinyin_ref.py) as the executable blueprint alongs
    - **Post-Digit Punctuation:** Keep `.`, `:`, `,` half-width immediately after ASCII `0–9` (`3.14`, `12:30`, `1,000`).
    - **Quiet Coach:** Display `rescue_hint` ONLY when `candidate.rescue_hint != ""` (guaranteed silent on canonical `B1`).
 4. **Automated Conformance Certification:**
-   - Run your engine against every row of [`tests/conformance_vectors.tsv`](../tests/conformance_vectors.tsv). A 100% pass rate certifies full `KeyPinyin v1.0.0` conformance.
+   - Run your engine against every row of [`tests/conformance_vectors.tsv`](../tests/conformance_vectors.tsv). A 100% pass rate certifies full `KeyPinyin v1.0.1` conformance.

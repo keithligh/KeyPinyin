@@ -1,4 +1,4 @@
-# KeyPinyin (啟拼) v1.0.0 5-Stroke Lookup Table (h=一 s=丨 p=丿 n=丶 z=乛; CC0-1.0)
+# KeyPinyin (啟拼) v1.0.1 5-Stroke Lookup Table (h=一 s=丨 p=丿 n=丶 z=乛; CC0-1.0)
 char	strokes
 㐀	shhsh
 㐁	hszpnh
@@ -4487,7 +4487,7 @@ char	strokes
 䖄	shhshsshszhhhpnpsnhhhshnnnn
 䖅	shhshnzsnnpnszhszhszhhspnpnh
 䖆	shhshszpzhhnhszhszhhhsshpzpn
-䖇	hsshspnphhszshspnnzpnnnnnzspzppp
+䖇	shhsphhszshspnhspnnzpnnnnnzshzppp
 䖈	shzphzhz
 䖉	shzphzhhz
 䖊	pnshzphzpz
@@ -5690,6 +5690,8 @@ char	strokes
 䨷	hszsnnpnhspnhspnpzhhshzn
 䨸	hszsnnpnzzspnnphshzhhnznn
 䨹	hszsnnpnpssphpnsznphhshnnnn
+䨺	hszsnnpnhhznhnzsnnpnhhznhnzsnnpnhhzn
+䨻	hszsnnpnszhshhnzsnnpnszhshhnzsnnpnszhshhnzsnnpnszhsh
 䨼	hhshpzhhshhspsnhhhshzn
 䨽	phhhshhhzhz
 䨾	nhpphhhshhh
@@ -6080,6 +6082,7 @@ char	strokes
 䮿	shhhsznnnnnnzhhsshpnszhshpn
 䯀	shhhsznnnnhsshhhhsshhhhsshhh
 䯁	shhhsznnnnnhzszhnphhhspznnpzn
+䯂	shhhsznnnnshhhsznnnnshhhsznnnnhspn
 䯃	zzhnnzzph
 䯄	zzhszhszpn
 䯅	zzhhsshhhznzn
@@ -6190,6 +6193,7 @@ char	strokes
 䰮	pszhshpzznnphhshphzhznp
 䰯	pszhshpzznhzphhpnznzshpn
 䰰	hnzsnnpnhpszsspszhshpzzn
+䰱	hnzsnnpnszhszhszhhspnpnhpszhshpzzn
 䰲	pzszhshnnnnz
 䰳	pzszhshnnnnhz
 䰴	pzszhshnnnnphz
@@ -6296,6 +6300,7 @@ char	strokes
 䲙	pzszhshnnnnphnphnzhhznzs
 䲚	pzszhshnnnnhszhspnzpszhhhpn
 䲛	pzszhshnnnnshhsszsshnzszhhh
+䲜	pzszhshnnnnpzszhshnnnnpzszhshnnnnpzszhshnnnn
 䲝	pzszhshhpnzz
 䲞	pzszhshhnhnph
 䲟	pzszhshhpshhzs
@@ -6412,6 +6417,8 @@ char	strokes
 䴎	szhshszhshszhshpszhhhznnnn
 䴏	hsshszhshhhznnnnpszhhhznnnn
 䴐	nnzhhshphhszsszhhhpnpszhhhznnnn
+䴑	szhshszhshszhshnnzszhhhpszhhhznnnn
+䴒	hnzsnnpnszhszhszhhspnpnhpszhhhznnnn
 䴓	hszspznzh
 䴔	nhpnpnpznzh
 䴕	hpznszpznzh
@@ -6564,6 +6571,7 @@ char	strokes
 䶨	shshpnpnhpnpnzspnhszhszhpnpn
 䶩	shshpnpnhpnpnzsnhnpszppznpshh
 䶪	shshpnpnhpnpnzshshpsnhhhshznp
+䶫	shshpnpnhpnpnzsszhszhhphshsshhhphpn
 䶬	hhshhsnhnphpznnhzhzhhh
 䶭	hpznphhsh
 䶮	hpznphhpn
@@ -15831,6 +15839,7 @@ char	strokes
 爦	nppnhszhszphhszsshszhhhpz
 爧	nppnhnzsnnpnszhszhszhhspnpnh
 爨	szhhzpshhzhhnzhspnhspnhpnnppn
+爩	nppnphhszshspnhspnnzpnnnnnzshzppp
 爪	ppsn
 爫	pnnp
 爬	ppsnzshz
@@ -25341,6 +25350,7 @@ char	strokes
 靍	hnzsnhpnpsnhhhshpszhhhznnnn
 靎	hnzshhhhpnhhsnphpszhhhznnnn
 靏	hnzshhhhnnzpsnhhhshpszhhhznnnn
+靐	hszsnnpnszhshhnzsnnpnszhshhnzsnnpnszhsh
 靑	hhshpzsh
 青	hhshpzhh
 靓	hhshpzhhszpz
@@ -26663,6 +26673,7 @@ char	strokes
 鱸	pzszhshnnnnshzphzszhshszssh
 鱹	pzszhshnnnnshhsszhszhpsnhhhsh
 鱺	pzszhshnnnnhsznhsznnhpzsshhzhz
+鱻	pzszhshnnnnpzszhshnnnnpzszhshnnnn
 鱼	pzszhshh
 鱽	pzszhshhzp
 鱾	pzszhshhzhz
@@ -27215,6 +27226,7 @@ char	strokes
 麡	nhpzsshhzhznhnpszppznpshh
 麢	nhpzsshhzhzhszsnnpnszhszhszh
 麣	nhpzsshhzhzszhszhhphshsshhhphpn
+麤	nhpzsshhzhznhpzsshhzhznhpzsshhzhz
 麥	hspnpnpnpzn
 麦	hhshpzn
 麧	hspnpnpnpznphz
@@ -27379,6 +27391,7 @@ char	strokes
 齆	pszhhhszhshhpszzzszhzshz
 齇	pszhhhszhshhpsshzphzszhhh
 齈	pszhhhszhshhpsszhsshhphhzpn
+齉	pszhhhszhshhpshszhsnzszhszhhhsshpzpn
 齊	nhnpszppznpshh
 齋	nhnpszppznpshhzpn
 齌	nhnpszppznpshhnppn
@@ -27431,6 +27444,7 @@ char	strokes
 齻	shshpnpnhpnpnzshsszhhhhpn
 齼	shshpnpnhpnpnzshspnhspnzshpn
 齽	shshpnpnhpnpnzshspnhspnhhspn
+齾	shzphzhszhsznphshpnnshshpnpnhpnpnzs
 齿	shshpnzs
 龀	shshpnzspz
 龁	shshpnzsphz
@@ -27455,6 +27469,8 @@ char	strokes
 龔	nhnphpznnhzhzhhhhsshpn
 龕	pnhszhnhnphpznnhzhzhhh
 龖	nhnphpznnhzhzhhhnhnphpznnhzhzhhh
+龗	hszsnnpnszhszhszhnhnphpznnhzhzhhh
+龘	nhnphpznnhzhzhhhnhnphpznnhzhzhhhnhnphpznnhzhzhhh
 龙	hppzn
 龚	hpznphsshpn
 龛	pnhszhhpznp
@@ -28853,6 +28869,7 @@ char	strokes
 𠔸	nzhszhszhshhsshhhpn
 𠔹	pnpnpshhzhhnzhsshpn
 𠔺	nphzhhsspnhphszhznp
+𠔻	szhszhpshhzhhhpnszhszhpshhzhhhpnszhszhpshhzhhhpnszhszhpshhzhhhpn
 𠔼	szh
 𠔽	szsz
 𠔾	ppzh
@@ -29764,6 +29781,7 @@ char	strokes
 𠣈	nhhhszhzznnnnzznnnnpzzp
 𠣉	hnzsnnpnhpszsspzszhpzzp
 𠣊	phhhshhhshzphzszhshnznnzp
+𠣋	phhhshhhhnzsnnpnszhszhszhhspnpnhzp
 𠣌	pzhp
 𠣍	pzhhs
 𠣎	pzzzn
@@ -30084,6 +30102,7 @@ char	strokes
 𠨉	pnpnpnpnspnpznsn
 𠨊	hhsshszhshpznsn
 𠨋	shszpnpnhshszpnpnhshszpnpnh
+𠨌	shszpznhspnhszsshhhzpnhszsshhhzpn
 𠨍	zpzs
 𠨎	zzzz
 𠨏	znzs
@@ -30281,6 +30300,7 @@ char	strokes
 𠫏	hpphspnphspnshshnhpnpnhs
 𠫐	hppszhhzzpnpszhhzzpnpszhhzzpn
 𠫑	hpshhhsznnnnshhhsznnnnshhhsznnnn
+𠫒	hppszhhzzpnhppszhhzzpnhppszhhzzpn
 𠫓	hzn
 𠫔	hzn
 𠫕	zzn
@@ -32911,6 +32931,8 @@ char	strokes
 𡔖	hshnhhhszhzznnnnzznnnnphpn
 𡔗	pnhszhszhpnpnpnhszhszhpnpnhsh
 𡔘	szszhpzshshhshszszhpzsszszhpzs
+𡔙	hshnhpzsshhzhznhpzsshhzhznhpzsshhzhz
+𡔚	nhpzsshhzhzhshhshnhpzsshhzhznhpzsshhzhz
 𡔛	zphsh
 𡔜	hshzhp
 𡔝	hshzpsshh
@@ -33967,6 +33989,7 @@ char	strokes
 𡤸	zphszshhhshhhshszhnphpzzshz
 𡤹	zphpzszhpznpzszhpznpzszhpzn
 𡤺	pzszhpznpzszhpznzphpzszhpzn
+𡤻	zphnhhhszhzznnnnzznnnnpszhhhznnnn
 𡤼	zzh
 𡤽	zzhh
 𡤾	zzhhh
@@ -34447,6 +34470,7 @@ char	strokes
 𡬙	nnzzshpshhsszsshnzszhhhpnsz
 𡬚	nnzpznszhnnzpznszhnnzpznszh
 𡬛	nnznznnnhnphszhshnnhnphszhshn
+𡬜	nnzhhsshpnnnnnzhhsshpnnnnnzhhsshpnnn
 𡬝	hszn
 𡬞	zzzhzn
 𡬟	phspnhzn
@@ -40594,6 +40618,7 @@ char	strokes
 𣌝	szhhszhhnhszhszhhhsshpzpn
 𣌞	nphssnphszhhnphhshpnhzhhzpn
 𣌟	szhhhnzsnnpnszhszhszhhspnpnh
+𣌠	hhhpnszhhhhhpnszhhhhhpnszhhhhhpnszhh
 𣌡	sszhhzn
 𣌢	szhhspn
 𣌣	pszhhpnz
@@ -40653,6 +40678,7 @@ char	strokes
 𣍙	hszhhpnnhpnphzhhsspn
 𣍚	zhhhshszhhzznnnnhshpnpzn
 𣍛	hszhhpnhszppshhzhhhpnhszhhhs
+𣍜	zhhhshszhhpnpnpshhzhhnzhsshhszhshpn
 𣍝	pszhh
 𣍞	pzhhpn
 𣍟	nzhpzhh
@@ -41967,6 +41993,7 @@ char	strokes
 𣡼	shszpnpnhshszpnpnhshszpnpnhhspn
 𣡽	hspnhspnhspnhspnhspnhspnhspnhspn
 𣡾	szhhhspnszhhhspnszhhhspnszhhhspn
+𣡿	hspnszhszhpshhzhhnzhspnhspnhpnnppn
 𣢀	zspzpn
 𣢁	zhppzpn
 𣢂	zhppzpn
@@ -44271,6 +44298,8 @@ char	strokes
 𤅽	nnnhsshszhhhpnhshpszhhhznnnn
 𤅾	nnnszhhszhhszhszhhshsshhhphpn
 𤅿	nnnshhhshhhszshszhnphhpnnszssh
+𤆀	nnnshhhsznnnnshhhsznnnnshhhsznnnn
+𤆁	pszhhzzpnpszhhzzpnpszhhzzpnpszhhzzpn
 𤆂	nppnh
 𤆃	znnppn
 𤆄	pznppn
@@ -45147,6 +45176,7 @@ char	strokes
 𤓫	nphpzpppnpszhzhzhnshzhzhznppn
 𤓬	psnhhhshpsnhhhshpsnhhhshnnnn
 𤓭	nppnpnpnhspnhspnszsshzhhznhzn
+𤓮	phhszshspnhspnnzpnnnnnzshzpppnppn
 𤓯	hpsn
 𤓰	ppzn
 𤓱	ppsnz
@@ -47229,6 +47259,8 @@ char	strokes
 𤴎	pnnpzhszhsshznhszhhspnszhsh
 𤴏	szhshhsshpnszsshzznnnnpsnhhhsh
 𤴐	szhshszhshszszhhszszhhszhshszhsh
+𤴑	szhshszhshszhshszhshhnzsnnpnszhsh
+𤴒	szhshszhshszzhzpszhhhznnnnszhshszhsh
 𤴓	hshpn
 𤴔	zshsh
 𤴕	hzshpn
@@ -48205,6 +48237,7 @@ char	strokes
 𥃠	pzszhshnnnnszhhnphpnszssh
 𥃡	hszhszphpnhszhszhpnpnszssh
 𥃢	pzszhhzhzpzszhpzhszhszphhszssh
+𥃣	nphhshszsshnphhshszsshnphhshszssh
 𥃤	szhhhz
 𥃥	szhhhz
 𥃦	pnszhhh
@@ -48909,6 +48942,8 @@ char	strokes
 𥎡	znzzpszhhhszhhhpsnhhhsh
 𥎢	znzzphspnnzhspnhspnnnnn
 𥎣	znzzpnnzpnpshhzhhzhhzhhz
+𥎤	znzzpszhhspshhzhhnzhspnhspnhpnnppn
+𥎥	znzzpnhszhhspshhzhhnzhspnhspnhpnnppn
 𥎦	hpphhpn
 𥎧	phhpnhs
 𥎨	hzphhpn
@@ -49515,6 +49550,7 @@ char	strokes
 𥘁	hpszhshhsszsshzznnnnpsnhhhsh
 𥘂	hpszhnhhhszhzznnnnzznnnnphpn
 𥘃	hpszhhnzsnnpnszhszhszhhspnpnh
+𥘄	hpszhphhszshspnhspnnzpnnnnnzshzppp
 𥘅	hspz
 𥘆	nhpsnz
 𥘇	nhpsnhz
@@ -50311,6 +50347,7 @@ char	strokes
 𥤞	phspnhnzsnnpnszhszhszhhspnpnh
 𥤟	phspnhszhszphshszpnnnnnhszssh
 𥤠	phspnzhhzhhnnnnhssszhhszhshhzhh
+𥤡	shhhsznnnnshhhsznnnnshhhsznnnnphspn
 𥤢	nszpz
 𥤣	nnzpzzz
 𥤤	nnzpzpz
@@ -51945,6 +51982,7 @@ char	strokes
 𥾁	nphspnshszpnnnnnhszhhszhzss
 𥾂	nphspnhnzsnnpnszhszhszhhspnpnh
 𥾃	nphspnnhhhszhzznnnnzznnnnszhshn
+𥾄	shszpnpnhshszpnpnhshszpnpnhnphspn
 𥾅	zznnnnhs
 𥾆	zznnnnzz
 𥾇	zznnnnzz
@@ -54568,6 +54606,8 @@ char	strokes
 𦧁	szhszhpshhzhhnzpznnznhhhpnhhs
 𦧂	pszpnhpshhzhhpszpnhpshhzhhhpn
 𦧃	zhpnphspnzphhsspsnhhhshpshzhh
+𦧄	zhzzshhhhpshshpzhshpzszhzshhhhpsszhzs
+𦧅	szhszhpshhzhhhpnszhszhpshhzhhhpnszhszhpshhzhhhpn
 𦧆	hhsszhh
 𦧇	hhsszhzsz
 𦧈	hhsszhpnhz
@@ -56565,11 +56605,13 @@ char	strokes
 𧆐	shhsnhnphszhhhspznhshszhhhpn
 𧆑	shhshnzsnnpnpsnhhhshpsnhhhsh
 𧆒	shhshhpshhpsszhhpsnhhhshnznn
+𧆓	shhsnhpzsshhzhznhpzsshhzhznhpzsshhzhz
 𧆔	shhshsszhszhnzszhszhhhsshpzpn
 𧆕	shhsszhsphspnphspnphspnphspnh
 𧆖	shhshsshszhhshpnhshpszhhhznnnn
 𧆗	shhsshszpnnnnnhshszpnnnnnhszssh
-𧆙	hshshssszhhhpnshhhshhhhszhzznspn
+𧆘	shhsszhspnhspnhspnhspnhspnhspnhspnhspnhspnh
+𧆙	shhsshhsszhhhpnshhhshhhhszhzznzpn
 𧆚	shhshsshszhhhpnpszhhhznnnnhphs
 𧆛	shzphzzn
 𧆜	shzphzhhz
@@ -58172,6 +58214,10 @@ char	strokes
 𧟙	nhpspnhnzsnnpnszhszhszhhspnpnh
 𧟚	nhpspnshhshpnszspnpnpnpnszhshn
 𧟛	nhnphpshhzhhznhnphpshhzhhznhpzpn
+𧟜	nhpspnhnphspnhnphspnhnphspnhnphspn
+𧟝	nhpspnpnhhsnphszhhhszhhhpsnhhhshzn
+𧟞	nhpspnnhnphzpshhzhhnhnphzpshhzhhnhpzpn
+𧟟	nhnphpznnhzhzhhhnhnphpznnhzhzhhhnhpzpn
 𧟠	hszsshh
 𧟡	hszsshh
 𧟢	zhszpzh
@@ -58379,6 +58425,9 @@ char	strokes
 𧢬	hshhshhshhpzszhhhpzszhhhpz
 𧢭	szhhhszhhhpsnhhhshznszhhhpz
 𧢮	hsznhsznnhpzsshhzhzszhhhpz
+𧢯	shhsszhszhpsnhhhshznnznnznnszhhhpz
+𧢰	hssszhszhpsnhhhshznnznnznnszhhhpz
+𧢱	hnzsnnpnszhszhszhhspnpnhpnpnpshhzhhnzszhhhpz
 𧢲	pzszpnpn
 𧢳	pzpzhshz
 𧢴	pzpzhshhz
@@ -59138,6 +59187,7 @@ char	strokes
 𧮦	nhhhszhnhhhszhnhhhszhnhhhszh
 𧮧	nhhhszhshhsszhhszhhhsznphspn
 𧮨	nhhhszhnhszhszhzhshhzpnpnpzpn
+𧮩	nhnphpznnhzhzhhhnhnphpznnhzhzhhhnhhhszh
 𧮪	nzshszh
 𧮫	pnpnszh
 𧮬	pnpnszhszh
@@ -59383,6 +59433,7 @@ char	strokes
 𧲜	zhpszhnhnphhspzszshpzpppn
 𧲝	ppszshszhhzshhzpznnhpzpppn
 𧲞	ppszshszhhzshhzpznnhpzpppnszs
+𧲟	hpzpppnhpzpppnhhspnhhspnszhshnszhshn
 𧲠	pnnpzppz
 𧲡	pnnpzppzp
 𧲢	pnnpzppphz
@@ -60773,6 +60824,7 @@ char	strokes
 𨈋	szhshshphnphnpnhszhszhszhszhss
 𨈌	szhshshnhhhszhzznnnnzznnnnnznn
 𨈍	szhshshszhhhpnszhhhpnpsnhhhshzn
+𨈎	szhshshnhhhszhzznnnnzznnnnpszhhhznnnn
 𨈏	psznh
 𨈐	pszhp
 𨈑	pszhhh
@@ -61274,6 +61326,7 @@ char	strokes
 𨐁	hszhhhsszhshszhshszhshnzszhhh
 𨐂	hszhhhspnnphppszhhpshhzhhpnpzn
 𨐃	pnhhsnphpnhhsnphpnhhsnphhszhhhs
+𨐄	hszhhhspnnpznszznhszhhhsszhshszpnszhsh
 𨐅	hzshpzzn
 𨐆	hzshhhps
 𨐇	hzshhpznp
@@ -63377,6 +63430,8 @@ char	strokes
 𨰹	pnhhsnphhszhszphhszsshpnhhsnph
 𨰺	pnhhsnphnhhhszhzznnnnzznnnnphpn
 𨰻	pnhhsnphpnhhsnphpnhhsnphpnhhsnph
+𨰼	pnhhsnphnhhhszhzznnnnzznnnnpnhhsnph
+𨰽	pnhhsnphnhhhszhzznnnnzznnnnpszhhhznnnn
 𨰾	phhhzzzh
 𨰿	phhhzphz
 𨱀	phhhzhzzh
@@ -64199,7 +64254,8 @@ char	strokes
 𨽱	zzsszspnpzszspnpzszspnpz
 𨽲	zzshnzsnnpnszhszhszhhspnpnh
 𨽳	zzshzpzhzpzszhhszhshnszhshn
-𨽵	pszhzhzhnphpzpppnnznnppnzhzhzhz
+𨽴	pszhzhzhhsshhpnspnspnspnsnszhhzhz
+𨽵	pszhzhzhnphpzpppnnzznnppnnshzhzhz
 𨽶	zhhznnpnszhsh
 𨽷	nhzppnzhhznnpn
 𨽸	shhhhznzhhznnpn
@@ -64455,6 +64511,7 @@ char	strokes
 𩁲	phnphnpnszhszhspnhshpsnhhhsh
 𩁳	phnphnhsshpnszhshpnhshpsnhhhsh
 𩁴	psnhhhshpsnhhhshpsnhhhshpznphspn
+𩁵	psnhhhshpsnhhhshpsnhhhshnnnpzzshzhs
 𩁶	hnzsnnpnz
 𩁷	hnzsnnpnhz
 𩁸	hnzsnnpnpz
@@ -64803,6 +64860,9 @@ char	strokes
 𩇏	hnzshhhhzznnnnpnpnhshhhshhhhznp
 𩇐	hnzshhhhppsszhhhszhhhpsnhhhshhhz
 𩇑	hnzsnnpnnhszhszszhhszhzssszhzshz
+𩇒	hnzsnnpnhhznpnpnpnpnhszhsznphsnppnnppn
+𩇓	hnzsnnpnszhshszhshszszhhszszhhszhshszhsh
+𩇔	hnzsnnpnhhznhnzsnnpnhhznhnzsnnpnhhznhnzsnnpnhhzn
 𩇕	hhshpzhhppp
 𩇖	hhpzhhshpzhh
 𩇗	hhshpzshhzpz
@@ -65244,6 +65304,10 @@ char	strokes
 𩎋	hsshszhhspnnpszsshphhhshhhhpzn
 𩎌	hsshszhhsszhhzznzznnnnnhpszhhhpn
 𩎍	szhhzznzznnnnnhpszhhhpnhsshszhhs
+𩎎	hsshszhhshszspnhszspnhszspnhszspn
+𩎏	hsshszhhsnhszhszszhhszhzssszhzshz
+𩎐	hsshszhhsshhsnhpzsshhzhzshhhsznnnn
+𩎑	hsshszhhsszhhspshhzhhnzhspnhspnhpnnppn
 𩎒	zshszhhzshhs
 𩎓	zshszhhzshpnn
 𩎔	zshszhhzspnpn
@@ -65428,6 +65492,7 @@ char	strokes
 𩑇	nhnphszhhszhszhznznznzn
 𩑈	nhnphszhhnhphsshhszhshpn
 𩑉	nhnphszhhshhhsznnnnpnhznznn
+𩑊	nhnphszhhhnzsnnpnszhszhszhhspnpnh
 𩑋	hpszhhhpz
 𩑌	znhpszhhhpn
 𩑍	hpszhhhpnzz
@@ -65961,6 +66026,11 @@ char	strokes
 𩙝	hsshhhhsshhhhsshhhpzhszhshn
 𩙞	pszpnhpshhzhhhnppnpzhszhshn
 𩙟	nhhhszhzznnnnzznnnnpzhszhshn
+𩙠	pzpszhshnpzpszhshnpszhhzszhhzhhzhpn
+𩙡	pzhszhshnpzhszhshnpzhszhshnpzhszhshn
+𩙢	pzhszhshnpszhshpzznnphpzpppnnphpzpppn
+𩙣	hssszhszhpsnhhhshznnznnznnpzpszhshnnnnnhznpsz
+𩙤	shhsszhszhpsnhhhshhpzpppnhpzpppnhpzpppnpzhszhshn
 𩙥	pzpnhpznn
 𩙦	pzpnpszhh
 𩙧	pzpnhhhphzn
@@ -66857,6 +66927,7 @@ char	strokes
 𩧢	shhhsznnnnshhhsznnnnshhhsznnnn
 𩧣	shhhsznnnnnhzszhshhshhspznnpzhh
 𩧤	shhhsznnnnshszpnnnnnhszhhszhzss
+𩧥	shhhsznnnnshhhsznnnnshzphzszhshszssh
 𩧦	zzhpnps
 𩧧	zzhnhnph
 𩧨	zzhszhsh
@@ -67514,6 +67585,8 @@ char	strokes
 𩱴	hpszhhhpnszhszhszhszhhszhsznphs
 𩱵	nphspnshhsszsshhpnznphszhsznphs
 𩱶	hnzsnnpnpsnhhhshzhzzhzhszhsznphs
+𩱷	nphspnshhsszsshhpnznpzhzzhzhszhsznphs
+𩱸	nphspnshhsszsshhpnznphszhsznphszhzzhz
 𩱹	pszhshpzznzp
 𩱺	pszhshpzznzs
 𩱻	pszhshpzznsn
@@ -67723,6 +67796,7 @@ char	strokes
 𩵇	pszhshpzznszsshzznnnnpsnhhhsh
 𩵈	pszhshpzznszhhhszhhhpsnhhhshzn
 𩵉	pszhshpzznhssshshpszhhhzhzpnpzn
+𩵊	pszhshpzznshhshpszhhhshshzhzpnpzn
 𩵋	pzszhshhpn
 𩵌	pzszhshnnnnzz
 𩵍	pzszhshnnnnpz
@@ -68987,7 +69061,12 @@ char	strokes
 𪈸	nnnshhsszhszhpsnhhhshpszhhhznnnn
 𪈹	hszpnhszpnnhpzsshhzhzpszhhhznnnn
 𪈺	zhpsnnpnszsshpzszhshnpszhhhznnnn
-𪈻	hspnhssszhszhpsnhhhshpszhhhznnnn
+𪈻	hspnshhsszhszhpsnhhhshpszhhhznnnn
+𪈼	pszhhhznnnnpszhhhznnnnpszhhhznnnn
+𪈽	nhhhszhzznnnnzznnnnpzhpszhhhznnnn
+𪈾	nhppspsnhhhshpszhhhznnnnpszhhhznnnn
+𪈿	nhhhszhzznnnnzznnnnszhshnpszhhhznnnn
+𪉀	szhshszhshszhshpszhhhznnnnszhshszhsh
 𪉁	pznzhpzpn
 𪉂	hhznpznzh
 𪉃	nhpnpznzh
@@ -69173,6 +69252,8 @@ char	strokes
 𪋷	nhpzsshhzhznphspnszsshpznhzs
 𪋸	nhpzsshhzhzszspsnhhhshszpzszh
 𪋹	nhpzsshhzhzszhszhhphshsshhhphpn
+𪋺	nhpzsshhzhzpszhshpzznhnzsnnpnhpszss
+𪋻	nhpzsshhzhznhpzsshhzhznhpzsshhzhzhsh
 𪋼	hspnpnpnpznpz
 𪋽	hspnpnpnpznhz
 𪋾	hspnpnpnpznzp
@@ -69634,6 +69715,8 @@ char	strokes
 𪓆	sznphhshnnnnszhhhszhhhszhhhhpn
 𪓇	sznphhshnnnnhsszhhhhpnhpszhhhpn
 𪓈	sznphhshnnnnshhspszhzhnhnphhszzh
+𪓉	sznphhshnnnnpnpnhspnhspnszsshzhhznhzn
+𪓊	sznphhshnnnnphhszshspnhspnnzpnnnnnzshzppp
 𪓋	ssnphpnszspnnphspn
 𪓌	ssnphpnszspnnhpnpnhs
 𪓍	zhzhzshznssnphpnszspn
@@ -70077,6 +70160,15 @@ char	strokes
 𪚃	shshpnpnhpnpnzspzszhhzhzpzszhpzn
 𪚄	shshpnpnhpnpnzshsshhhzznzznpszsh
 𪚅	shshpnpnhpnpnzspnnpszsshzhhznhzn
+𪚆	shshpnpnhpnpnzspzznshshpnpnhpnpnzs
+𪚇	shshpnpnhpnpnzsphshpzphshpzszhhhpn
+𪚈	shshpnpnhpnpnzsphnphnnnnhpzhhsnhzn
+𪚉	shshpnpnhpnpnzshsszhhhhpnhpszhhhpn
+𪚊	shzphzhszhsznphshpnnshshpnpnhpnpnzs
+𪚋	shshpnpnhpnpnzsshzphzhszhsznphshpnn
+𪚌	shshpnpnhpnpnzszhpsnnpnszsshpzszhshn
+𪚍	shshpnpnhpnpnzsshshpnpnhpnpnzsnphhshphsh
+𪚎	nhnpszppznshshpnpnhpnpnzsshshpnpnhpnpnzs
 𪚏	shshpnzsnphhps
 𪚐	hzzpphpnshshpnzs
 𪚑	nhnphpznnhzhzhhhszs
@@ -70099,6 +70191,7 @@ char	strokes
 𪚢	nhnphpznnhzhzhhhzpnppzpns
 𪚣	hshzshppzznnhnphpznnhzhzhhh
 𪚤	nhnphpznnhzhzhhhnhzpznnphsh
+𪚥	nhnphpznnhzhzhhhnhnphpznnhzhzhhhnhnphpznnhzhzhhhnhnphpznnhzhzhhh
 𪚦	hshzzhszzzhhzhhpn
 𪚧	pzszhzzhhzhhszhhs
 𪚨	nnzpzhzzhhzhhszpnh
@@ -70133,6 +70226,7 @@ char	strokes
 𪛅	szhshshpznszhpzszhhszzzhzhhpn
 𪛆	snpszszhphpnpzszhhszhhzzhhzhh
 𪛇	pzszhhszzzhzhhpnszszhnhszszhhh
+𪛈	hnzsnnpnszhszhszhpzszhhszzzhzhhpn
 𪛉	pzszhszhz
 𪛊	pnhszhszhszhszhsspphs
 𪛋	pnhszhszhszhszhssszhhszhh
@@ -70145,6 +70239,8 @@ char	strokes
 𪛒	phnphnpnhszhszhszhszhsspzzn
 𪛓	pnhszhszhszhszhssnhpzsshhzhz
 𪛔	phnphnpnhszhszhszhszhssshzphzpz
+𪛕	pnhszhszhszhszhsspzszhhszzzhzhhpn
+𪛖	pnhszhszhszhszhsspzszhhszzzhzhhpnnnnn
 𪜀	hsz
 𪜁	hzs
 𪜂	hpzn
@@ -72065,6 +72161,7 @@ char	strokes
 𪺗	pnnpzhhznnzhhpz
 𪺘	pzzhhzshszhhhpn
 𪺙	pnnpzznpznhszhshn
+𪺚	pnnppzszhshnnnnpzszhshnnnnpzszhshnnnn
 𪺛	pnpnphhszs
 𪺜	pnpnzhhznzs
 𪺝	pnpnphhs
@@ -73431,6 +73528,7 @@ char	strokes
 𫐀	hszhhhsnnnhszhhhspn
 𫐁	hszhhshznpzznhszhhhs
 𫐂	nnzszhhszhszphhszhhhs
+𫐃	hszhhhsszhshpnnpzznznhszhhhsszhsh
 𫐄	hzshhpz
 𫐅	hzshszs
 𫐆	hzshhpzp

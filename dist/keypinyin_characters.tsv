@@ -1,4 +1,4 @@
-# KeyPinyin (啟拼) v1.0.0 Character Lexicon (MIT + Unicode-3.0 + CC0-1.0)
+# KeyPinyin (啟拼) v1.0.1 Character Lexicon (MIT + Unicode-3.0 + CC0-1.0)
 syllable	char	score	bucket	tier	source	rescue_hint
 a	啊	-2.5824	B1	0	unihan+mcbopomofo	
 a	阿	-3.0524	B1	0	unihan+mcbopomofo	

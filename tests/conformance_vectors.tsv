@@ -1,4 +1,4 @@
-# KeyPinyin (啟拼) v1.0.0 Conformance Test Vectors
+# KeyPinyin (啟拼) v1.0.1 Conformance Test Vectors
 # Columns: id	mode	input	expected	max_rank	expect_hint	notes
 id	mode	input	expected	max_rank	expect_hint	notes
 # --- 1. Canonical B1 Hong Kong Daily & Classroom Phrases (Quiet Coach silent: NONE) ---
@@ -214,3 +214,16 @@ SENT09	decode	qingwenweishengjianzainali	請問衞生間在哪裏	1	NONE	HK Trad
 SENT10	decode	xiexienidebangmang	謝謝你的幫忙	1	NONE	Polite everyday Mandarin sentence
 SENT11	decode	woxiangqulvxing	我想去旅行	1	NONE	Full sentence with QWERTY v=ü
 SENT12	decode	zongwenlaosi	中文老師	1	zhong wen lao shi	Multi-merger LayerA+B1+B1+LayerA rescue
+# --- 12. v1.0.1 V&V Hardening: Mid-Frequency Exact-Over-Fuzzy & Phrase Co-Standard Parity ---
+V101_01	decode	qinai	親愛	1	NONE	Exact Tier 0 親愛 beats fuzzy 起來
+V101_02	decode	mingzhu	名著	1	NONE	Exact Tier 0 名著 beats fuzzy 民主
+V101_03	decode	mingzhu	明珠	2	NONE	Exact Tier 0 明珠 #2 ahead of fuzzy 民主
+V101_04	decode	yuanjian	元件	1	NONE	Exact Tier 0 元件 beats fuzzy 軟件
+V101_05	decode	huiji	滙集	1	NONE	Exact Tier 0 滙集 beats fuzzy 飛機
+V101_06	decode	fanan	犯案	1	NONE	Exact Tier 0 犯案 beats fuzzy 方案
+V101_07	decode	fangbianmian	方便麪	1	NONE	HK instant noodles (no S2T 方便面 typo)
+V101_08	decode	fangbianmian	方便麵	2	NONE	Co-standard 0.05 parity
+V101_09	decode	jishimian	即食麪	1	NONE	HK everyday instant noodles
+V101_10	decode	luxian	路綫	1	NONE	HK co-standard 綫 primary
+V101_11	decode	luxian	路線	2	NONE	Co-standard 0.05 parity
+V101_12	decode	lamian	拉麪	1	NONE	Corpus-wide 麪/麵 phrase parity

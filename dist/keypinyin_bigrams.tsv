@@ -1,4 +1,4 @@
-# KeyPinyin (啟拼) v1.0.0 Traditional Chinese Bigrams (OpenFormosa CC0-1.0)
+# KeyPinyin (啟拼) v1.0.1 Traditional Chinese Bigrams (OpenFormosa CC0-1.0)
 prev_pinyin	prev_word	curr_pinyin	curr_word	log10_prob	source
 ai	愛	jie kou	街口	-2.240000	openformosa_cc0
 an	安	da qiao	大橋	-2.240000	openformosa_cc0

@@ -2,13 +2,13 @@
 
 <img src="docs/assets/logo.png" alt="啟拼（KeyPinyin）標誌" width="108" height="108" />
 
-# 啟拼 KeyPinyin `v1.0.0`
+# 啟拼 KeyPinyin `v1.0.1`
 
 **專注繁體中文、完整支援香港字形的開放式漢語拼音標準**
 
 *裝完即打繁體中文 · 完整支援香港常用字形 · 零模式切換 · 嚴格淨室寬鬆授權（永久免費）*
 
-[![最新版本 v1.0.0](docs/assets/badge-watch-zh.svg)](https://github.com/keithligh/KeyPinyin/releases)
+[![最新版本 v1.0.1](docs/assets/badge-watch-zh.svg)](https://github.com/keithligh/KeyPinyin/releases)
 [![字形標準](docs/assets/badge-orthography-zh.svg)](#香港繁體字形與一簡對多繁消歧)
 [![詞庫規模](docs/assets/badge-coverage-zh.svg)](#實測產物與校驗碼)
 [![淨室授權](docs/assets/badge-firewall-zh.svg)](THIRD_PARTY_NOTICES.md)
@@ -40,7 +40,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 
 ## 設計理念：零切換直覺體驗
 
-好的輸入法不靠花巧特效或繁瑣的設定開關，而是減少用家在日常打字時反覆撞牆的瞬間。**啟拼（KeyPinyin）** 的每一項鍵位配置、音節分層、解碼權重與詞庫邊界，都不是憑直覺拼湊的臨時規則，而是結合人機互動、漢粵音韻學、統計語言模型與描述詞典學的研究成果設計而成，並透過 8 份釘選 SHA-256 語料離線編譯、201 條實測向量與 16 組自動化測試鎖定行為（完整數學推導與實驗細節見 **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)**）。
+好的輸入法不靠花巧特效或繁瑣的設定開關，而是減少用家在日常打字時反覆撞牆的瞬間。**啟拼（KeyPinyin）** 的每一項鍵位配置、音節分層、解碼權重與詞庫邊界，都不是憑直覺拼湊的臨時規則，而是結合人機互動、漢粵音韻學、統計語言模型與描述詞典學的研究成果設計而成，並透過 8 份釘選 SHA-256 語料離線編譯、214 條實測向量與 16 組自動化測試鎖定行為（完整數學推導與實驗細節見 **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)**）。
 
 ---
 
@@ -68,7 +68,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 
 啟拼沒有採用粗放的全域模糊表，而是依據二語語音等價歸類理論（Flege, 1995）與香港粵語音系實證研究（Bauer & Benedict, 1997；Zee, 1999；To, C. K. S., McLeod, & Cheung, 2015；Yang & Chen, 2026），只納入試驗與語料中確鑿存在的單步遷移：粵語缺少捲舌音導致的 `zh↔z`、`ch↔c`、`sh↔s`、`r↔y`，當代香港粵語的聲母 `n↔l`、`f↔hu` 與前後鼻音 `in↔ing`、`en↔eng`、`an↔ang` 合流、單向尖音 `zi→ji` / `ci→qi` / `si→xi`，以及漏介音 `-uan←-an`（`Layer A` 共 `181` 聲母 + `136` 韻尾）。我們明確禁止無音韻根據的跨類連線（如 `ji↔zhi`）與聲母＋韻尾二步連鎖，同時將粵語 `B6` 逃生嚴格鎖定為單音節專用（單打 `sik` 出「食／識」，連打 `sikao` 必出「思考」）。
 
-在整句連續解碼方面（Viterbi, 1967；Sproat et al., 1996；Zheng, Li, & Sun, IJCAI 2011；Jia & Zhao, ACL 2014），傳統解碼器常因對單字額外扣分而令 `2+2` 誤切（`小學 + 升學`）壓過正確的 `3+1`（`小學生 + 學`），或因單一搜尋束被大量模糊路徑塞滿而把精準長句擠掉。啟拼將多字詞凝聚加分（`+0.35`）與跨詞轉移扣分（`-0.35`）設計成守恆配對，令同詞數切分的結構分完全相等，把勝負公正交回詞頻與 OpenFormosa 雙詞機率；同時維護「精準 `Tier 0`」與「容錯 `Tier 1+`」兩條各 12 條路徑的獨立搜尋束，搭配 `-1.45` 連續容錯罰分，確保 `dazi → 打字`、`yiben → 一本` 與 `womenyiqixuezhongwen → 我們一起學中文` 永遠穩坐首位。
+在整句連續解碼方面（Viterbi, 1967；Sproat et al., 1996；Zheng, Li, & Sun, IJCAI 2011；Jia & Zhao, ACL 2014），傳統解碼器常因對單字額外扣分而令 `2+2` 誤切（`小學 + 升學`）壓過正確的 `3+1`（`小學生 + 學`），或因單一搜尋束被大量模糊路徑塞滿而把精準長句擠掉。啟拼將多字詞凝聚加分（`+0.35`）與跨詞轉移扣分（`-0.35`）設計成守恆配對，令同詞數切分的結構分完全相等，把勝負公正交回詞頻與 OpenFormosa 雙詞機率；同時維護「精準 `Tier 0`」與「容錯 `Tier 1+`」兩條各 12 條路徑的獨立搜尋束，搭配 `-1.75` 連續容錯罰分（貝氏雜訊通道跨越門檻 $\Delta_{\log_{10}} > 1.75$，約 `56.2×` 詞頻比），確保 `dazi → 打字`、`yiben → 一本`、`qinai → 親愛` 與 `womenyiqixuezhongwen → 我們一起學中文` 穩坐首位。
 
 <div align="center">
 <img src="docs/assets/dual-track-lattice-zh.png" alt="詞數守恆邊界評分與雙軌獨立搜尋束示意圖：小學生+學（3+1）與小學+升學（2+2）結構淨分同為 +0.35，Exact 與 Fuzzy 各 12 路搜尋束確保 dazi 精準出打字且 zongwen 救回中文並顯示靜默提示" width="100%" />
@@ -80,7 +80,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 
 ### 原生繁體語料與完整語言詞典
 
-簡體轉繁體在字形與詞彙上本質是一對多映射（如 `发 → 發/髮`、`干 → 乾/幹/干`、`后 → 後/后`），機械轉碼必然產生「頭發」「皇後」「幹淨」這類錯字並扭曲多音字機率（Halpern & Kerman, 1999）。啟拼直接由原生繁體語料編譯（`McBopomofo`、香港 `YuetYam`、`OpenFormosa` 雙詞語料與 `Unicode 18.0.0 Unihan`／`HKSCS-2016`），借用 `Unihan` 讀音頻率前先確認繁簡歸屬是否唯一一對一；在調整香港常用字形時（`裏 > 裡`、`衞 > 衛`、`zhe/zhuo/zhao` 下 `着 > 著` 同時保留 `zhu` 讀音的「著名／著作／顯著」），只對次選字形設分數上限而不往上拉抬，確保原本在 `Tier 2` 的簡體字（例如 `ge → 个`）絕不被推上首頁，而香港雙標準並用字（`麪/麵`、`啟/啓`、`綫/線`）則以 `0.05` 差距並列呈現。
+簡體轉繁體在字形與詞彙上本質是一對多映射（如 `发 → 發/髮`、`干 → 乾/幹/干`、`后 → 後/后`），機械轉碼必然產生「頭發」「皇後」「幹淨」這類錯字並扭曲多音字機率（Halpern & Kerman, 1999）。啟拼直接由原生繁體語料編譯（`McBopomofo`、香港 `YuetYam`、`OpenFormosa` 雙詞語料與 `Unicode 18.0.0 Unihan`／`HKSCS-2016`），借用 `Unihan` 讀音頻率前先確認繁簡歸屬是否唯一一對一；在調整香港常用字形時（`裏 > 裡`、`衞 > 衛`、`zhe/zhuo/zhao` 下 `着 > 著` 同時保留 `zhu` 讀音的「著名／著作／顯著」），只對次選字形設分數上限而不往上拉抬，確保原本在 `Tier 2` 的簡體字（例如 `ge → 个`）絕不被推上首頁，而香港雙標準並用字（`麪/麵`、`啟/啓`、`綫/線`、`恒/恆`、`滙/匯`、`峯/峰`）則在單字與詞組層皆以 `0.05` 差距並列呈現。
 
 在收字原則上，啟拼遵循現代描述詞典學的基本精神：詞典與輸入法應如實紀錄活生生的語言，而不是擅自刪改語言（Trench, 1857；Landau, 2001）。所有收錄於上游字典的漢字與單義詞組（包含歷史悠久的香港粵語本字如 `𨳍`、`𨳒`、`𨳊`、`𨶙` 等）在全拼與單字查詢中皆 100% 完整保留；粗俗詞彙只會在沒有明確輸入全拼的兩個主動預測介面被過濾，亦即打完前詞後的**聯想字**與高碰撞率的**首字母拼音**，同時白名單保留「斑鳩」「柒拾」等正常詞彙。
 
@@ -132,9 +132,9 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 | 常見異讀 | <kbd>juese</kbd> / <kbd>jiaose</kbd> | 角色 | **#1** / **#1** | 主讀 `B1` 與常見異讀 `B2` 並容 |
 | 常見異讀 | <kbd>woniu</kbd> / <kbd>guaniu</kbd> | 蝸牛 | **#1** / **#1** | 兩種常見標準讀音皆首選 |
 | `ü` 鍵位 | <kbd>nvren</kbd> / <kbd>nuren</kbd> | 女人 | **#1** / **#1** | `v` 靜默無干擾；`nu` 救回提示 `nv ren` |
-| `B3` 未省寫 | <kbd>duei</kbd> / <kbd>liou</kbd> / <kbd>luen</kbd> | 對 / 流 / 論 | **#3** / **#5** / **#5** | 連打 `hulue` → 忽略 **#1** |
-| `B4` 空音節 | <kbd>siao</kbd> / <kbd>do</kbd> / <kbd>jhong</kbd> | 小 / 多 / 中 | **#3** / **#2** / **#2** | 不干擾 `shian` → 食安 **#1** |
-| `B5` 錯鍵 | <kbd>tign</kbd> / <kbd>zhogn</kbd> | 聽 / 中 | **#5** / **#2** | 自動修正常見字母對調 |
+| `B3` 未省寫 | <kbd>duei</kbd> / <kbd>liou</kbd> / <kbd>luen</kbd> | 對 / 流 / 論 | **#1** / **#2** / **#1** | 連打 `hulue` → 忽略 **#1** |
+| `B4` 空音節 | <kbd>siao</kbd> / <kbd>do</kbd> / <kbd>jhong</kbd> | 小 / 多 / 中 | **#1** / **#1** / **#1** | 不干擾 `shian` → 食安 **#1** |
+| `B5` 錯鍵 | <kbd>tign</kbd> / <kbd>zhogn</kbd> | 聽 / 中 | **#1** / **#1** | 自動修正常見字母對調 |
 | `B6` 粵語逃生 | <kbd>lip</kbd> / <kbd>sik</kbd> / <kbd>keoi</kbd> / <kbd>m</kbd> | 𨋢 / 食 / 佢 / 唔 | **#1** | 嚴格限單字：`sikao` → 思考 **#1** |
 | 雙音節整詞優先 | <kbd>shian</kbd> / <kbd>sikao</kbd> / <kbd>dimian</kbd> | 食安 / 思考 / 地面 | **#1** | 雙音節標準詞永遠優先，不誤拆單字救援 |
 
@@ -181,7 +181,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 - **一鍵匯入通用碼表（立即可用）：**
   1. 下載本倉庫最新 [`KeyPinyin.cin`](KeyPinyin.cin)（UTF-8 LF，`< 1 MB`）。
   2. 在 **KeyKeyWin** 開啟 **偏好設定 → 通用 → 匯入 .cin...**（在 **KeyKeyMac** 開啟對應通用碼表匯入介面），選擇 `KeyPinyin.cin`。
-  3. **啟用驗證：** 切換至啟拼後輸入 `zongwen` 或 `chaomian`，確認候選 `#1` 顯示「中文」或「炒麪」即完成啟用（KeyKeyWin 依 `%auto_compose true` 自動啟用即時組字與動態詞頻學習）。
+  3. **啟用驗證（路徑 A 單音節 `.cin`）：** 切換至啟拼後輸入單音節 `hui`、`duei`、`lip` 或 `sik`，確認候選 `#1` 顯示「回」「對」「𨋢」「食」（輸入 `mian` 亦見「麪」`#3` /「麵」`#4`）即完成啟用；KeyKeyWin 依 `%auto_compose true` 自動啟用即時組字與動態詞頻學習。連續多音節整詞（如 `zongwen → 中文 #1`、`chaomian → 炒麪 #1`）屬下方路徑 B 連續圖格引擎功能。
 - **原生整句 Viterbi 整合（第二階段）：** 引擎開發者可直接將 `dist/keypinyin_*.tsv` 編譯進 `KeyKeyLexicon.klm`，完整支援雙軌整句連打、靜默教練與五筆畫篩選。
 
 ### 2. 其他輸入法生態與兩種路徑能力對照
@@ -199,7 +199,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 完整的欄位定義、`librime` 順序衍生規則注意事項與 OpenVanilla v1 `.cin` 契約，請參閱 **[`docs/PORTING_GUIDE.md`](docs/PORTING_GUIDE.md)**、規範文件 **[`docs/SPECIFICATION.md`](docs/SPECIFICATION.md)**，或整合英文總覽、研究方法論與技術規範的單檔完整專論 **[`docs/COMPLETE_REFERENCE.md`](docs/COMPLETE_REFERENCE.md)**。
 
 <div align="center">
-<a href="#啟拼-keypinyin-v100"><img src="docs/assets/star-banner-zh.png" alt="啟拼永久免費開源：點擊返回頁面頂部並於右上角點按 Star 支持與收藏" width="100%" /></a>
+<a href="#啟拼-keypinyin-v101"><img src="docs/assets/star-banner-zh.png" alt="啟拼永久免費開源：點擊返回頁面頂部並於右上角點按 Star 支持與收藏" width="100%" /></a>
 </div>
 
 ---
@@ -215,7 +215,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 上圖展示了啟拼從原始語料到多平台輸入法產物的完整離線編譯管線。整個標準以單一零外部依賴的編譯器 [`build_keypinyin.py`](build_keypinyin.py) 與參考解碼器 [`keypinyin_ref.py`](keypinyin_ref.py) 作為唯一事實來源，劃分為三個彼此解耦的階段：
 
 1. **第一階段：寬鬆授權語料攝取與香港字形規範。** 編譯器離線讀取 8 份釘選 SHA-256 校驗碼的上游資料集，嚴格受限於 `MIT + Unicode-3.0 + CC0-1.0` 白名單授權防火牆：`Unicode 18.0.0 Unihan` 提供標準普通話讀音（`kMandarin`、`kTGHZ2013`、`kXHC1983`）、繁簡異體對應與單射 `kHanyuPinlu` 讀音頻率；`McBopomofo`（MIT）提供原生繁體單字詞頻率與 Big5 字集基準；`YuetYam`（CC0）提供香港日常詞彙與五筆畫序列；`OpenFormosa`（CC0）提供繁體雙詞轉移機率。在攝取階段，編譯器會剔除全部私用區（`PUA`）碼位、對次選異體套用單調上限降級並保持香港雙標準字組（`麪/麵`、`啟/啓`、`綫/線`）在 `0.05` 對數差距內並列；同時 100% 保留上游字典收錄的所有漢字與單義詞組，僅將粗俗詞過濾限制於主動預測的聯想字（`keypinyin_bigrams.tsv`）與首字母簡拼。
-2. **第二階段：兩類音韻路由合成與雙軌 Viterbi 解碼契約。** 編譯器將全部 `1,577` 條音節路由嚴格區分為兩大類別：`Class I` 包含 `845` 條與標準 413 音節完全互斥的零碰撞救援（`B3` 61 條未省寫韻母與 `ü/v/yu` 變體、`B4` 227 條普通話音系空位與威妥瑪／通用拼法、`B5` 123 條相鄰字母對調錯鍵，以及 `B6` 434 條嚴格鎖定 `single_token_only` 的粵語單字逃生鍵）；`Class II` 則涵蓋落在標準 413 音節內的 `B1` 標準讀音、`B2` 常見異讀與未標記 `nu/lu→ü`，以及 `Layer A` 單步港式口音遷移（`181` 條聲母與 `136` 條韻尾，嚴格禁止聲母加韻尾的二步連鎖）。在整句解碼層，`keypinyin_ref.py` 以詞數守恆邊界評分（多字詞每增一音節 `+0.35`、跨詞邊界 `-0.35`）消除詞長偏見，並同時維護 `Exact`（`Tier 0`）與 `Fuzzy`（`Tier 1+`，連續罰分 `-1.45`、累計上限 `-3.20`）兩條各 12 條路徑的獨立搜尋束，確保精準長句絕不被模糊組合擠出首選。
+2. **第二階段：兩類音韻路由合成與雙軌 Viterbi 解碼契約。** 編譯器將全部 `1,577` 條音節路由嚴格區分為兩大類別：`Class I` 包含 `845` 條與標準 413 音節完全互斥的零碰撞救援（`B3` 61 條未省寫韻母與 `ü/v/yu` 變體、`B4` 227 條普通話音系空位與威妥瑪／通用拼法、`B5` 123 條相鄰字母對調錯鍵，以及 `B6` 434 條嚴格鎖定 `single_token_only` 的粵語單字逃生鍵）；`Class II` 則涵蓋落在標準 413 音節內的 `B1` 標準讀音、`B2` 常見異讀與未標記 `nu/lu→ü`，以及 `Layer A` 單步港式口音遷移（`181` 條聲母與 `136` 條韻尾，嚴格禁止聲母加韻尾的二步連鎖）。在整句解碼層，`keypinyin_ref.py` 以詞數守恆邊界評分（多字詞每增一音節 `+0.35`、跨詞邊界 `-0.35`）消除詞長偏見，並同時維護 `Exact`（`Tier 0`）與 `Fuzzy`（`Tier 1+`，連續罰分 `-1.75`、累計上限 `-3.60`）兩條各 12 條路徑的獨立搜尋束，確保精準長句絕不被模糊組合擠出首選。
 3. **第三階段：單表 `.cin` 與五表 TSV 雙軌釋出。** 為確保啟拼成為真正不依附單一軟件的開放標準，編譯器同步產出兩套位元級一致的交付物：一套是小於 `1 MB`、遵循 OpenVanilla v1 格式的單檔 [`KeyPinyin.cin`](KeyPinyin.cin)（`1,258` 鍵、`112,719` 組配對），供任何查表輸入法零程式碼直接匯入；另一套是五份正規化 UTF-8 資料表（`dist/keypinyin_syllables.tsv`、`characters`、`phrases`、`bigrams`、`strokes`），讓任何現代整句引擎都能以同一套語料與評分規則實作原生高速解碼。
 
 ### 四層零交錯排序契約（`Tier 0 < Tier 1 < Tier 2 < Tier 3`）
@@ -225,7 +225,7 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 | 層級 | 定位與涵蓋範圍 | 排序與解碼約束 | 用家端保證 |
 | :--- | :--- | :--- | :--- |
 | **`Tier 0`** | 標準音節（`B1` `413` 鍵、`B2` 常見異讀與 `nu/lu→ü`）與 `Class I` 零碰撞救援（`B3`/`B4`/`B5`/`B6` 共 `845` 條路由） | 單鍵內先排 `B1` 原生繁體主頻（含香港字形優先），後接 `B2` 異讀；`Class I` 鍵獨立成桶且附帶靜默教練 `rescue_hint` | 首頁 100% 為正確繁體常用字與零污染救援，對標準拼寫造成 `0.00%` 噪音 |
-| **`Tier 1`** | `Class II Layer A` 單步港式口音容錯（聲母 `181` 條、韻尾 `136` 條） | 單表排於該鍵全部 `Tier 0` 候選之後（`.cin` 罰分 `-0.18 / -0.24`）；整句解碼歸入獨立 `Fuzzy` 搜尋束（罰分 `-1.45`） | 精準輸入永遠領先；發生口音混淆時仍能快速救回並低調顯示標準拼音 |
+| **`Tier 1`** | `Class II Layer A` 單步港式口音容錯（聲母 `181` 條、韻尾 `136` 條） | 單表排於該鍵全部 `Tier 0` 候選之後（`.cin` 罰分 `-0.18 / -0.24`）；整句解碼歸入獨立 `Fuzzy` 搜尋束（罰分 `-1.75`） | 精準輸入領先（貝氏跨越門檻 `> 1.75`）；發生口音混淆時仍能快速救回並低調顯示標準拼音 |
 | **`Tier 2`** | 簡體專用字（`国`、`学`、`体`、`个`、`发`、`启` 等）與非常用 CJK 擴展區漢字（Ext-A `U+3400..U+4DBF`、第二平面 `≥ U+20000`） | 嚴格隔離於 `Tier 0` 與 `Tier 1` 之後，且套用上限保護（絕不人工拉高簡體字分數），不進入繁體整詞輸出 | 日常翻頁零簡體字污染，同時保留完整字典查字能力 |
 | **`Tier 3`** | 無現代語料印證的古籍罕讀與冷門 `Unihan` 殘餘讀音 | 固定置於每鍵候選清單最末段 | 維持 Unicode 詞典學術完整性，絕不干擾現代日常書寫 |
 
@@ -239,12 +239,12 @@ Created by **Keith Li**, follow me on [LinkedIn](https://www.linkedin.com/in/kei
 
 | 產物路徑 | 規模 | 檔案大小 | SHA-256 |
 | :--- | :--- | ---: | :--- |
-| [`KeyPinyin.cin`](KeyPinyin.cin) | `1,258` 鍵 · `44,964` 字 · `112,719` 配對 | `964,811` bytes | `925b986307e713da6c9142516295f4d3c985bfee3e7d27a07cca30856f4c3155` |
-| [`dist/keypinyin_syllables.tsv`](dist/keypinyin_syllables.tsv) | `1,577` 條路由（`Tier 0`: `1,260` / `Tier 1`: `317`） | `58,786` bytes | `dee7a22759353d6b640430baea47ee5c5713f2e261dff51bf8d74896c42286cc` |
-| [`dist/keypinyin_characters.tsv`](dist/keypinyin_characters.tsv) | `67,161` 列 | `2,745,449` bytes | `ddd9b34abe52d32bb1a2f0eb80d74e5de63a1c3e24c7987c1c8ad2312c948b6f` |
-| [`dist/keypinyin_phrases.tsv`](dist/keypinyin_phrases.tsv) | `153,625` 列 | `7,071,566` bytes | `9b4d21b7e46ccd931f750f4fd248776a90d6681e796eab544d69132cdcd8843f` |
-| [`dist/keypinyin_bigrams.tsv`](dist/keypinyin_bigrams.tsv) | `434` 列 | `22,966` bytes | `165353e58a69c75c0b028ad7eb7baf1d76fe9e2bf05eaa365bb46f81f4d43b52` |
-| [`dist/keypinyin_strokes.tsv`](dist/keypinyin_strokes.tsv) | `74,414` 列 | `1,469,772` bytes | `c3b2486cd654275d94d165409236641a3b4b4a2f65f89bec2e931e488af29efa` |
+| [`KeyPinyin.cin`](KeyPinyin.cin) | `1,258` 鍵 · `44,964` 字 · `112,719` 配對 | `964,811` bytes | `772148696560e7d73015c3d26f93e34dde362fbc3cb4c7b33e41264c4dfbedb4` |
+| [`dist/keypinyin_syllables.tsv`](dist/keypinyin_syllables.tsv) | `1,577` 條路由（`Tier 0`: `1,260` / `Tier 1`: `317`） | `58,786` bytes | `061adfecbedf989500dcb43ec07123f15b38d31f7cdcb5507d546f6c2bfe2a40` |
+| [`dist/keypinyin_characters.tsv`](dist/keypinyin_characters.tsv) | `67,161` 列 | `2,745,449` bytes | `d5bda948af1e7371fa4f007c6f4100d36594729e760fdb7a29920b1d2b9fd7ed` |
+| [`dist/keypinyin_phrases.tsv`](dist/keypinyin_phrases.tsv) | `154,644` 列 | `7,117,652` bytes | `51bb30eba8d926d5b4110f67262c82c507319623a4ddac0e3ef6f16edd796872` |
+| [`dist/keypinyin_bigrams.tsv`](dist/keypinyin_bigrams.tsv) | `434` 列 | `22,966` bytes | `d85a5860ea667589d78d23306af81a4629fe4ec35cfd1a5e689d9becc7e5d8b7` |
+| [`dist/keypinyin_strokes.tsv`](dist/keypinyin_strokes.tsv) | `74,512` 列 | `1,473,965` bytes | `081c7ace953da037e1ed1113b1d94ee08cca87c65f3893af6c4ab189fc76cc7d` |
 
 <details>
 <summary><b>展開：音節路由分佈、淨室授權防火牆與本機重現指令</b></summary>
@@ -278,9 +278,9 @@ python keypinyin_ref.py "womenyiqixuezhongwen" "xiaoxueshengxuehanyupinyin" "fan
 
 ## 結語與學術貢獻
 
-長期以來，中文拼音輸入法工程往往將「初學者容錯」、「熟手盲打自動化」、「跨方言語音遷移」、「繁體字形精準度」與「詞典收字完整性」視為彼此互斥的零和取捨：為了遷就口音或錯拼，往往會污染精準候選或強迫用家在入門與進階模式之間來回切換；為了套用現成語料規模，又常被迫忍受簡轉繁錯字與不透明的詞庫刪節。**啟拼（KeyPinyin）** 證明，只要將每一個設計層建立在經同行評審的跨學科理論基礎之上，這些目標可以統一於同一套嚴謹的雜訊通道與認知工學架構之中：恆定無模式按鍵守護了長期的記憶實例自動化（Raskin, 2000；Logan, 1988），普通話音系的互補空位以 `0.00%` 標準條件熵成本吸納 `845` 條零碰撞拼寫與粵語單字救援（Chao, 1934, 1968；Shannon, 1948；Chen & Lee, 2000），受實證音系約束的單步港式口音遷移配合詞數守恆雙軌束搜尋確保精準表達永遠領先而容錯自然兜底（Flege, 1995；To, C. K. S. et al., 2015；Viterbi, 1967；Jia & Zhao, 2014），而偶發靜默教練、單射原生繁體語料與描述詞典學分界則在不打擾熟手、不竄改活語言的前提下，兼顧隱性正音學習與主動預測介面潔淨度（Kalyuga et al., 2003；Schmidt, 1990；Halpern & Kerman, 1999；Landau, 2001）。
+長期以來，中文拼音輸入法工程往往將「初學者容錯」、「熟手盲打自動化」、「跨方言語音遷移」、「繁體字形精準度」與「詞典收字完整性」視為彼此互斥的零和取捨：為了遷就口音或錯拼，往往會污染精準候選或強迫用家在入門與進階模式之間來回切換；為了套用現成語料規模，又常被迫忍受簡轉繁錯字與不透明的詞庫刪節。**啟拼（KeyPinyin）** 證明，只要將每一個設計層建立在經同行評審的跨學科理論基礎之上，這些目標可以統一於同一套嚴謹的雜訊通道與認知工學架構之中：恆定無模式按鍵守護了長期的記憶實例自動化（Raskin, 2000；Logan, 1988），普通話音系的互補空位以 `0.00%` 標準條件熵成本吸納 `845` 條零碰撞拼寫與粵語單字救援（Chao, 1934, 1968；Shannon, 1948；Chen & Lee, 2000），受實證音系約束的單步港式口音遷移配合詞數守恆雙軌束搜尋確保日常精準表達穩居首位而容錯自然兜底（Flege, 1995；To, C. K. S. et al., 2015；Viterbi, 1967；Jia & Zhao, 2014），而偶發靜默教練、單射原生繁體語料與描述詞典學分界則在不打擾熟手、不竄改活語言的前提下，兼顧隱性正音學習與主動預測介面潔淨度（Kalyuga et al., 2003；Schmidt, 1990；Halpern & Kerman, 1999；Landau, 2001）。
 
-作為一套可證偽的開放研究與工程標準，啟拼同時明確界定自身的方法論邊界：本規範刻意採用確定性離線統計圖格（Unigram + OpenFormosa Bigram）與透明可審計的音韻規則，排除依賴雲端遙測、動態用戶側寫或不可重現黑盒權重的神經語言模型，以換取 100% 本地隱私、亞毫秒級低延遲與跨作業系統的位元級一致行為。所有 8 份 SHA-256 釘選上游語料、數學不變量、淨室編譯器、零依賴參考解碼器、`201` 條一致性向量與 `16` 組自動化驗證套件均在嚴格的 `MIT + Unicode-3.0 + CC0-1.0` 寬鬆授權防火牆下公開釋出。我們誠邀計算語言學、人機互動、二語習得與輸入法工程領域的研究者與開發者獨立重現本基準、展開縱向打字效率與語音習得實證研究，並將此標準移植至更多輸入法生態（完整形式化證明與溯源矩陣載於 **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)**）。
+作為一套可證偽的開放研究與工程標準，啟拼同時明確界定自身的方法論邊界：本規範刻意採用確定性離線統計圖格（Unigram + OpenFormosa Bigram）與透明可審計的音韻規則，排除依賴雲端遙測、動態用戶側寫或不可重現黑盒權重的神經語言模型，以換取 100% 本地隱私、亞毫秒級低延遲與跨作業系統的位元級一致行為。所有 8 份 SHA-256 釘選上游語料、數學不變量、淨室編譯器、零依賴參考解碼器、`214` 條一致性向量與 `16` 組自動化驗證套件均在嚴格的 `MIT + Unicode-3.0 + CC0-1.0` 寬鬆授權防火牆下公開釋出。我們誠邀計算語言學、人機互動、二語習得與輸入法工程領域的研究者與開發者獨立重現本基準、展開縱向打字效率與語音習得實證研究，並將此標準移植至更多輸入法生態（完整形式化證明與溯源矩陣載於 **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)**）。
 
 ---
 
@@ -289,9 +289,9 @@ python keypinyin_ref.py "womenyiqixuezhongwen" "xiaoxueshengxuehanyupinyin" "fan
 如在學術論文、語料評測、教學研究或輸入法軟件文件中引用 **啟拼（KeyPinyin）** 規範、詞庫產物或研究方法論專論（[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)），請使用以下引用格式：
 
 ```text
-李勁華（2026）。《啟拼（KeyPinyin）：開放式無模式繁體中文漢語拼音標準與確定性雜訊通道詞庫》（1.0.0 版）［電腦軟件與技術規範］。https://github.com/keithligh/KeyPinyin
+李勁華（2026）。《啟拼（KeyPinyin）：開放式無模式繁體中文漢語拼音標準與確定性雜訊通道詞庫》（1.0.1 版）［電腦軟件與技術規範］。https://github.com/keithligh/KeyPinyin
 
-Li, King Wah (Keith). (2026). KeyPinyin (啟拼): An Open, Modeless Traditional Chinese Hanyu Pinyin Standard and Deterministic Noisy-Channel Lexicon (Version 1.0.0) [Computer software and specification]. https://github.com/keithligh/KeyPinyin
+Li, King Wah (Keith). (2026). KeyPinyin (啟拼): An Open, Modeless Traditional Chinese Hanyu Pinyin Standard and Deterministic Noisy-Channel Lexicon (Version 1.0.1) [Computer software and specification]. https://github.com/keithligh/KeyPinyin
 ```
 
 ```bibtex
@@ -300,7 +300,7 @@ Li, King Wah (Keith). (2026). KeyPinyin (啟拼): An Open, Modeless Traditional 
   title        = {{KeyPinyin} (啟拼): An Open, Modeless Traditional Chinese Hanyu Pinyin Standard and Deterministic Noisy-Channel Lexicon},
   year         = {2026},
   howpublished = {\url{https://github.com/keithligh/KeyPinyin}},
-  note         = {Version 1.0.0. Open phonological specification, deterministic clean-room compiler, and reference lattice decoder (MIT, Unicode-3.0, and CC0-1.0)}
+  note         = {Version 1.0.1. Open phonological specification, deterministic clean-room compiler, and reference lattice decoder (MIT, Unicode-3.0, and CC0-1.0)}
 }
 ```
 

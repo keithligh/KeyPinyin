@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-keypinyin_ref.py — Zero-Dependency Reference DAG + Viterbi Decoder for KeyPinyin (啟拼) v1.0.0
+keypinyin_ref.py: Zero-Dependency Reference DAG + Viterbi Decoder for KeyPinyin (啟拼) v1.0.1
 
 Reads the portable dist/keypinyin_*.tsv tables and demonstrates:
   - Continuous multi-syllable DAG + Viterbi sentence/phrase decoding with OpenFormosa bigrams
@@ -218,12 +218,12 @@ class KeyPinyinEngine:
 
     MAX_SYL_KEY_LEN = 6
     MAX_PHRASE_SYLS = 6
-    MAX_CHAIN_PENALTY = -3.20
+    MAX_CHAIN_PENALTY = -3.60
     BEAM_WIDTH = 12
     SEGMENT_TRANSITION_PENALTY = -0.35
     PHRASE_COHESION_BONUS_PER_EXTRA_SYL = 0.35
-    CONTINUOUS_LAYER_A_INIT_PENALTY = -1.45
-    CONTINUOUS_LAYER_A_CODA_PENALTY = -1.45
+    CONTINUOUS_LAYER_A_INIT_PENALTY = -1.75
+    CONTINUOUS_LAYER_A_CODA_PENALTY = -1.75
     ONSET_PHRASE_PENALTY = -2.20
 
     @classmethod
@@ -561,13 +561,18 @@ class KeyPinyinEngine:
                             continue
                         hint = route.rescue_hint if route.rescue_hint else entry.rescue_hint
                         bkt = route.bucket if route.bucket != "B1" else entry.bucket
+                        target_py = (
+                            entry.rescue_hint
+                            if (not route.rescue_hint and entry.rescue_hint)
+                            else route.canonical_syllable
+                        )
                         word_edges[pos].append((
                             end_pos,
                             entry.char,
                             round(entry.score + r_pen, 4),
                             max(route.tier, entry.tier),
                             bkt,
-                            route.canonical_syllable,
+                            target_py,
                             hint,
                         ))
                         taken += 1
@@ -808,7 +813,7 @@ class KeyPinyinEngine:
 def main() -> int:
     repo_root = pathlib.Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(
-        description="KeyPinyin (啟拼) v1.0.0 Zero-Dependency Reference Decoder"
+        description="KeyPinyin (啟拼) v1.0.1 Zero-Dependency Reference Decoder"
     )
     parser.add_argument(
         "--dist-dir",

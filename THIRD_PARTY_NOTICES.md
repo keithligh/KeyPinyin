@@ -1,4 +1,4 @@
-# Third-Party Notices and License Firewall: KeyPinyin (`啟拼`) v1.0.0
+# Third-Party Notices and License Firewall: KeyPinyin (`啟拼`) v1.0.1
 
 KeyPinyin (`啟拼`) is released under the **MIT License** (see [`LICENSE`](LICENSE)).
 

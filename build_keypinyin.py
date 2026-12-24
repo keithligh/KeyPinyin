@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_keypinyin.py: Deterministic Clean-Room Compiler for KeyPinyin (啟拼) v1.0.0
+build_keypinyin.py: Deterministic Clean-Room Compiler for KeyPinyin (啟拼) v1.0.1
 
 Builds the standalone KeyPinyin open Traditional Chinese Pinyin standard from
 strictly permissive, SHA-256-pinned upstream corpora (MIT + Unicode-3.0 + CC0-1.0):
@@ -39,7 +39,7 @@ from collections import defaultdict
 
 from keypinyin_ref import is_unsolicited_excluded
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 ALLOWED_LICENSES = frozenset({"MIT", "Unicode-3.0", "CC0-1.0"})
 
 MCBOPOMOFO_COMMIT = "34fad8208fade9b6f99fe9961baaeb007c1f1bc4"
@@ -415,6 +415,13 @@ CURATED_HK_PHRASES = [
     ("chao mian", "炒麵", -2.35, "common"),
     ("yun tun mian", "雲吞麪", -2.30, "hk"),
     ("yun tun mian", "雲吞麵", -2.35, "common"),
+    ("fang bian mian", "方便麪", -2.35, "hk"),
+    ("ji shi mian", "即食麪", -2.30, "hk"),
+    ("yuan jian", "元件", -2.85, "common"),
+    ("yuan jian", "遠見", -3.05, "common"),
+    ("hui ji", "滙集", -2.90, "hk"),
+    ("fan an", "犯案", -2.90, "common"),
+    ("fan an", "翻案", -3.10, "common"),
     ("bo luo bao", "菠蘿包", -2.45, "hk"),
     ("dong ning cha", "凍檸茶", -2.45, "hk"),
     ("nai cha", "奶茶", -2.30, "common"),
@@ -1222,7 +1229,7 @@ def parse_yuetyam_jyutping(
 
 
 def normalize_stroke_code(raw: str) -> str | None:
-    if not raw or len(raw) > 32:
+    if not raw or len(raw) > 64:
         return None
     mapping = {
         "w": "h", "h": "h", "1": "h",
@@ -2166,6 +2173,28 @@ def compile_keypinyin(
     for pkey, word, sc, variant in CURATED_HK_PHRASES:
         upsert_phrase(pkey, word, sc, variant, "keypinyin_hk")
 
+    # 6d. Synchronize co-standard HK 0.05 parity pairs across multi-character phrases
+    for primary_ch, secondary_ch in HK_COSTANDARD_PARITY_PAIRS:
+        grouped: dict[tuple[str, str], tuple[str, str]] = {}
+        for pkey, word in list(phrases.keys()):
+            if primary_ch in word or secondary_ch in word:
+                w_pri = word.replace(secondary_ch, primary_ch)
+                w_sec = word.replace(primary_ch, secondary_ch)
+                if w_pri != w_sec:
+                    grouped[(pkey, w_pri)] = (w_pri, w_sec)
+        for (pkey, _), (w_pri, w_sec) in sorted(grouped.items()):
+            rec_pri = phrases.get((pkey, w_pri))
+            rec_sec = phrases.get((pkey, w_sec))
+            peak = max(
+                rec_pri[0] if rec_pri is not None else -99.0,
+                rec_sec[0] if rec_sec is not None else -99.0,
+            )
+            src = rec_pri[2] if rec_pri is not None else rec_sec[2]
+            var_pri = rec_pri[1] if rec_pri is not None else "hk"
+            var_sec = rec_sec[1] if rec_sec is not None else "common"
+            phrases[(pkey, w_pri)] = (round(peak, 4), var_pri, src)
+            phrases[(pkey, w_sec)] = (round(peak - 0.05, 4), var_sec, src)
+
     # 7. Decode OpenFormosa CC0-1.0 Traditional Chinese Bigrams
     bigrams: dict[tuple[str, str, str, str], float] = {}
     with open(paths["openformosa_bigrams"], "r", encoding="utf-8") as f:
@@ -2456,7 +2485,7 @@ def verify_determinism(
 def main() -> int:
     repo_root = pathlib.Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(
-        description="Deterministic clean-room compiler for KeyPinyin (啟拼) v1.0.0"
+        description="Deterministic clean-room compiler for KeyPinyin (啟拼) v1.0.1"
     )
     parser.add_argument(
         "--output",

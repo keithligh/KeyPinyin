@@ -2,13 +2,13 @@
 
 <img src="docs/assets/logo.png" alt="KeyPinyin (啟拼) Logo" width="108" height="108" />
 
-# KeyPinyin (`啟拼`) `v1.0.0`
+# KeyPinyin (`啟拼`) `v1.0.1`
 
 **Open, Modeless Traditional Chinese Hanyu Pinyin Standard with Full Hong Kong Character Support**
 
 *Install and type Traditional Chinese anywhere · Full Hong Kong character & orthography support · Zero mode switching · Strict permissive firewall, forever free*
 
-[![Release v1.0.0](docs/assets/badge-watch-en.svg)](https://github.com/keithligh/KeyPinyin/releases)
+[![Release v1.0.1](docs/assets/badge-watch-en.svg)](https://github.com/keithligh/KeyPinyin/releases)
 [![Orthography](docs/assets/badge-orthography-en.svg)](#hong-kong-orthography-and-1-to-many-disambiguation)
 [![Lexicon](docs/assets/badge-coverage-en.svg)](#verified-artifacts-and-sha-256-checksums)
 [![Clean-Room License](docs/assets/badge-firewall-en.svg)](THIRD_PARTY_NOTICES.md)
@@ -40,7 +40,7 @@ This repository ships the normative specification, deterministic compiler, zero-
 
 ## Design Principles: Modeless Ergonomics
 
-A great input method stays out of your way instead of burying everyday typing behind visual gimmicks or mode switches. Every key binding, syllable tier, lattice penalty, and lexicographic rule in **KeyPinyin (`啟拼`)** is engineered from published findings in human-computer interaction, Chinese phonology, statistical language modeling, and descriptive lexicography, compiled deterministically from 8 SHA-256-pinned corpora, and locked by `201` conformance vectors and `16` automated test suites (see **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)** for full mathematical derivations).
+A great input method stays out of your way instead of burying everyday typing behind visual gimmicks or mode switches. Every key binding, syllable tier, lattice penalty, and lexicographic rule in **KeyPinyin (`啟拼`)** is engineered from published findings in human-computer interaction, Chinese phonology, statistical language modeling, and descriptive lexicography, compiled deterministically from 8 SHA-256-pinned corpora, and locked by `214` conformance vectors and `16` automated test suites (see **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)** for full mathematical derivations).
 
 ---
 
@@ -68,7 +68,7 @@ The harder challenge arises when an accent slip collides with another legal Mand
 
 Instead of guessing, KeyPinyin constrains colliding fuzzy routes (`Layer A`, `Tier 1`) strictly to the single-step transfers documented in Cantonese speakers acquiring Mandarin (Flege, 1995; Bauer & Benedict, 1997; Zee, 1999; To, C. K. S., McLeod, & Cheung, 2015; Yang & Chen, 2026): retroflex/dental `zh↔z`, `ch↔c`, `sh↔s`, `n↔l`, `f↔hu`, `r↔y`, one-way *jian-yin* `zi→ji` / `ci→qi` / `si→xi`, alveolar/velar nasal codas `-n↔-ng`, and medial `-u-` drop (`gan→guan`, totaling `181` initial + `136` coda routes). Unattested cross-links (`ji↔zhi`) and two-step initial+coda chaining are forbidden, and Cantonese `B6` escapes are restricted to standalone single tokens (`sik` → 食/識, whereas `sikao` always decodes as 思考).
 
-For continuous sentences (Viterbi, 1967; Sproat et al., 1996; Zheng, Li, & Sun, IJCAI 2011; Jia & Zhao, ACL 2014), penalizing single-character words causes bogus `2+2` splits (`小學 + 升學`) to outscore valid `3+1` splits (`小學生 + 學`), while a single shared beam lets combinatorial fuzzy paths crowd out exact multi-word sentences. KeyPinyin pairs a `+0.35` per-extra-syllable cohesion bonus with a `-0.35` inter-word boundary cost so structural weight depends only on word count $K$, putting `3+1` and `2+2` on equal footing for real lexical frequencies and OpenFormosa bigrams to decide. Separate 12-path `exact` and `fuzzy` beams with a `-1.45` continuous fuzzy penalty guarantee exact words and sentences always win (`dazi → 打字 #1`, `yiben → 一本 #1`, `womenyiqixuezhongwen → 我們一起學中文 #1`).
+For continuous sentences (Viterbi, 1967; Sproat et al., 1996; Zheng, Li, & Sun, IJCAI 2011; Jia & Zhao, ACL 2014), penalizing single-character words causes bogus `2+2` splits (`小學 + 升學`) to outscore valid `3+1` splits (`小學生 + 學`), while a single shared beam lets combinatorial fuzzy paths crowd out exact multi-word sentences. KeyPinyin pairs a `+0.35` per-extra-syllable cohesion bonus with a `-0.35` inter-word boundary cost so structural weight depends only on word count $K$, putting `3+1` and `2+2` on equal footing for real lexical frequencies and OpenFormosa bigrams to decide. Separate 12-path `exact` and `fuzzy` beams with a `-1.75` continuous fuzzy penalty (Bayesian noisy-channel crossover $\Delta_{\log_{10}} > 1.75$, approximately `56.2x` prior ratio) keep everyday exact words and sentences `#1` (`dazi → 打字 #1`, `yiben → 一本 #1`, `qinai → 親愛 #1`, `womenyiqixuezhongwen → 我們一起學中文 #1`).
 
 <div align="center">
 <img src="docs/assets/dual-track-lattice-en.png" alt="Word-count conservation scoring and dual-track Viterbi beam diagram showing equal +0.35 structural weight for 3+1 and 2+2 splits on xiaoxueshengxue, and isolated 12-path Exact vs Fuzzy beams keeping dazi silent on 打字 #1 while rescuing zongwen to 中文 #1 with Quiet Coach" width="100%" />
@@ -80,7 +80,7 @@ Plastering phonetic hints beside every candidate slows down fluent writers with 
 
 ### Native Traditional Corpora & Uncensored Dictionary Integrity
 
-Because Simplified-to-Traditional conversion is structurally one-to-many (`发 → 發/髮`, `干 → 乾/幹/干`, `后 → 後/后`; Halpern & Kerman, 1999), converting a Simplified Pinyin dictionary produces persistent S2T typos (`頭發`, `皇後`, `幹淨`) and distorts polyphone frequencies. KeyPinyin compiles directly from native Traditional corpora (`McBopomofo`, Hong Kong `YuetYam`, `OpenFormosa` bigrams, and `Unicode 18.0.0 Unihan` / `HKSCS-2016`), inheriting `Unihan` syllable counts only when Traditional ownership is strictly one-to-one. Hong Kong standard preferences (`裏 > 裡`, `衞 > 衛`, `着 > 著` on `zhe/zhuo/zhao` while preserving `著` on `zhu`) use a monotone score cap so low-ranked `Tier 2` Simplified glyphs (`ge → 个`) are never pulled upward, while co-standard pairs (`麪/麵`, `啟/啓`, `綫/線`) stay aligned within `0.05`.
+Because Simplified-to-Traditional conversion is structurally one-to-many (`发 → 發/髮`, `干 → 乾/幹/干`, `后 → 後/后`; Halpern & Kerman, 1999), converting a Simplified Pinyin dictionary produces persistent S2T typos (`頭發`, `皇後`, `幹淨`) and distorts polyphone frequencies. KeyPinyin compiles directly from native Traditional corpora (`McBopomofo`, Hong Kong `YuetYam`, `OpenFormosa` bigrams, and `Unicode 18.0.0 Unihan` / `HKSCS-2016`), inheriting `Unihan` syllable counts only when Traditional ownership is strictly one-to-one. Hong Kong standard preferences (`裏 > 裡`, `衞 > 衛`, `着 > 著` on `zhe/zhuo/zhao` while preserving `著` on `zhu`) use a monotone score cap so low-ranked `Tier 2` Simplified glyphs (`ge → 个`) are never pulled upward, while co-standard pairs (`麪/麵`, `啟/啓`, `綫/線`, `恒/恆`, `滙/匯`, `峯/峰`) stay aligned within `0.05` across both single characters and phrases.
 
 Finally, following modern descriptive lexicography (Trench, 1857; Landau, 2001), an input method records the living language rather than censoring it. Every attested dictionary character and monophonic compound (including historical Hong Kong HKSCS glyphs such as `𨳍`, `𨳒`, `𨳊`, and `𨶙`) remains 100% typeable via explicit spelling; vulgarities are filtered exclusively from unsolicited predictive surfaces, namely post-commit **associated next-word suggestions (`聯想字`)** and high-collision **onset-initial abbreviations (`首字母拼音`)**, while whitelisting legitimate compounds such as `斑鳩` and `柒拾`.
 
@@ -132,9 +132,9 @@ Every rank below is generated live by `keypinyin_ref.py` against `dist/` and loc
 | Dual Readings | <kbd>juese</kbd> / <kbd>jiaose</kbd> | 角色 | **#1** / **#1** | Primary `B1` & secondary `B2` parity |
 | Dual Readings | <kbd>woniu</kbd> / <kbd>guaniu</kbd> | 蝸牛 | **#1** / **#1** | Both standard readings rank `#1` |
 | `ü` Mapping | <kbd>nvren</kbd> / <kbd>nuren</kbd> | 女人 | **#1** / **#1** | `v` silent; `nu` rescues with hint `nv ren` |
-| `B3` Un-contracted | <kbd>duei</kbd> / <kbd>liou</kbd> / <kbd>luen</kbd> | 對 / 流 / 論 | **#3** / **#5** / **#5** | Continuous `hulue` → 忽略 **#1** |
-| `B4` Empty Slots | <kbd>siao</kbd> / <kbd>do</kbd> / <kbd>jhong</kbd> | 小 / 多 / 中 | **#3** / **#2** / **#2** | Never overrides `shian` → 食安 **#1** |
-| `B5` Motor Slips | <kbd>tign</kbd> / <kbd>zhogn</kbd> | 聽 / 中 | **#5** / **#2** | Dead-end transpositions only |
+| `B3` Un-contracted | <kbd>duei</kbd> / <kbd>liou</kbd> / <kbd>luen</kbd> | 對 / 流 / 論 | **#1** / **#2** / **#1** | Continuous `hulue` → 忽略 **#1** |
+| `B4` Empty Slots | <kbd>siao</kbd> / <kbd>do</kbd> / <kbd>jhong</kbd> | 小 / 多 / 中 | **#1** / **#1** / **#1** | Never overrides `shian` → 食安 **#1** |
+| `B5` Motor Slips | <kbd>tign</kbd> / <kbd>zhogn</kbd> | 聽 / 中 | **#1** / **#1** | Dead-end transpositions only |
 | `B6` Cantonese | <kbd>lip</kbd> / <kbd>sik</kbd> / <kbd>keoi</kbd> / <kbd>m</kbd> | 𨋢 / 食 / 佢 / 唔 | **#1** | Single-token only: `sikao` → 思考 **#1** |
 | Multi-Syllable Priority | <kbd>shian</kbd> / <kbd>sikao</kbd> / <kbd>dimian</kbd> | 食安 / 思考 / 地面 | **#1** | Canonical multi-syllable words always win |
 
@@ -181,7 +181,7 @@ KeyPinyin maintains Hong Kong Traditional orthography across two coordinated lay
 - **One-Click `.cin` Import (Available Today):**
   1. Download [`KeyPinyin.cin`](KeyPinyin.cin) (UTF-8 LF, `< 1 MB`).
   2. In **KeyKeyWin**, open **Preferences → Generic → Import .cin...** (or the matching Generic table importer in **KeyKeyMac**) and select `KeyPinyin.cin`.
-  3. **Quick Check:** Switch to KeyPinyin and type `zongwen` or `chaomian` to verify `中文` or `炒麪` appears at `#1` (KeyKeyWin enables live compose and dynamic frequency learning automatically via `%auto_compose true`).
+  3. **Quick Check (Path A Single-Syllable `.cin`):** Switch to KeyPinyin and type single syllables `hui`, `duei`, `lip`, or `sik` to verify `回`, `對`, `𨋢`, or `食` appears at `#1` (and `mian` shows `麪 #3` / `麵 #4`); KeyKeyWin enables live compose and dynamic frequency learning automatically via `%auto_compose true`. Continuous multi-syllable decoding (`zongwen → 中文 #1`, `chaomian → 炒麪 #1`) is provided by Path B continuous lattice engines below.
 - **Native Stage-2 Viterbi Integration:** Cook `dist/keypinyin_*.tsv` directly into `KeyKeyLexicon.klm` for full dual-track sentence decoding, Quiet Coach hints, and 5-stroke homophone filtering.
 
 ### 2. External IME Ecosystems & Path Capability Matrix
@@ -199,7 +199,7 @@ KeyPinyin maintains Hong Kong Traditional orthography across two coordinated lay
 See **[`docs/PORTING_GUIDE.md`](docs/PORTING_GUIDE.md)** for full schema details, the `librime` sequential-`derive` caveat, and OpenVanilla v1 `.cin` compliance, **[`docs/SPECIFICATION.md`](docs/SPECIFICATION.md)** for normative rules, or **[`docs/COMPLETE_REFERENCE.md`](docs/COMPLETE_REFERENCE.md)** for the single-file complete edition combining `README.en.md`, `RESEARCH_METHODOLOGY.md`, and `SPECIFICATION.md`.
 
 <div align="center">
-<a href="#keypinyin-啟拼-v100"><img src="docs/assets/star-banner-en.png" alt="KeyPinyin is forever free and clean-room open source: jump to top and click Star at the top-right to bookmark and support releases" width="100%" /></a>
+<a href="#keypinyin-啟拼-v101"><img src="docs/assets/star-banner-en.png" alt="KeyPinyin is forever free and clean-room open source: jump to top and click Star at the top-right to bookmark and support releases" width="100%" /></a>
 </div>
 
 ---
@@ -215,7 +215,7 @@ See **[`docs/PORTING_GUIDE.md`](docs/PORTING_GUIDE.md)** for full schema details
 The diagram above illustrates KeyPinyin's offline build pipeline from raw open corpora to cross-platform IME deliverables. The entire standard is governed by a single zero-dependency compiler ([`build_keypinyin.py`](build_keypinyin.py)) and executable reference decoder ([`keypinyin_ref.py`](keypinyin_ref.py)), separated into three decoupled stages:
 
 1. **Stage 01: Permissive Corpus Ingestion and Hong Kong Orthographic Hygiene.** The compiler reads 8 SHA-256-pinned upstream datasets strictly within a `MIT + Unicode-3.0 + CC0-1.0` whitelist firewall: `Unicode 18.0.0 Unihan` supplies canonical Mandarin readings (`kMandarin`, `kTGHZ2013`, `kXHC1983`), variant links, and injective 1-to-1 `kHanyuPinlu` reading counts; `McBopomofo` (`MIT`) supplies native Traditional character/phrase frequencies and Big5 coverage; `YuetYam` (`CC0`) supplies Hong Kong vocabulary and five-stroke sequences; and `OpenFormosa` (`CC0`) supplies Traditional word-bigram transitions. At ingest, all Private Use Area (`PUA`) codepoints are rejected, Hong Kong Traditional glyph caps and `0.05` co-standard parity pairs (`麪/麵`, `啟/啓`, `綫/線`) are enforced, and 100% of attested upstream dictionary characters and monophonic phrases are retained while restricting unsolicited predictive filtering strictly to `聯想字` (`keypinyin_bigrams.tsv`) and onset abbreviations (`首字母拼音`).
-2. **Stage 02: Two-Class Phonological Routing and Dual-Track Viterbi Decoding.** All `1,577` syllable routes are partitioned formally into two disjoint classes. `Class I` holds `845` zero-collision rescue routes strictly outside the 413 canonical Mandarin syllables (`B3`: 61 un-contracted finals and `ü/v/yu` forms; `B4`: 227 empty phonological slots and Wade-Giles/Tongyong spellings; `B5`: 123 dead-end adjacent transposition slips; and `B6`: 434 Cantonese escapes restricted to `single_token_only`). `Class II` holds colliding canonical keys (`B1`: 413 canonical syllables; `B2`: secondary standard *Guoyu* variant readings and unmarked `nu/lu→ü`; and `Layer A`: `181` initial + `136` coda single-hop Hong Kong accent mergers with zero two-step chaining). During continuous sentence decoding, `keypinyin_ref.py` pairs conservation-law boundary scoring (`+0.35` per extra syllable, `-0.35` inter-word boundary cost) with separate 12-path `Exact` (`Tier 0`) and `Fuzzy` (`Tier 1+`, continuous penalty `-1.45`, chain floor `-3.20`) Viterbi beams so exact sentences are never crowded out by combinatorial fuzzy paths.
+2. **Stage 02: Two-Class Phonological Routing and Dual-Track Viterbi Decoding.** All `1,577` syllable routes are partitioned formally into two disjoint classes. `Class I` holds `845` zero-collision rescue routes strictly outside the 413 canonical Mandarin syllables (`B3`: 61 un-contracted finals and `ü/v/yu` forms; `B4`: 227 empty phonological slots and Wade-Giles/Tongyong spellings; `B5`: 123 dead-end adjacent transposition slips; and `B6`: 434 Cantonese escapes restricted to `single_token_only`). `Class II` holds colliding canonical keys (`B1`: 413 canonical syllables; `B2`: secondary standard *Guoyu* variant readings and unmarked `nu/lu→ü`; and `Layer A`: `181` initial + `136` coda single-hop Hong Kong accent mergers with zero two-step chaining). During continuous sentence decoding, `keypinyin_ref.py` pairs conservation-law boundary scoring (`+0.35` per extra syllable, `-0.35` inter-word boundary cost) with separate 12-path `Exact` (`Tier 0`) and `Fuzzy` (`Tier 1+`, continuous penalty `-1.75`, chain floor `-3.60`) Viterbi beams so exact sentences are never crowded out by combinatorial fuzzy paths.
 3. **Stage 03: Dual-Track Portable Output (`.cin` + 5 TSV Datasets).** To guarantee long-term independence from any single IME host, the compiler emits two byte-deterministic deliverables from the same source of truth: a `< 1 MB` OpenVanilla v1 single-file table [`KeyPinyin.cin`](KeyPinyin.cin) (`1,258` keys, `112,719` pairs) for zero-code table import, alongside five normalized UTF-8 tables (`dist/keypinyin_syllables.tsv`, `characters`, `phrases`, `bigrams`, `strokes`) for full continuous sentence engines across Windows, macOS, Linux, and mobile platforms.
 
 ### Strict Four-Tier Non-Interleaved Ranking (`Tier 0 < Tier 1 < Tier 2 < Tier 3`)
@@ -225,7 +225,7 @@ Mixing fuzzy accent neighbors, Simplified-only glyphs, or archival readings into
 | Tier | Scope & Included Buckets | Ranking & Decoding Rule | User-Facing Guarantee |
 | :--- | :--- | :--- | :--- |
 | **`Tier 0`** | Canonical syllables (`B1` `413` keys, `B2` variant readings & `nu/lu→ü`) plus `Class I` zero-collision rescues (`B3`/`B4`/`B5`/`B6`, `845` routes) | Native `B1` Traditional frequency (with HK glyph priority) ranks first, followed by `B2`; `Class I` keys occupy dedicated disjoint buckets carrying Quiet Coach `rescue_hint` metadata | Page 1 stays 100% native Traditional and zero-noise rescues (`0.00%` canonical entropy cost) |
-| **`Tier 1`** | `Class II Layer A` single-hop Hong Kong accent rescues (`181` initial + `136` coda routes) | Strictly follows all `Tier 0` candidates per `.cin` key (`-0.18 / -0.24` sort penalty) and runs in the isolated `Fuzzy` Viterbi beam (`-1.45` continuous penalty) | Exact typing always wins; accent slips still recover rapidly with subtle standard Pinyin hints |
+| **`Tier 1`** | `Class II Layer A` single-hop Hong Kong accent rescues (`181` initial + `136` coda routes) | Strictly follows all `Tier 0` candidates per `.cin` key (`-0.18 / -0.24` sort penalty) and runs in the isolated `Fuzzy` Viterbi beam (`-1.75` continuous penalty) | Everyday exact typing leads (`> 1.75` Bayesian crossover); accent slips still recover rapidly with subtle standard Pinyin hints |
 | **`Tier 2`** | Simplified-only glyphs (`国`, `学`, `体`, `个`, `发`, `启`) and rare CJK Ext-A (`U+3400..U+4DBF`) / Plane-2+ (`≥ U+20000`) characters | Quarantined strictly behind `Tier 0` and `Tier 1` under cap-only demotion and excluded from Traditional phrase output | Everyday candidate pages remain 100% free of Simplified pollution while preserving complete single-char lookup |
 | **`Tier 3`** | Unattested classical and residual `Unihan` readings (`kHanyuPinyin`-only tail) | Placed strictly at the tail of each key bucket | Preserves full Unicode scholarly completeness without cluttering modern prose |
 
@@ -239,12 +239,12 @@ Run `python build_keypinyin.py` to compile deterministically from 8 SHA-256-pinn
 
 | Artifact | Scale | Size | SHA-256 |
 | :--- | :--- | ---: | :--- |
-| [`KeyPinyin.cin`](KeyPinyin.cin) | `1,258` keys · `44,964` chars · `112,719` pairs | `964,811` bytes | `925b986307e713da6c9142516295f4d3c985bfee3e7d27a07cca30856f4c3155` |
-| [`dist/keypinyin_syllables.tsv`](dist/keypinyin_syllables.tsv) | `1,577` routes (`Tier 0`: `1,260` / `Tier 1`: `317`) | `58,786` bytes | `dee7a22759353d6b640430baea47ee5c5713f2e261dff51bf8d74896c42286cc` |
-| [`dist/keypinyin_characters.tsv`](dist/keypinyin_characters.tsv) | `67,161` rows | `2,745,449` bytes | `ddd9b34abe52d32bb1a2f0eb80d74e5de63a1c3e24c7987c1c8ad2312c948b6f` |
-| [`dist/keypinyin_phrases.tsv`](dist/keypinyin_phrases.tsv) | `153,625` rows | `7,071,566` bytes | `9b4d21b7e46ccd931f750f4fd248776a90d6681e796eab544d69132cdcd8843f` |
-| [`dist/keypinyin_bigrams.tsv`](dist/keypinyin_bigrams.tsv) | `434` rows | `22,966` bytes | `165353e58a69c75c0b028ad7eb7baf1d76fe9e2bf05eaa365bb46f81f4d43b52` |
-| [`dist/keypinyin_strokes.tsv`](dist/keypinyin_strokes.tsv) | `74,414` rows | `1,469,772` bytes | `c3b2486cd654275d94d165409236641a3b4b4a2f65f89bec2e931e488af29efa` |
+| [`KeyPinyin.cin`](KeyPinyin.cin) | `1,258` keys · `44,964` chars · `112,719` pairs | `964,811` bytes | `772148696560e7d73015c3d26f93e34dde362fbc3cb4c7b33e41264c4dfbedb4` |
+| [`dist/keypinyin_syllables.tsv`](dist/keypinyin_syllables.tsv) | `1,577` routes (`Tier 0`: `1,260` / `Tier 1`: `317`) | `58,786` bytes | `061adfecbedf989500dcb43ec07123f15b38d31f7cdcb5507d546f6c2bfe2a40` |
+| [`dist/keypinyin_characters.tsv`](dist/keypinyin_characters.tsv) | `67,161` rows | `2,745,449` bytes | `d5bda948af1e7371fa4f007c6f4100d36594729e760fdb7a29920b1d2b9fd7ed` |
+| [`dist/keypinyin_phrases.tsv`](dist/keypinyin_phrases.tsv) | `154,644` rows | `7,117,652` bytes | `51bb30eba8d926d5b4110f67262c82c507319623a4ddac0e3ef6f16edd796872` |
+| [`dist/keypinyin_bigrams.tsv`](dist/keypinyin_bigrams.tsv) | `434` rows | `22,966` bytes | `d85a5860ea667589d78d23306af81a4629fe4ec35cfd1a5e689d9becc7e5d8b7` |
+| [`dist/keypinyin_strokes.tsv`](dist/keypinyin_strokes.tsv) | `74,512` rows | `1,473,965` bytes | `081c7ace953da037e1ed1113b1d94ee08cca87c65f3893af6c4ab189fc76cc7d` |
 
 <details>
 <summary><b>Expand: Syllable Routing Breakdown, License Firewall & Local Reproduction</b></summary>
@@ -278,9 +278,9 @@ python keypinyin_ref.py "womenyiqixuezhongwen" "xiaoxueshengxuehanyupinyin" "fan
 
 ## Conclusion and Research Contribution
 
-Chinese phonetic input engineering has historically treated learner error tolerance, high-speed touch-typing automaticity, cross-dialectal phonetic transfer, Traditional Chinese orthographic precision, and lexicographic completeness as competing zero-sum trade-offs: tolerating accent variation tends to pollute exact candidate lists or force users across hidden Beginner/Pro modes, while repurposing large Simplified corpora invites one-to-many conversion errors and opaque dictionary censorship. **KeyPinyin (`啟拼`)** demonstrates that grounding each layer in peer-reviewed domain scholarship reconciles these goals within one formal architecture: invariant modeless selection preserves long-term memory-instance automaticity (Raskin, 2000; Logan, 1988), Mandarin complementary-distribution empty slots absorb `845` spelling and single-token Cantonese rescues at strictly `0.00%` canonical entropy cost (Chao, 1934, 1968; Shannon, 1948; Chen & Lee, 2000), empirically bounded single-hop L1-Cantonese transfers paired with word-count-conserving dual-track Viterbi beams guarantee exact typing always leads while accent slips recover cleanly (Flege, 1995; To, C. K. S. et al., 2015; Viterbi, 1967; Jia & Zhao, 2014), and contingent *Quiet Coach* recasts, injective native Traditional corpus compilation, and descriptive lexicographic boundaries support incidental phonetic learning and clean predictive surfaces without interrupting fluent writers or censoring the living language (Kalyuga et al., 2003; Schmidt, 1990; Halpern & Kerman, 1999; Landau, 2001).
+Chinese phonetic input engineering has historically treated learner error tolerance, high-speed touch-typing automaticity, cross-dialectal phonetic transfer, Traditional Chinese orthographic precision, and lexicographic completeness as competing zero-sum trade-offs: tolerating accent variation tends to pollute exact candidate lists or force users across hidden Beginner/Pro modes, while repurposing large Simplified corpora invites one-to-many conversion errors and opaque dictionary censorship. **KeyPinyin (`啟拼`)** demonstrates that grounding each layer in peer-reviewed domain scholarship reconciles these goals within one formal architecture: invariant modeless selection preserves long-term memory-instance automaticity (Raskin, 2000; Logan, 1988), Mandarin complementary-distribution empty slots absorb `845` spelling and single-token Cantonese rescues at strictly `0.00%` canonical entropy cost (Chao, 1934, 1968; Shannon, 1948; Chen & Lee, 2000), empirically bounded single-hop L1-Cantonese transfers paired with word-count-conserving dual-track Viterbi beams keep everyday exact typing in the lead while accent slips recover cleanly (Flege, 1995; To, C. K. S. et al., 2015; Viterbi, 1967; Jia & Zhao, 2014), and contingent *Quiet Coach* recasts, injective native Traditional corpus compilation, and descriptive lexicographic boundaries support incidental phonetic learning and clean predictive surfaces without interrupting fluent writers or censoring the living language (Kalyuga et al., 2003; Schmidt, 1990; Halpern & Kerman, 1999; Landau, 2001).
 
-As a falsifiable open-science standard, KeyPinyin also states its methodological scope explicitly: it deliberately adopts a deterministic offline statistical lattice (Unigram + OpenFormosa Bigram) and auditable phonological rules rather than cloud telemetry, opaque user profiling, or non-reproducible neural weights, trading open-ended generative prediction for 100% local privacy, sub-millisecond latency, and byte-identical cross-engine behavior. All 8 SHA-256-pinned permissive upstream corpora, algebraic invariants, clean-room build code, zero-dependency reference decoder, `201` conformance vectors, and `16` automated test suites are released under a strict `MIT + Unicode-3.0 + CC0-1.0` license firewall. Researchers and engineers in computational linguistics, human-computer interaction, second-language acquisition, and input-method development are invited to replicate this baseline, conduct longitudinal typing-ergonomics and phonetic-acquisition evaluations, and adopt the standard across platforms (full formal derivations and traceability proofs live in **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)**).
+As a falsifiable open-science standard, KeyPinyin also states its methodological scope explicitly: it deliberately adopts a deterministic offline statistical lattice (Unigram + OpenFormosa Bigram) and auditable phonological rules rather than cloud telemetry, opaque user profiling, or non-reproducible neural weights, trading open-ended generative prediction for 100% local privacy, sub-millisecond latency, and byte-identical cross-engine behavior. All 8 SHA-256-pinned permissive upstream corpora, algebraic invariants, clean-room build code, zero-dependency reference decoder, `214` conformance vectors, and `16` automated test suites are released under a strict `MIT + Unicode-3.0 + CC0-1.0` license firewall. Researchers and engineers in computational linguistics, human-computer interaction, second-language acquisition, and input-method development are invited to replicate this baseline, conduct longitudinal typing-ergonomics and phonetic-acquisition evaluations, and adopt the standard across platforms (full formal derivations and traceability proofs live in **[`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)**).
 
 ---
 
@@ -289,9 +289,9 @@ As a falsifiable open-science standard, KeyPinyin also states its methodological
 If you reference **KeyPinyin (`啟拼`)**, its compiled lexicons, or its formal methodology monograph ([`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md)) in academic publications, corpus benchmarks, educational studies, or downstream IME documentation, please cite:
 
 ```text
-Li, King Wah (Keith). (2026). KeyPinyin (啟拼): An Open, Modeless Traditional Chinese Hanyu Pinyin Standard and Deterministic Noisy-Channel Lexicon (Version 1.0.0) [Computer software and specification]. https://github.com/keithligh/KeyPinyin
+Li, King Wah (Keith). (2026). KeyPinyin (啟拼): An Open, Modeless Traditional Chinese Hanyu Pinyin Standard and Deterministic Noisy-Channel Lexicon (Version 1.0.1) [Computer software and specification]. https://github.com/keithligh/KeyPinyin
 
-李勁華（2026）。《啟拼（KeyPinyin）：開放式無模式繁體中文漢語拼音標準與確定性雜訊通道詞庫》（1.0.0 版）［電腦軟件與技術規範］。https://github.com/keithligh/KeyPinyin
+李勁華（2026）。《啟拼（KeyPinyin）：開放式無模式繁體中文漢語拼音標準與確定性雜訊通道詞庫》（1.0.1 版）［電腦軟件與技術規範］。https://github.com/keithligh/KeyPinyin
 ```
 
 ```bibtex
@@ -300,7 +300,7 @@ Li, King Wah (Keith). (2026). KeyPinyin (啟拼): An Open, Modeless Traditional 
   title        = {{KeyPinyin} (啟拼): An Open, Modeless Traditional Chinese Hanyu Pinyin Standard and Deterministic Noisy-Channel Lexicon},
   year         = {2026},
   howpublished = {\url{https://github.com/keithligh/KeyPinyin}},
-  note         = {Version 1.0.0. Open phonological specification, deterministic clean-room compiler, and reference lattice decoder (MIT, Unicode-3.0, and CC0-1.0)}
+  note         = {Version 1.0.1. Open phonological specification, deterministic clean-room compiler, and reference lattice decoder (MIT, Unicode-3.0, and CC0-1.0)}
 }
 ```
 
